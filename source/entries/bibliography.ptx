@@ -1,7 +1,599 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="bibliography" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 115 (PDF 129): divisional title page, "BIBLIOGRAPHY"; page 116 (PDF 130) is blank. -->
     <title>Bibliography</title>
+
+    <!-- page 117 (PDF 131): the list opens under a second heading "BIBLIOGRAPHY.", -->
+    <!-- which is this appendix's title (the half-title of p. 115 says the same). -->
     <p>
-        Not yet transcribed (printed pages 115-126).
+        This bibliography is limited to books, memoirs, etc., which use Gauss's method and which treat, more or less generally, one or more of the following subjects: curvilinear coordinates, geodesic and isometric lines, curvature of surfaces, deformation of surfaces, orthogonal systems, and the general theory of surfaces.
+        Several papers which lie beyond these limitations have been added because of their importance or historic interest.
+        For want of space, generally, papers on minimal surfaces, congruences, and other subjects not mentioned above have been excluded.
     </p>
+    <p>
+        Generally, the numbers following the volume number give the pages on which the paper is found.
+    </p>
+    <p>
+        C. R. will be used as an abbreviation for <pubtitle>Comptes Rendus hebdomadaires des séances de l'Académie des Sciences</pubtitle>. Paris.
+    </p>
+
+    <!-- The original sets the list in two columns, alphabetical by author; an author's further works follow -->
+    <!-- indented, without the name.  Each work is one biblio here; a work printed without the name has a -->
+    <!-- comment naming its author.  Page ranges are printed with an en dash (a few with a short hyphen): -->
+    <!-- all are written ndash.  Subscript semester numbers of the Lincei volumes ("vol. 8₁") are math. -->
+    <!-- The original prints no heading over the list itself; the references division has an empty title. -->
+    <references xml:id="bibliography-list">
+        <title/>
+
+        <biblio type="raw" xml:id="bibliography-adam-1">Adam, Paul. <pubtitle>Sur les systèmes triples orthogonaux</pubtitle>. Thesis. 80 pp. Paris, 1887.</biblio>
+        <!-- Adam, Paul -->
+        <biblio type="raw" xml:id="bibliography-adam-2">Sur les surfaces isothermiques à lignes de courbure planes dans un système ou dans les deux systèmes. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 10, 319<ndash/>358, 1893; <pubtitle>C. R.</pubtitle>, vol. 116, 1036<ndash/>1039, 1893.</biblio>
+        <!-- Adam, Paul -->
+        <biblio type="raw" xml:id="bibliography-adam-3">Sur les surfaces admettant pour lignes de courbure deux séries de cercles géodésiques orthogonaux. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 22, 110<ndash/>115, 1894.</biblio>
+        <!-- Adam, Paul -->
+        <biblio type="raw" xml:id="bibliography-adam-4">Mémoire sur la déformation des surfaces. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 23, 219<ndash/>240, 1895.</biblio>
+        <!-- Adam, Paul -->
+        <biblio type="raw" xml:id="bibliography-adam-5">Sur la déformation des surfaces. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 23, 106<ndash/>111, 1895; <pubtitle>C. R.</pubtitle>, vol. 121, 551<ndash/>553, 1895.</biblio>
+        <!-- Adam, Paul -->
+        <biblio type="raw" xml:id="bibliography-adam-6">Sur la déformation des surfaces avec conservation des lignes de courbure. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 23, 195<ndash/>196, 1895.</biblio>
+        <!-- Adam, Paul -->
+        <biblio type="raw" xml:id="bibliography-adam-7">Théorème sur la déformation des surfaces de translation. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 23, 204<ndash/>209, 1895.</biblio>
+        <!-- Adam, Paul -->
+        <biblio type="raw" xml:id="bibliography-adam-8">Sur un problème de déformation. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 24, 28<ndash/>39, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-albeggiani-1">Albeggiani, L. Linee geodetiche tracciate sopra taluni superficie. <pubtitle>Rend. del Circolo Mat. di Palermo</pubtitle>, vol. 3, 80<ndash/>119, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-alle-1">Allé, M. Zur Theorie des Gauss'schen Krümmungsmaasses. <pubtitle>Sitzungsb. der Ksl. Akad. der Wissenschaften zu Wien</pubtitle>, vol. 74, 9<ndash/>38, 1876.<!-- The first digit of "38" is read as 3 (flat top) on a 600-dpi zoom; both OCRs read "88". --></biblio>
+        <biblio type="raw" xml:id="bibliography-aoust-1">Aoust, L. S. X. B. Des coordonnées curvilignes se coupant sous un angle quelconque. <pubtitle>Journ. für Math.</pubtitle>, vol. 58, 352<ndash/>368, 1861.</biblio>
+        <!-- Aoust, L. S. X. B. -->
+        <biblio type="raw" xml:id="bibliography-aoust-2">Théorie géométrique des coordonnées curvilignes quelconques. <pubtitle>C. R.</pubtitle>, vol. 54, 461<ndash/>463, 1862.</biblio>
+        <!-- Aoust, L. S. X. B. -->
+        <biblio type="raw" xml:id="bibliography-aoust-3">Sur la courbure des surfaces. <pubtitle>C. R.</pubtitle>, vol. 57, 217<ndash/>219, 1863.</biblio>
+        <!-- The right-hand column of p. 117 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-aoust-4">Aoust, L. S. X. B. Théorie des coordonnées curvilignes quelconques. <pubtitle>Annali di Mat.</pubtitle>, vol. 6, 65<ndash/>87, 1864; ser. 2, vol. 2, 39<ndash/>64, vol. 3, 55<ndash/>69, 1868<ndash/>69; ser. 2, vol. 5, 261<ndash/>288, 1873.</biblio>
+        <biblio type="raw" xml:id="bibliography-august-1">August, T. Ueber Flächen mit gegebener Mittelpunktsfläche und über Krümmungsverwandschaft. <pubtitle>Archiv der Math. und Phys.</pubtitle>, vol. 68, 315<ndash/>352, 1882.</biblio>
+        <biblio type="raw" xml:id="bibliography-babinet-1">Babinet. Sur la courbure des surfaces. <pubtitle>C. R.</pubtitle>, vol. 49, 418<ndash/>424, 1859.</biblio>
+        <biblio type="raw" xml:id="bibliography-backlund-1">Bäcklund, A. V. Om ytar med konstant negativ kröking. <pubtitle>Lunds Univ. Årsskrift</pubtitle>, vol. 19, 1884.</biblio>
+        <biblio type="raw" xml:id="bibliography-banal-1">Banal, R. Di una classe di superficie a tre dimensioni a curvatura totale nulla. <pubtitle>Atti del Reale Instituto Veneto</pubtitle>, ser. 7, vol. 6, 998<ndash/>1004, 1895.</biblio>
+        <biblio type="raw" xml:id="bibliography-beliankin-1">Beliankén, J. Principles of the theory of the development of surfaces. Surfaces of constant curvature. (Russian). <pubtitle>Kief Univ. Reports</pubtitle>, Nos. 1 and 3; and Kief, pp. ii + 129, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-beltrami-1">Beltrami, Eugenio. Di alcune formole relative alla curvatura delle superficie. <pubtitle>Annali di Mat.</pubtitle>, vol 4, 283<ndash/>284, 1861.</biblio>
+        <!-- Beltrami, Eugenio -->
+        <biblio type="raw" xml:id="bibliography-beltrami-2">Richerche di analisi applicata alla geometria. <pubtitle>Giornale di Mat.</pubtitle>, vol. 2, 267<ndash/>282, 297<ndash/>306, 331<ndash/>339, 355<ndash/>375, 1864; vol. 3, 15<ndash/>22, 33<ndash/>41, 82<ndash/>91, 228<ndash/>240, 311<ndash/>314, 1865.</biblio>
+        <!-- Beltrami, Eugenio -->
+        <biblio type="raw" xml:id="bibliography-beltrami-3">Delle variabili complesse sopra una superficie qualunque. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 1, 329<ndash/>366, 1867.</biblio>
+        <!-- Beltrami, Eugenio -->
+        <biblio type="raw" xml:id="bibliography-beltrami-4">Sulla teorica generale dei parametri differenziali. <pubtitle>Mem. dell'Accad. di Bologna</pubtitle>, ser. 2, vol. 8, 549<ndash/>590, 1868.</biblio>
+        <!-- Beltrami, Eugenio -->
+        <biblio type="raw" xml:id="bibliography-beltrami-5">Sulla teoria generale delle superficie. <pubtitle>Atti dell'Ateneo Veneto</pubtitle>, vol. 5, 1869.</biblio>
+        <!-- Beltrami, Eugenio -->
+        <biblio type="raw" xml:id="bibliography-beltrami-6">Zur Theorie des Krümmungsmaasses. <pubtitle>Math. Annalen</pubtitle>, vol. 1, 575<ndash/>582, 1869.</biblio>
+        <biblio type="raw" xml:id="bibliography-bertrand-1">Bertrand, J. Mémoire sur la théorie des surfaces. <pubtitle>Journ. de Math.</pubtitle>, vol. 9, 133<ndash/>154, 1844.</biblio>
+
+        <!-- page 118 (PDF 132) -->
+        <biblio type="raw" xml:id="bibliography-betti-1">Betti, E. Sopra i sistemi di superficie isoterme e orthogonali. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 8, 138<ndash/>145, 1877.</biblio>
+        <biblio type="raw" xml:id="bibliography-bianchi-1">Bianchi, Luigi. Sopra la deformazione di una classe di superficie. <pubtitle>Giornale di Mat.</pubtitle>, vol. 16, 267<ndash/>269, 1878.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-2">Ueber die Flächen mit constanter negativer Krümmung. <pubtitle>Math. Annalen</pubtitle>, vol. 16, 577<ndash/>582, 1880.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-3">Sulle superficie a curvatura costante positiva. <pubtitle>Giornale di Mat.</pubtitle>, vol. 20, 287<ndash/>292, 1882.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-4">Sui sistemi tripli cicilici di superficie orthogonali. <pubtitle>Giornale di Mat.</pubtitle>, vol. 21, 275<ndash/>292, 1883; vol. 22, 333<ndash/>373, 1884.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-5">Sopra i sistemi orthogonali di Weingarten. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 4, vol. 1, 163<ndash/>166, 243<ndash/>246, 1885; <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 13, 177<ndash/>234, 1885, and ser. 2, vol. 14, 115<ndash/>130, 1886.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-6">Sopra una classe di sistemi tripli di superficie orthogonali, che contengono un sistema di elicoidi aventi a comune l'asse ed il passo. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 13, 39<ndash/>52, 1885.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-7">Sopra i sistemi tripli di superficie orthogonali che contengono un sistema di superficie pseudosferiche. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 4, vol. 2, 19<ndash/>22, 1886.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-8">Sulle forme differenziali quadratiche indefinite. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, vol. <m>4_2</m>, 278, 1888; <pubtitle>Mem. della Reale Accad. dei Lincei</pubtitle>, ser. 4, vol. 5, 539<ndash/>603, 1888.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-9">Sopra alcune nuove classi di superficie e di sistemi tripli orthogonali. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 18, 301<ndash/>358, 1890.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-10">Sopra una nuova classe di superficie appartenenti a sistemi tripli orthogonali. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 4, vol. <m>6_1</m>, 435<ndash/>438, 1890.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-11">Sulle superficie i cui piani principali hanno costante il rapporto delle distanze da un punto fisso. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 5, vol. <m>3_2</m>, 77<ndash/>84, 1894.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-12">Sulla superficie a curvatura nulla negli spazi curvatura costante. <pubtitle>Atti della Reale Accad. di Torino</pubtitle>, vol. 30, 748<ndash/>755, 1895.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-13"><pubtitle>Lezioni di geometria differenziale</pubtitle>. viii + 541 pp. Pisa, 1894. Translation into German by Max Lukat, <pubtitle>Vorlesungen über Differentialgeometrie</pubtitle>. xvi + 659 pp. Leipzig, 1896<ndash/>99.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-14">Sopra una classe di superficie collegate alle superficie pseudosferiche. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 5, vol. <m>5_1</m>, 133<ndash/>137, 1896.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-15">Nuove richerche sulle superficie pseudosferiche. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 24, 347<ndash/>386, 1896.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-16">Sur deux classes de surfaces qui engendrent par un mouvement hélicoidal une famille de Lamé. <pubtitle>Ann. Faculté des sci. de Toulouse</pubtitle>, vol. 11 H, 1<ndash/>8, 1897.</biblio>
+        <!-- The right-hand column of p. 118 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-bianchi-17">Bianchi, Luigi. Sopra le superficie a curvatura costante positiva. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 5, vol. <m>8_1</m>, 223<ndash/>228, 371<ndash/>377, 484<ndash/>489, 1899.</biblio>
+        <!-- Bianchi, Luigi -->
+        <biblio type="raw" xml:id="bibliography-bianchi-18">Sulla teoria delle transformazioni delle superficie a curvatura costante. <pubtitle>Annali di Mat.</pubtitle>, ser. 3, vol. 3, 185<ndash/>298, 1899.</biblio>
+        <biblio type="raw" xml:id="bibliography-blutel-1">Blutel, E. Sur les surfaces à lignes de courbure sphérique. <pubtitle>C. R.</pubtitle>, vol. 122, 301<ndash/>303, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-bonnet-1">Bonnet, Ossian. Mémoire sur la théorie des surfaces isothermes orthogonales. <pubtitle>Jour. de l'École Polyt.</pubtitle>, cahier 30, vol. 18, 141<ndash/>164, 1845.</biblio>
+        <!-- Bonnet, Ossian -->
+        <biblio type="raw" xml:id="bibliography-bonnet-2">Sur la théorie générale des surfaces. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 32, vol. 19, 1<ndash/>146, 1848; <pubtitle>C. R.</pubtitle>, vol. 33, 89<ndash/>92, 1851; vol. 37, 529<ndash/>532, 1853.</biblio>
+        <!-- Bonnet, Ossian -->
+        <biblio type="raw" xml:id="bibliography-bonnet-3">Sur les lignes géodésiques. <pubtitle>C. R.</pubtitle>, vol. 41, 32<ndash/>35, 1855.</biblio>
+        <!-- Bonnet, Ossian -->
+        <biblio type="raw" xml:id="bibliography-bonnet-4">Sur quelques propriétés des lignes géodésiques. <pubtitle>C. R.</pubtitle>, vol. 40, 1311<ndash/>1313, 1855.</biblio>
+        <!-- Bonnet, Ossian -->
+        <biblio type="raw" xml:id="bibliography-bonnet-5">Mémoire sur les surfaces orthogonales. <pubtitle>C. R.</pubtitle>, vol. 54, 554<ndash/>559, 655<ndash/>659, 1862.</biblio>
+        <!-- Bonnet, Ossian -->
+        <biblio type="raw" xml:id="bibliography-bonnet-6">Démonstration du théorème de Gauss relatif aux petits triangles géodésiques situés sur une surface courbe quelconque. <pubtitle>C. R.</pubtitle>, vol. 58, 183<ndash/>188, 1864.</biblio>
+        <!-- Bonnet, Ossian -->
+        <biblio type="raw" xml:id="bibliography-bonnet-7">Mémoire sur la théorie des surfaces applicables sur une surface donnée. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 41, vol. 24, 209<ndash/>230, 1865; cahier 42, vol. 25, 1<ndash/>151, 1867.</biblio>
+        <!-- Bonnet, Ossian -->
+        <biblio type="raw" xml:id="bibliography-bonnet-8">Démonstration des propriétés fondamentales du système de coordonnées polaires géodésiques. <pubtitle>C. R.</pubtitle>, vol. 97, 1422<ndash/>1424, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-bour-1">Bour, Edmond. Théorie de la déformation des surfaces. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 39, vol. 22, 1<ndash/>148, 1862.</biblio>
+        <biblio type="raw" xml:id="bibliography-brill-1">Brill, A. Zur Theorie der geodätischen Linie und des geodätischen Dreiecks. <pubtitle>Abhandl. der Kgl. Gesell. der Wissenschaften zu München</pubtitle>, vol. 14, 111<ndash/>140, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-briochi-1">Briochi, Francesco. Sulla integrazione della equazione della geodetica. <pubtitle>Annali di Sci. Mat. e Fis.</pubtitle>, vol. 4, 133<ndash/>135, 1853.</biblio>
+        <!-- Briochi, Francesco -->
+        <biblio type="raw" xml:id="bibliography-briochi-2">Sulla teoria delle coordinate curvilinee. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 1, 1<ndash/>22, 1867.</biblio>
+        <biblio type="raw" xml:id="bibliography-brisse-1">Brisse, C. Exposition analytique de la théorie des surfaces. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 2, vol. 3, 87<ndash/>146, 1874; <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 53, 213<ndash/>233, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-bukrejew-1">Bukrejew, B. Surface elements of the surface of constant curvature. (Russian). <pubtitle>Kief Univ. Reports</pubtitle>, No. 7, 4 pp., 1897.</biblio>
+        <!-- Bukrejew, B. -->
+        <biblio type="raw" xml:id="bibliography-bukrejew-2">Elements of the theory of surfaces. (Russian). <pubtitle>Kief Univ. Reports</pubtitle>, Nos. 1, 9, and 12, 1897<ndash/>99.</biblio>
+        <biblio type="raw" xml:id="bibliography-burali-forti-1">Burali-Forti, C. Sopra alcune questioni di geometria differenziale. <pubtitle>Rend. del Circolo Mat. di Palermo</pubtitle>, vol. 12, 111<ndash/>132, 1898.</biblio>
+
+        <!-- page 119 (PDF 133) -->
+        <biblio type="raw" xml:id="bibliography-burgatti-1">Burgatti, P. Sulla torsione geodetica delle linee tracciate sopra una superficie. <pubtitle>Rend. del Circolo Mat. di Palermo</pubtitle>, vol. 10, 229<ndash/>240, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-burnside-1">Burnside, W. The lines of zero length on a surface as curvilinear coordinates. <pubtitle>Mess. of Math.</pubtitle>, ser. 2, vol. 19, 99<ndash/>104, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-campbell-1">Campbell, J. Transformations which leave the lengths of arcs on surfaces unaltered. <pubtitle>Proceed. London Math. Soc.</pubtitle>, vol. 29, 249<ndash/>264, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-carda-1">Carda, K. Zur Geometrie auf Flächen constanter Krümmung. <pubtitle>Sitzungsb. der Ksl. Akad. der Wissenschaften zu Wien</pubtitle>, vol. 107, 44<ndash/>61, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-caronnet-1">Caronnet, Th. Sur les centres de courbure géodésiques. <pubtitle>C. R.</pubtitle>, vol. 115, 589<ndash/>592, 1892.</biblio>
+        <!-- Caronnet, Th. -->
+        <biblio type="raw" xml:id="bibliography-caronnet-2">Sur des couples de surfaces applicables. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 21, 134<ndash/>140, 1893.</biblio>
+        <!-- Caronnet, Th. -->
+        <biblio type="raw" xml:id="bibliography-caronnet-3">Sur les surfaces à lignes de courbure planes dans les deux systèmes et isothermes. <pubtitle>C. R.</pubtitle>, vol. 116, 1240<ndash/>1242, 1893.</biblio>
+        <!-- Caronnet, Th. -->
+        <biblio type="raw" xml:id="bibliography-caronnet-4"><pubtitle>Recherches sur les surfaces isothermiques et les surfaces dont rayons de courbure sont fonctions l'un de l'autre</pubtitle>. Thesis, 66 pp. Paris, 1894.</biblio>
+        <biblio type="raw" xml:id="bibliography-casorati-1">Casorati, Felice. Nuova definizione della curvatura delle superficie e suo confronto con quella di Gauss. <pubtitle>Reale Istituto Lombardo di sci. e let.</pubtitle>, ser. 2, vol. 22, 335<ndash/>346, 1889.</biblio>
+        <!-- Casorati, Felice -->
+        <biblio type="raw" xml:id="bibliography-casorati-2">Mesure de la courbure des surfaces suivant l'idée commune. Ses rapports avec les mesures de courbure Gaussienne et moyenne. <pubtitle>Acta Matematica</pubtitle>, vol. 14, 95<ndash/>110, 1890.</biblio>
+        <biblio type="raw" xml:id="bibliography-catalan-1">Catalan, E. Mémoire sur les surfaces dont les rayons de courbure en chaque point sont égaux et de signes contraires. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 37, vol. 21, 130<ndash/>168, 1858; <pubtitle>C. R.</pubtitle>, vol. 41, 35<ndash/>38, 274<ndash/>276, 1019<ndash/>1023, 1855.</biblio>
+        <biblio type="raw" xml:id="bibliography-cayley-1">Cayley, Arthur. On the Gaussian theory of surfaces. <pubtitle>Proceed. London Math. Soc.</pubtitle>, vol. 12, 187<ndash/>192, 1881.</biblio>
+        <!-- Cayley, Arthur -->
+        <biblio type="raw" xml:id="bibliography-cayley-2">On the geodesic curvature of a curve on a surface.<!-- The page shows a raised dot after "surface" here, read as its full stop. --> <pubtitle>Proceed. London Math. Soc.</pubtitle>, vol. 12, 110<ndash/>117, 1881.</biblio>
+        <!-- Cayley, Arthur -->
+        <biblio type="raw" xml:id="bibliography-cayley-3">On some formulæ of Codazzi and Weingarten in relation to the application of surfaces to each other. <pubtitle>Proceed. London Math. Soc.</pubtitle>, vol. 24, 210<ndash/>223, 1893.</biblio>
+        <biblio type="raw" xml:id="bibliography-cesaro-1">Cesàro, E. Theoria intrinseca delle deformazioni infinitesime. <pubtitle>Rend. dell'Accad. di Napoli</pubtitle>, ser. 2, vol. 8, 149<ndash/>154, 1894.</biblio>
+        <biblio type="raw" xml:id="bibliography-chelini-1">Chelini, D. Sulle formole fondamentali risguardanti la curvatura delle superficie e delle linee.<!-- The page shows a mark over the first e of "linee", like an accent (both OCRs read "linee"); kept as "linee". --> <pubtitle>Annali di Sci. Mat. e Fis.</pubtitle>, vol. 4, 337<ndash/>396, 1853.</biblio>
+        <!-- Chelini, D. -->
+        <biblio type="raw" xml:id="bibliography-chelini-2">Della curvatura delle superficie, con metodo diretto ed intuitivo. <pubtitle>Rend. dell'Accad. di Bologna</pubtitle>, 1868, 119; <pubtitle>Mem. dell'Accad. di Bologna</pubtitle>, ser. 2, vol. 8, 27, 1868.</biblio>
+        <!-- Chelini, D. -->
+        <biblio type="raw" xml:id="bibliography-chelini-3">Teoria delle coordinate curvilinee nello spazio e nelle superficie. <pubtitle>Mem. dell'Accad. di Bologna</pubtitle>, ser. 2, vol. 8, 483<ndash/>533, 1868.</biblio>
+        <biblio type="raw" xml:id="bibliography-christoffel-1">Christoffel, Elwin. Allgemeine Theorie der geodätische Dreiecke. <pubtitle>Abhandl. der Kgl. Akad. der Wissenschaften zu Berlin</pubtitle>, 1868, 119<ndash/>176.</biblio>
+        <biblio type="raw" xml:id="bibliography-codazzi-1">Codazzi, Delfino. Sulla teorica delle coordinate curvilinee e sull uogo de'centri di curvatura d'una superficie qualunque.<!-- As printed: "sull uogo"; should be "sul luogo". --> <pubtitle>Annali di Sci. Mat. e Fis.</pubtitle>, vol. 8, 129<ndash/>165, 1857.</biblio>
+        <!-- Codazzi, Delfino -->
+        <biblio type="raw" xml:id="bibliography-codazzi-2">Sulle coordinate curvilinee d'una superficie e dello spazio. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 1, 293<ndash/>316; vol. 2, 101<ndash/>119, 269<ndash/>287; vol. 4, 10<ndash/>24; vol. 5, 206<ndash/>222; 1867<ndash/>1871.</biblio>
+        <biblio type="raw" xml:id="bibliography-combescure-1">Combescure, E. Sur les déterminants fonctionnels et les coordonnées curvilignes. <pubtitle>Ann. de l'École Normale</pubtitle>, ser 1, vol. 4, 93<ndash/>131, 1867.</biblio>
+        <!-- Combescure, E. -->
+        <biblio type="raw" xml:id="bibliography-combescure-2">Sur un point de la théorie des surfaces. <pubtitle>C. R.</pubtitle>, vol. 74, 1517<ndash/>1520, 1872.</biblio>
+        <biblio type="raw" xml:id="bibliography-cosserat-1">Cosserat, E. Sur les congruences des droites et sur la théorie des surfaces. <pubtitle>Ann. Faculté des sci. de Toulouse</pubtitle>, vol. 7 N, 1<ndash/>62, 1893.</biblio>
+        <!-- Cosserat, E. -->
+        <biblio type="raw" xml:id="bibliography-cosserat-2">Sur la déformation infinitésimale d'une surface flexible et inextensible et sur les congruences de droites. <pubtitle>Ann. Faculté des sci. de Toulouse</pubtitle>, vol. 8 E, 1<ndash/>46, 1894.</biblio>
+        <!-- Cosserat, E. -->
+        <biblio type="raw" xml:id="bibliography-cosserat-3">Sur les surfaces rapportées à leurs lignes de longeur nulle. <pubtitle>C. R.</pubtitle>, vol. 125, 159<ndash/>162, 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-craig-1">Craig, T. Sur les surfaces à lignes de courbure isométriques. <pubtitle>C. R.</pubtitle>, vol. 123, 794<ndash/>795, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-darboux-1">Darboux, Gaston. <pubtitle>Sur les surfaces orthogonales</pubtitle>. Thesis, 45 pp. Paris, 1866.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-2">Sur une série de lignes analogues aux lignes géodésiques. <pubtitle>Ann. de l'École Normale</pubtitle>, vol. 7, 175<ndash/>180, 1870.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-3">Mémoire sur la théorie des coordonnées curvilignes et des systèmes orthogonaux. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 2, vol. 7, 101<ndash/>150, 227<ndash/>260, 275<ndash/>348, 1878.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-4">Sur les cercles géodésiques. <pubtitle>C. R.</pubtitle>, vol. 96, 54<ndash/>56, 1883.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-5">Sur les surfaces dont la courbure totale est constante. Sur les surfaces à courbure constante. Sur l'équation aux dérivées partielles des surfaces à courbure constante. <pubtitle>C. R.</pubtitle>, vol. 97, 848<ndash/>850, 892<ndash/>894, 946<ndash/>949, 1883.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-6">Sur la représentation sphérique des surfaces. <pubtitle>C. R.</pubtitle>, vol. 68, 253<ndash/>256, 1869; vol. 94, 120<ndash/>122, 158<ndash/>160, 1290<ndash/>1293, 1343<ndash/>1345, 1882; vol. 96, 366<ndash/>368, 1883; <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 5, 79<ndash/>96, 1888.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-7"><pubtitle>Leçons sur la théorie générale des surfaces et les applications géométriques du calcul infinitésimale</pubtitle>. 4 vols. Paris, 1887<ndash/>1896.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-8">Sur les surfaces dont la courbure totale est constante. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 7, 9<ndash/>18, 1890.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-9"><pubtitle>Sur une classe remarkable de courbes et de surfaces algebriques</pubtitle>. Second edition. Paris, 1896.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-10"><pubtitle>Leçons sur les systèmes orthogonaux et les coordonnées curvilignes</pubtitle>. Vol. 1. Paris, 1898.</biblio>
+
+        <!-- page 120 (PDF 134) -->
+        <!-- The left-hand column of p. 120 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-darboux-11">Darboux, Gaston. Sur les transformations des surfaces à courbure totale constante. <pubtitle>C. R.</pubtitle>, vol. 128, 953<ndash/>958, 1899.</biblio>
+        <!-- Darboux, Gaston -->
+        <biblio type="raw" xml:id="bibliography-darboux-12">Sur les surfaces à courbure constante positive. <pubtitle>C. R.</pubtitle>, vol. 128, 1018<ndash/>1024, 1899.</biblio>
+        <biblio type="raw" xml:id="bibliography-demartres-1">Demartres, G. Sur les surfaces réglées dont l'element linéaire est réductible à la forme de Liouville. <pubtitle>C. R.</pubtitle>, vol. 110, 829<ndash/>830, 1890.</biblio>
+        <biblio type="raw" xml:id="bibliography-demoulin-1">Demoulin, A. Sur la correspondence par orthogonalité des éléments. <pubtitle>C. R.</pubtitle>, vol. 116, 682<ndash/>685, 1893.</biblio>
+        <!-- Demoulin, A. -->
+        <biblio type="raw" xml:id="bibliography-demoulin-2">Sur une propriété caractéristique de l'element linéaire des surfaces de révolution. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 22, 47<ndash/>49, 1894.</biblio>
+        <!-- Demoulin, A. -->
+        <biblio type="raw" xml:id="bibliography-demoulin-3">Note sur la détermination des couples de surfaces applicables telles que la distance de deux points correspondants soit constante. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 23, 71<ndash/>75, 1895.</biblio>
+        <biblio type="raw" xml:id="bibliography-see-de-salvert">de Salvert, see (de) <xref ref="bibliography-salvert-1" text="custom">Salvert</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-see-de-tannenberg">de Tannenberg, see (de) <xref ref="bibliography-tannenberg-1" text="custom">Tannenberg</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-dickson-1">Dickson, Benjamin. On the general equations of geodesic lines and lines of curvature on surfaces. <pubtitle>Camb. and Dub. Math. Journal</pubtitle>, vol. 5, 166<ndash/>171, 1850.</biblio>
+        <biblio type="raw" xml:id="bibliography-dini-1">Dini, Ulisse. Sull'equazione differenzialle delle superficie applicabili su di una superficie data. <pubtitle>Giornale di Mat.</pubtitle>, vol. 2, 282<ndash/>288, 1864.</biblio>
+        <!-- Dini, Ulisse -->
+        <biblio type="raw" xml:id="bibliography-dini-2">Sulla teoria delle superficie. <pubtitle>Giornale di Mat.</pubtitle>, vol. 3, 65<ndash/>81, 1865.</biblio>
+        <!-- Dini, Ulisse -->
+        <biblio type="raw" xml:id="bibliography-dini-3">Ricerche sopra la teorica delle superficie. <pubtitle>Atti della Soc. Italiana dei XL</pubtitle>. Firenze, 1869.</biblio>
+        <!-- Dini, Ulisse -->
+        <biblio type="raw" xml:id="bibliography-dini-4">Sopra alcune formole generali della teoria delle superficie e loro applicazioni. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 4, 175<ndash/>206, 1870.</biblio>
+        <biblio type="raw" xml:id="bibliography-dorsten-1">van Dorsten, R. <pubtitle>Theorie der Kromming von lijnen op gebogen oppervlakken</pubtitle>. Diss. Leiden. Brill. 66 pp. 1885.</biblio>
+        <biblio type="raw" xml:id="bibliography-egorow-1">Egorow, D. On the general theory of the correspondence of surfaces. (Russian.) <pubtitle>Math. Collections, pub. by Math. Soc. of Moscow</pubtitle>, vol. 19, 86<ndash/>107, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-enneper-1">Enneper, A. Bemerkungen zur allgemeinen Theorie der Flächen. <pubtitle>Nachr. der Kgl. Gesell. der Wissenschaften zu Göttingen</pubtitle>, 1873, 785<ndash/>804.</biblio>
+        <!-- Enneper, A. -->
+        <biblio type="raw" xml:id="bibliography-enneper-2">Ueber ein geometrisches Problem. <pubtitle>Nachr. der Kgl. Gesell. der Wissenschaften zu Göttingen</pubtitle>, 1874, 474<ndash/>485.</biblio>
+        <!-- Enneper, A. -->
+        <biblio type="raw" xml:id="bibliography-enneper-3">Untersuchungen über orthogonale Flächensysteme. <pubtitle>Math. Annalen</pubtitle>, vol. 7, 456<ndash/>480, 1874.</biblio>
+        <!-- Enneper, A. -->
+        <biblio type="raw" xml:id="bibliography-enneper-4">Bemerkungen über die Biegung einiger Flächen. <pubtitle>Nachr. der Kgl. Gesell. der Wissenschaften zu Göttingen</pubtitle>, 1875, 129<ndash/>162.</biblio>
+        <!-- Enneper, A. -->
+        <biblio type="raw" xml:id="bibliography-enneper-5">Bemerkungen über einige Flächen mit constantem Krümmungsmaass. <pubtitle>Nachr. der Kgl. Gesell. der Wissenschaften zu Göttingen</pubtitle>, 1876, 597<ndash/>619.</biblio>
+        <!-- Enneper, A. -->
+        <biblio type="raw" xml:id="bibliography-enneper-6">Ueber die Flächen mit einem system sphärischer Krümmungslinien. <pubtitle>Journ. für Math.</pubtitle>, vol. 94, 329<ndash/>341, 1883.</biblio>
+        <!-- The right-hand column of p. 120 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-enneper-7">Enneper, A. Bemerkungen über einige Transformationen von Flächen. <pubtitle>Math. Annalen</pubtitle>, vol. 21, 267<ndash/>298, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-ermakoff-1">Ermakoff, W. On geodesic lines. (Russian.) <pubtitle>Math. Collections, pub. by Math. Soc. of Moscow</pubtitle>, vol. 15, 516<ndash/>580, 1890.</biblio>
+        <biblio type="raw" xml:id="bibliography-escherich-1">von Escherich, G. Die Geometrie auf den Flächen constanter negativer Krümmung. <pubtitle>Sitzungsb. der Ksl. Akad. der Wissenschaften zu Wien</pubtitle>, vol. 69, part II, 497<ndash/>526, 1874.</biblio>
+        <!-- von Escherich, G. -->
+        <biblio type="raw" xml:id="bibliography-escherich-2">Ableitung des allgemeinen Ausdruckes für das Krümmungsmaass der Flächen. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 57, 385<ndash/>392, 1875.</biblio>
+        <biblio type="raw" xml:id="bibliography-fibbi-1">Fibbi, C. Sulle superficie che contengono un sistema di geodetiche a torsione costante. <pubtitle>Annali della Reale Scuola Norm. di Pisa</pubtitle>, vol. 5, 79<ndash/>164, 1888.</biblio>
+        <biblio type="raw" xml:id="bibliography-firth-1">Firth, W. On the measure of curvature of a surface referred to polar coordinates. <pubtitle>Oxford, Camb., and Dub. Mess.</pubtitle>, vol. 5, 66<ndash/>76, 1869.</biblio>
+        <biblio type="raw" xml:id="bibliography-fouche-1">Fouché, M. Sur les systèmes des surfaces triplement orthogonales où les surfaces d'une même famille admettent la même représentation sphérique de leurs lignes de courbure. <pubtitle>C. R.</pubtitle>, vol. 126, 210<ndash/>213, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-frattini-1">Frattini, G. Alcune formole spettanti alla teoria infinitesimale delle superficie. <pubtitle>Giornale di Mat.</pubtitle>, vol. 13, 161<ndash/>167, 1875.</biblio>
+        <!-- Frattini, G. -->
+        <biblio type="raw" xml:id="bibliography-frattini-2">Un esempio sulla teoria delle coordinate curvilinee applicata al calcolo integrale. <pubtitle>Giornale di Mat.</pubtitle>, vol. 15, 1<ndash/>27, 1877.</biblio>
+        <biblio type="raw" xml:id="bibliography-frobenius-1">Frobenius, G. Ueber die in der Theorie der Flächen auftretenden Differentialparameter. <pubtitle>Journ. für Math.</pubtitle>, vol. 110, 1<ndash/>36, 1892.</biblio>
+        <biblio type="raw" xml:id="bibliography-gauss-1">Gauss, K. F. Allgemeine Auflösung der Aufgabe: Die Theile einer gegebenen Fläche auf einer anderen gegebenen Fläche so abzubilden, dass die Abbildung dem Abgebildeten in den kleinsten Theilen ähnlich wird. <pubtitle>Astronomische Abhandlungen</pubtitle>, vol. 3, edited by H. C. Schumacher, Altona, 1825. The same, <pubtitle>Gauss's Works</pubtitle>, vol. 4, 189<ndash/>216, 1880; <pubtitle>Ostwald's Klassiker</pubtitle>, No. 55, edited by A. Wangerin, 57<ndash/>81, 1894.</biblio>
+        <biblio type="raw" xml:id="bibliography-geiser-1">Geiser, C. F. Sur la théorie des systèmes triples orthogonaux. <pubtitle>Bibliothèque universelle, Archives des sciences</pubtitle>, ser. 4, vol. 6, 363<ndash/>364, 1898.</biblio>
+        <!-- Geiser, C. F. -->
+        <biblio type="raw" xml:id="bibliography-geiser-2">Zur Theorie der tripelorthogonalen Flächensysteme. <pubtitle>Vierteljahrschrift der Naturf. Gesell. in Zurich</pubtitle>, vol. 43, 317<ndash/>326, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-germain-1">Germain, Sophie. Mémoire sur la courbure des surfaces. <pubtitle>Journ. für Math.</pubtitle>, vol. 7, 1<ndash/>29, 1831.</biblio>
+        <biblio type="raw" xml:id="bibliography-gilbert-1">Gilbert, P. Sur l'emploi des cosinus directeurs de la normale dans la théorie de la courbure des surfaces. <pubtitle>Ann. de la Soc. sci. de Bruxelles</pubtitle>, vol. 18 B, 1<ndash/>24, 1894.</biblio>
+        <!-- Genty is printed after Gilbert, out of alphabetical order. -->
+        <biblio type="raw" xml:id="bibliography-genty-1">Genty, E. Sur les surfaces à courbure totale constante. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 22, 106<ndash/>109, 1894.</biblio>
+
+        <!-- page 121 (PDF 135) -->
+        <!-- The left-hand column of p. 121 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-genty-2">Genty, E. Sur la déformation infinitésimale de surfaces. <pubtitle>Ann. de la Faculté des sci. de Toulouse</pubtitle>, vol. 9 E, 1<ndash/>11, 1895.</biblio>
+        <biblio type="raw" xml:id="bibliography-goursat-1">Goursat, E. Sur les systèmes orthogonaux. <pubtitle>C. R.</pubtitle>, vol. 121, 883<ndash/>884, 1895.</biblio>
+        <!-- Goursat, E. -->
+        <biblio type="raw" xml:id="bibliography-goursat-2">Sur les équations d'une surface rapportée à ses lignes de longueur nulle. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 26, 83<ndash/>84, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-grassmann-1">Grassmann, H. <pubtitle>Anwendung der Ausdehnungslehre auf die allgemeine Theorie der Raumcurven und krummen Flächen</pubtitle>. Diss. Halle, 1893.</biblio>
+        <biblio type="raw" xml:id="bibliography-guichard-1">Guichard, C. Surfaces rapportées à leur lignes asymptotiques et congruences rapportées à leurs dévéloppables. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 6, 333<ndash/>348, 1889.</biblio>
+        <!-- Guichard, C. -->
+        <biblio type="raw" xml:id="bibliography-guichard-2">Recherches sur les surfaces à courbure totale constante et certaines surfaces qui s'y rattachent. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 7, 233<ndash/>264, 1890.</biblio>
+        <!-- Guichard, C. -->
+        <biblio type="raw" xml:id="bibliography-guichard-3">Sur les surfaces qui possèdent un réseau de géodésiques conjuguées. <pubtitle>C. R.</pubtitle>, vol. 110, 995<ndash/>997, 1890.</biblio>
+        <!-- Guichard, C. -->
+        <biblio type="raw" xml:id="bibliography-guichard-4">Sur la déformation des surfaces. <pubtitle>Journ. de Math.</pubtitle>, ser. 5, vol. 2, 123<ndash/>215, 1896.</biblio>
+        <!-- Guichard, C. -->
+        <biblio type="raw" xml:id="bibliography-guichard-5">Sur les surfaces à courbure totale constante. <pubtitle>C. R.</pubtitle>, vol. 126, 1556<ndash/>1558, 1616<ndash/>1618, 1898.</biblio>
+        <!-- Guichard, C. -->
+        <biblio type="raw" xml:id="bibliography-guichard-6">Sur les systémes orthogonaux et les systémes cycliques.<!-- As printed: "systémes" (acute accent), twice; elsewhere the list prints "systèmes". --> <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 14, 467<ndash/>516, 1897; vol. 15, 179<ndash/>227, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-guldberg-1">Guldberg, Alf. Om Bestemmelsen af de geodaetiske Linier paa visse specielle Flader. <pubtitle>Nyt Tidsskrift for Math. Kjöbenhavn</pubtitle>, vol. 6 B, 1<ndash/>6, 1895.</biblio>
+        <biblio type="raw" xml:id="bibliography-hadamard-1">Hadamard, J. Sur les lignes géodésiques des surfaces spirales et les équations différentielles qui s'y rapportent. <pubtitle>Procès verbeaux de la Soc. des sci. de Bordeaux</pubtitle>, 1895<ndash/>96, 55<ndash/>58.</biblio>
+        <!-- Hadamard, J. -->
+        <biblio type="raw" xml:id="bibliography-hadamard-2">Sur les lignes géodésiques des surfaces à courbures opposées. <pubtitle>C. R.</pubtitle>, vol. 124, 1503<ndash/>1505, 1897.</biblio>
+        <!-- Hadamard, J. -->
+        <biblio type="raw" xml:id="bibliography-hadamard-3">Les surfaces à courbures opposées et leurs lignes géodésiques. <pubtitle>Journ. de Math.</pubtitle>, ser. 5, vol. 4, 27<ndash/>73, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-haenig-1">Haenig, Conrad. <pubtitle>Ueber Hansen's Methode, ein geodätisches Dreieck auf die Kugel oder in die Ebene zu übertragen</pubtitle>. Diss., 36 pp., Leipzig, 1888.</biblio>
+        <biblio type="raw" xml:id="bibliography-hansen-1">Hansen, P. A. Geodätische Untersuchungen<!-- As printed: no full stop after "Untersuchungen". --> <pubtitle>Abhandl. der Kgl. Gesell. der Wissenschaften zu Leipsig</pubtitle>, vol. 18, 1865; vol. 9, 1<ndash/>184, 1868.</biblio>
+        <biblio type="raw" xml:id="bibliography-hathaway-1">Hathaway, A. Orthogonal surfaces. <pubtitle>Proc. Indiana Acad.</pubtitle>, 1896, 85<ndash/>86.</biblio>
+        <biblio type="raw" xml:id="bibliography-hatzidakis-1">Hatzidakis, J. N. Ueber einige Eigenschaften der Flächen mit constantem Krümmungsmaass. <pubtitle>Journ. für Math.</pubtitle>, vol. 88, 68<ndash/>73, 1880.</biblio>
+        <!-- Hatzidakis, J. N. -->
+        <biblio type="raw" xml:id="bibliography-hatzidakis-2">Ueber die Curven, welche sich so bewegen können, dass sie stets geodätische Linien der von ihnen erzeugten Flächen bleiben. <pubtitle>Journ. für Math.</pubtitle>, vol. 95, 120<ndash/>139, 1883.</biblio>
+        <!-- The right-hand column of p. 121 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-hatzidakis-3">Hatzidakis, J. N. Biegung mit Erhaltung der Hauptkrümmungsradien. <pubtitle>Journ. für Math.</pubtitle>, vol. 117, 42<ndash/>56, 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-hilbert-1">Hilbert, D. Ueber Flächen von constanter Gaussscher Krümmung. <pubtitle>Trans. Amer. Math. Society</pubtitle>, vol. 2, 87<ndash/>99, 1901.</biblio>
+        <biblio type="raw" xml:id="bibliography-hirst-1">Hirst, T. Sur la courbure d'une série de surfaces et de lignes. <pubtitle>Annali di Mat.</pubtitle>, vol. 2, 95<ndash/>112, 148<ndash/>167, 1859.</biblio>
+        <biblio type="raw" xml:id="bibliography-hoppe-1">Hoppe, R. Zum Problem des dreifach orthogonalen Flächensystems. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 55, 362<ndash/>391, 1873; vol. 56, 153<ndash/>163, 1874; vol. 57, 89<ndash/>107, 255<ndash/>277, 366<ndash/>385, 1875; vol. 58, 37<ndash/>48, 1875.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-2">Principien der Flächentheorie. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 59, 225<ndash/>323, 1876; Leipzig, Koch, 179 pp. 1876.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-3">Geometrische Deutung der Fundamentalgrössen zweiter Ordnung der Flächentheorie. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 60, 65<ndash/>71, 1876.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-4">Nachträge zur Curven- und Flächentheorie. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 60, 376<ndash/>404, 1877.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-5">Ueber die kürzesten Linien auf den Mittelpunktsflächen. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 63, 81<ndash/>93, 1879.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-6">Untersuchungen über kürzeste Linien. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 64, 60<ndash/>74, 1879.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-7">Ueber die Bedingung, welcher eine Flächenschaar genügen muss, um einen dreifach orthogonalen system anzugehören. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 63, 285<ndash/>294, 1879.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-8">Nachtrag zur Flächentheorie. <pubtitle>Archiv für Math. und Phys.</pubtitle>, vol. 68, 439<ndash/>440, 1882.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-9">Ueber die sphärische Darstellung der asymptotischen Linien einer Fläche. <pubtitle>Archiv für Math. und Phys.</pubtitle>, ser. 2, vol. 10, 443<ndash/>446, 1891.</biblio>
+        <!-- Hoppe, R. -->
+        <biblio type="raw" xml:id="bibliography-hoppe-10">Eine neue Beziehung zwischen den Krümmungen von Curven und Flächen. <pubtitle>Archiv für Math. und Phys.</pubtitle>, ser. 2, vol. 16, 112, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-jacobi-1">Jacobi, C. G. J. Demonstratio et amplificatio nova theorematis Gaussiani de quadratura integra trianguli in data superficie e lineis brevissimis formati. <pubtitle>Journ. für Math.</pubtitle>, vol. 16, 344<ndash/>350, 1837.</biblio>
+        <biblio type="raw" xml:id="bibliography-jamet-1">Jamet, V. Sur la théorie des lignes géodésiques. <pubtitle>Marseille Annales</pubtitle>, vol. 8, 117<ndash/>128, 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-joachimsthal-1">Joachimsthal, F. Demonstrationes theorematum ad superficies curvas spectantium. <pubtitle>Journ. für Math.</pubtitle>, vol. 30, 347<ndash/>350, 1846.</biblio>
+        <!-- Joachimsthal, F. -->
+        <biblio type="raw" xml:id="bibliography-joachimsthal-2"><pubtitle>Anwendung der Differential- und Integralrechnung auf die allgemeine Theorie der Flächen und Linien doppelter Krümmung</pubtitle>. Leipzig, Teubner, first ed., 1872; second ed., 1881; third ed., x + 308 pp., revised by L. Natani, 1890.</biblio>
+
+        <!-- page 122 (PDF 136) -->
+        <biblio type="raw" xml:id="bibliography-knoblauch-1">Knoblauch, Johannes. <pubtitle>Einleitung in die allegemeine Theorie der krummen Flächen</pubtitle>. Leipzig, Teubner, viii + 267 pp., 1888.</biblio>
+        <!-- Knoblauch, Johannes -->
+        <biblio type="raw" xml:id="bibliography-knoblauch-2">Ueber Fundamentalgrössen in der Flächentheorie. <pubtitle>Journ. für Math.</pubtitle>, vol. 103, 25<ndash/>39, 1888.<!-- The volume's middle digit is unclear on the scan (0 is clear, then 3 or 8); read 103, as Motoda's entry on p. 123 cites this paper. --></biblio>
+        <!-- Knoblauch, Johannes -->
+        <biblio type="raw" xml:id="bibliography-knoblauch-3">Ueber die geometrische Bedeutung der flächentheoretischen Fundamentalgleichungen. <pubtitle>Acta Mathematica</pubtitle>, vol. 15, 249<ndash/>257, 1891.</biblio>
+        <biblio type="raw" xml:id="bibliography-konigs-1">Königs, G. Résumé d'un mémoire sur les lignes géodésiques. <pubtitle>Ann. Faculté des sci. de Toulouse</pubtitle>, vol. 6 P, 1<ndash/>34, 1892.</biblio>
+        <!-- Königs, G. -->
+        <biblio type="raw" xml:id="bibliography-konigs-2">Une théorème de géométrie infinitesimale. <pubtitle>C. R.</pubtitle>, vol. 116, 569, 1893.</biblio>
+        <!-- Königs, G. -->
+        <biblio type="raw" xml:id="bibliography-konigs-3">Mémoire sur les lignes géodésiques. <pubtitle>Mém. présentés par savants à l'Acad. des sci. de l'Inst. de France</pubtitle>, vol. 31, No. 6, 318 pp., 1894.</biblio>
+        <biblio type="raw" xml:id="bibliography-kommerell-1">Kommerell, V. <pubtitle>Beiträge zur Gauss'schen Flächentheorie</pubtitle>. Diss., iii + 46 pp., Tübingen, 1890.</biblio>
+        <!-- Kommerell, V. -->
+        <biblio type="raw" xml:id="bibliography-kommerell-2">Eine neue Formel für die mittlere Krümmung und das Krümmungsmaass einer Fläche. <pubtitle>Zeitschrift für Math. und Phys.</pubtitle>, vol. 41, 123<ndash/>126, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-kottfritzsch-1">Köttfritzsch, Th. Zur Frage über isotherme Coordinatensysteme. <pubtitle>Zeitschrift für Math. und Phys.</pubtitle>, vol. 19, 265<ndash/>270, 1874.</biblio>
+        <biblio type="raw" xml:id="bibliography-kummer-1">Kummer, E. E. Allgemeine Theorie der geradlinigen Strahlensysteme. <pubtitle>Journ. für Math.</pubtitle>, vol. 57, 189<ndash/>230, 1860.</biblio>
+        <biblio type="raw" xml:id="bibliography-laguerre-1">Laguerre. Sur les formules fondamentales de la théorie des surfaces. <pubtitle>Nouv. Ann. de Math.</pubtitle>, ser. 2, vol. 11, 60<ndash/>66, 1872.</biblio>
+        <biblio type="raw" xml:id="bibliography-lamarle-1">Lamarle, E. Exposé géometrique du calcul differential et integral. Chaps. x<ndash/>xiii. <pubtitle>Mém. couronnés et autr. mém. publ. par l'Acad. Royale de Belgique</pubtitle>, vol. 15, 418<ndash/>605, 1863.</biblio>
+        <biblio type="raw" xml:id="bibliography-lame-1">Lamé, Gabriel. Mémoire sur les coordonnées curvilignes. <pubtitle>Journ. de Math.</pubtitle>, vol. 5, 313<ndash/>347, 1840.</biblio>
+        <!-- Lamé, Gabriel -->
+        <biblio type="raw" xml:id="bibliography-lame-2"><pubtitle>Leçons sur les coordonnées curvilignes</pubtitle>. Paris, 1859.</biblio>
+        <biblio type="raw" xml:id="bibliography-lecornu-1">Lecornu, L. Sur l'équilibre des surfaces flexibles et inextensibles. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 48, vol. 29, 1<ndash/>109, 1880.</biblio>
+        <biblio type="raw" xml:id="bibliography-legoux-1">Legoux, A. Sur l'integration de l'équation <m>ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2</m>. <pubtitle>Ann. de la Faculté des sci. de Toulouse</pubtitle>, vol. 8 F, 1<ndash/>2, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-levy-l-1">Lévy, L. Sur les systèmes de surfaces triplement orthogonaux. <pubtitle>Mém. couronnés et mém. des sav. publiés par l'Acad. Royale de Belgique</pubtitle>, vol. 54, 92 pp., 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-levy-m-1">Lévy, Maurice. <pubtitle>Sur une transformation des coordonnées curvilignes orthogonales et sur les coordonnées curvilignes comprenant une famille quelconque de surfaces du second ordre</pubtitle>. Thesis, 83 pp., Paris, 1867.</biblio>
+        <!-- Lévy, Maurice -->
+        <biblio type="raw" xml:id="bibliography-levy-m-2">Mémoire sur les coordonnées curvilignes orthogonales. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 43, vol. 26, 157<ndash/>200, 1870.</biblio>
+        <!-- The right-hand column of p. 122 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-levy-m-3">Lévy, Maurice. Sur une application industrielle du théorème de Gauss relatif à la courbure des surfaces. <pubtitle>C. R.</pubtitle>, vol. 86, 111<ndash/>113, 1878.</biblio>
+        <biblio type="raw" xml:id="bibliography-lie-1">Lie, Sophus. Ueber Flächen, deren Krümmungsradien durch eine Relation verknüpft sind.<!-- A speck before "Archiv" on the page, not a mark of the text. --> <pubtitle>Archiv for Math. og Nat., Christiania</pubtitle>, vol. 4, 507<ndash/>512, 1879.</biblio>
+        <!-- Lie, Sophus -->
+        <biblio type="raw" xml:id="bibliography-lie-2">Zur Theorie der Flächen constanter Krümmung. <pubtitle>Archiv for Math. og Nat., Christiania</pubtitle>, vol. 4, 345<ndash/>354, 355<ndash/>366, 1879; vol. 5, 282<ndash/>306, 328<ndash/>358, 518<ndash/>541, 1881.</biblio>
+        <!-- Lie, Sophus -->
+        <biblio type="raw" xml:id="bibliography-lie-3">Untersuchungen über geodätische Curven. <pubtitle>Math. Annalen</pubtitle>, vol. 20, 357<ndash/>454, 1882.</biblio>
+        <!-- Lie, Sophus -->
+        <biblio type="raw" xml:id="bibliography-lie-4">Zur Geometrie einer Monge'schen Gleichung. <pubtitle>Berichte der Kgl. Gesell. der Wissenschaften zu Leipzig</pubtitle>, vol. 50, 1<ndash/>2, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-lilienthal-1">von Lilienthal, Reinhold. Allgemeine Eigenschaften von Flächen, deren Coordinaten sich durch reellen Teile dreier analytischer Functionen einer complexen Veränderlichen darstellen lassen. <pubtitle>Journ. für Math.</pubtitle>, vol. 98, 131<ndash/>147, 1885.</biblio>
+        <!-- von Lilienthal, Reinhold -->
+        <biblio type="raw" xml:id="bibliography-lilienthal-2"><pubtitle>Untersuchungen zur allgemeinen Theorie der krummen Oberflächen und geradlinigen Strahlensysteme</pubtitle>. Bonn, E. Weber, 112 pp., 1886.</biblio>
+        <!-- von Lilienthal, Reinhold -->
+        <biblio type="raw" xml:id="bibliography-lilienthal-3">Zur Theorie der Krümmungsmittelpunktsflächen. <pubtitle>Math. Annalen</pubtitle>, vol. 30, 1<ndash/>14, 1887.</biblio>
+        <!-- von Lilienthal, Reinhold -->
+        <biblio type="raw" xml:id="bibliography-lilienthal-4">Ueber die Krümmung der Curvenschaaren. <pubtitle>Math. Annalen</pubtitle>, vol. 32, 545<ndash/>565, 1888.</biblio>
+        <!-- von Lilienthal, Reinhold -->
+        <biblio type="raw" xml:id="bibliography-lilienthal-5">Zur Krümmungstheorie der Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 104, 341<ndash/>347, 1889.</biblio>
+        <!-- von Lilienthal, Reinhold -->
+        <biblio type="raw" xml:id="bibliography-lilienthal-6">Zur Theorie des Krümmungsmaasses der Flächen. <pubtitle>Acta Mathematica</pubtitle>, vol. 16, 143<ndash/>152, 1892.</biblio>
+        <!-- von Lilienthal, Reinhold -->
+        <biblio type="raw" xml:id="bibliography-lilienthal-7">Ueber geodätische Krümmung. <pubtitle>Math. Annalen</pubtitle>, vol. 42, 505<ndash/>525, 1893.</biblio>
+        <!-- von Lilienthal, Reinhold -->
+        <biblio type="raw" xml:id="bibliography-lilienthal-8">Ueber die Bedingung, unter der eine Flächenschaar einem dreifach orthogonalen Flächensystem angehört. <pubtitle>Math. Annalen</pubtitle>, vol. 44, 449<ndash/>457, 1894.</biblio>
+        <biblio type="raw" xml:id="bibliography-lipschitz-1">Lipschitz, Rudolf. Beitrag zur Theorie der Krümmung. <pubtitle>Journ. für Math.</pubtitle>, vol. 81, 230<ndash/>242, 1876.</biblio>
+        <!-- Lipschitz, Rudolf -->
+        <biblio type="raw" xml:id="bibliography-lipschitz-2">Untersuchungen über die Bestimmung von Oberflächen mit vorgeschriebenen, die Krümmungsverhältnisse betreffenden Eigenschaften. <pubtitle>Sitzungsb. der Kgl. Akad. der Wissenschaften zu Berlin</pubtitle>, 1882, 1077<ndash/>1087; 1883, 169<ndash/>188.</biblio>
+        <!-- Lipschitz, Rudolf -->
+        <biblio type="raw" xml:id="bibliography-lipschitz-3">Untersuchungen über die Bestimmung von Oberflächen mit vorgeschriebenem Ausdruck des Linearelements. <pubtitle>Sitzungsb. der Kgl. Akad. der Wissenschaften zu Berlin</pubtitle>, 1883, 541<ndash/>560.</biblio>
+        <!-- Lipschitz, Rudolf -->
+        <biblio type="raw" xml:id="bibliography-lipschitz-4">Zur Theorie der krummen Oberflächen. <pubtitle>Acta Mathematica</pubtitle>, vol. 10, 131<ndash/>136, 1887.</biblio>
+        <biblio type="raw" xml:id="bibliography-liouville-j-1">Liouville, Joseph. Sur un théorème de M. Gauss concernant le produit des deux rayons de courbure principaux en chaque point d'une surface. <pubtitle>Journ. de Math.</pubtitle>, vol. 12, 291<ndash/>304, 1847.</biblio>
+
+        <!-- page 123 (PDF 137) -->
+        <!-- The left-hand column of p. 123 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-liouville-j-2">Liouville, Joseph. Sur la théorie générale des surfaces. <pubtitle>Journ. de Math.</pubtitle>, vol. 16, 130<ndash/>132, 1851.</biblio>
+        <!-- Liouville, Joseph -->
+        <biblio type="raw" xml:id="bibliography-liouville-j-3">Notes on Monge's Applications, see <xref ref="bibliography-monge-1" text="custom">Monge</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-liouville-r-1">Liouville, R. Sur le caractère auquel se reconnaît l'équation differentielle d'un système géodésique. <pubtitle>C. R.</pubtitle>, vol. 108, 495<ndash/>496, 1889.</biblio>
+        <!-- Liouville, R. -->
+        <biblio type="raw" xml:id="bibliography-liouville-r-2">Sur les représentations géodésiques des surfaces. <pubtitle>C. R.</pubtitle>, vol. 108, 335<ndash/>337, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-loria-1">Loria, G. Sulla teoria della curvatura delle superficie. <pubtitle>Rivista di Mat. Torino</pubtitle>, vol. 2, 84<ndash/>95, 1892.</biblio>
+        <!-- Loria, G. -->
+        <biblio type="raw" xml:id="bibliography-loria-2"><pubtitle>Il passato ed il presente d. pr. Teorie geometriche</pubtitle>. 2nd ed., 346 pp. Turin, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-luroth-1">Lüroth, J. Verallgemeinerung des Problems der kürzesten Linien. <pubtitle>Zeitschrift für Math. und Phys.</pubtitle>, vol. 13, 156<ndash/>160, 1868.</biblio>
+        <biblio type="raw" xml:id="bibliography-mahler-1">Mahler, E. Ueber allgemeine Flächentheorie. <pubtitle>Archiv für Math. and Phys.</pubtitle>, vol. 57, 96<ndash/>97, 1881.</biblio>
+        <!-- Mahler, E. -->
+        <biblio type="raw" xml:id="bibliography-mahler-2"><pubtitle>Die Fundamentalsätze der allgemeinen Flächentheorie</pubtitle>. Vienna; Heft. I, 1880; Heft. II, 1881.</biblio>
+        <biblio type="raw" xml:id="bibliography-mangeot-1">Mangeot, S. Sur les éléments de la courbure des courbes et surfaces. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 10, 87<ndash/>89, 1893.</biblio>
+        <biblio type="raw" xml:id="bibliography-mangoldt-1">von Mangoldt, H. Ueber diejenigen Punkte auf positiv gekrümmten Flächen, welche die Eigenschaft haben, dass die von ihnen ausgehenden geodätischen Linien nie aufhören, kürzeste Linien zu sein. <pubtitle>Journ. für Math.</pubtitle>, vol. 91, 23<ndash/>53, 1881.</biblio>
+        <!-- von Mangoldt, H. -->
+        <biblio type="raw" xml:id="bibliography-mangoldt-2">Ueber die Klassification der Flächen nach der Verschiebbarkeit ihrer geodätischen Dreiecke. <pubtitle>Journ. für Math.</pubtitle>, vol. 94, 21<ndash/>40, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-maxwell-1">Maxwell, J. Clerk. On the Transformation of Surfaces by Bending. <pubtitle>Trans. of Camb. Philos. Soc.</pubtitle>, vol. 9, 445<ndash/>470, 1856.</biblio>
+        <biblio type="raw" xml:id="bibliography-minding-1">Minding, Ferdinand. Ueber die Biegung gewisser Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 18, 297<ndash/>302, 365<ndash/>368, 1838.</biblio>
+        <!-- Minding, Ferdinand -->
+        <biblio type="raw" xml:id="bibliography-minding-2">Wie sich entscheiden lässt, ob zwei gegebone krumme Flächen auf einander abwickelbar sind oder nicht; nebst Bemerkungen über die Flächen von veränderlichen Krümmungsmaasse.<!-- As printed: "gegebone"; should be "gegebene". --> <pubtitle>Journ. für Math.</pubtitle>, vol. 19, 370<ndash/>387, 1839.</biblio>
+        <!-- Minding, Ferdinand -->
+        <biblio type="raw" xml:id="bibliography-minding-3">Beiträge zur Theorie der kürzesten Linien auf krummen Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 20, 323<ndash/>327, 1840.</biblio>
+        <!-- Minding, Ferdinand -->
+        <biblio type="raw" xml:id="bibliography-minding-4">Ueber einen besondern Fall bei der Abwickelung krummer Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 20, 171<ndash/>172, 1840.</biblio>
+        <!-- Minding, Ferdinand -->
+        <biblio type="raw" xml:id="bibliography-minding-5">Ueber die mittlere Krümmung der Flächen. <pubtitle>Bull. de l'Acad. Imp. de St. Petersburg</pubtitle>, vol. 20, 1875.</biblio>
+        <!-- Minding, Ferdinand -->
+        <biblio type="raw" xml:id="bibliography-minding-6">Zur Theorie der Curven kürzesten Umrings, bei gegebenem Flächeninhalt, auf krummen Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 86, 279<ndash/>289, 1879.</biblio>
+        <biblio type="raw" xml:id="bibliography-mlodzieiowski-1">Mlodzieiowski, B. Sur la déformation des surfaces. <pubtitle>Bull. de sci. Math.</pubtitle>, ser. 2, vol. 15, 97<ndash/>101, 1891.</biblio>
+        <biblio type="raw" xml:id="bibliography-monge-1">Monge, Gaspard. <pubtitle>Applications de l'Analyse à la Géométrie</pubtitle>; revue, corrigée et annotée par J. Liouville. Paris; fifth ed., 1850.</biblio>
+        <biblio type="raw" xml:id="bibliography-motoda-1">Motoda, T. Note to J. Knoblauch's paper, <q>Ueber Fundamentalgrössen in der Flächentheorie</q> in <pubtitle>Journ. für Math.</pubtitle>, vol. 103. <pubtitle>Journ. of the Phil. Soc. in Tokio</pubtitle>, 3 pp., 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-moutard-1">Moutard, T. F. Lignes de courbure d'une classe de surfaces du quatrième ordre. <pubtitle>C. R.</pubtitle>, vol. 59, 243, 1864.</biblio>
+        <!-- Moutard, T. F. -->
+        <biblio type="raw" xml:id="bibliography-moutard-2">Note sur la transformation par rayons vecteurs reciproques. <pubtitle>Nouv. Ann. de Math.</pubtitle> ser. 2, vol. 3, 306<ndash/>309, 1864.</biblio>
+        <!-- Moutard, T. F. -->
+        <biblio type="raw" xml:id="bibliography-moutard-3">Sur les surface anallagmatique du quatrième ordre. <pubtitle>Nouv. Ann. de Math.</pubtitle> Ser. 2, vol. 3, 536<ndash/>539, 1864.</biblio>
+        <!-- Moutard, T. F. -->
+        <biblio type="raw" xml:id="bibliography-moutard-4">Sur la déformation des surfaces. <pubtitle>Bull. de la Soc. Philomatique</pubtitle>, p. 45, 1869.</biblio>
+        <!-- Moutard, T. F. -->
+        <!-- The formula is set in the line of text (the fraction ends one line, "= λ(x, y)" begins the next). -->
+        <!-- As printed: the first fraction is 1 over x (the glyph matches the x of "dx" on a 600-dpi zoom); Moutard's equation has 1 over z. -->
+        <biblio type="raw" xml:id="bibliography-moutard-5">Sur la construction des équations de la forme <m>\frac{1}{x} \cdot \frac{d^2 z}{dx\,dy} = \lambda(x, y)</m>, qui admettent une intégrale générale explicite. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 45, vol. 28, 1<ndash/>11, 1878.</biblio>
+        <!-- Nannei is printed before Naccari, out of alphabetical order. -->
+        <biblio type="raw" xml:id="bibliography-nannei-1">Nannei, E. Le superficie ipercicliche. <pubtitle>Rend. dell'Accad. di Napoli</pubtitle>, ser. 2, vol. 2, 119<ndash/>121, 1888; <pubtitle>Giornale di Mat.</pubtitle>, vol. 26, 201<ndash/>233, 1888.</biblio>
+        <biblio type="raw" xml:id="bibliography-naccari-1">Naccari, G. Deduzione delle principali formule relative alla curvatura della superficie in generale e dello sferoide in particolare con applicazione al meridiano di Venezia. <pubtitle>L'Ateneo Veneto</pubtitle>, ser. 17, vol. 1, 237<ndash/>249, 1893; vol. 2, 133<ndash/>161, 1893.</biblio>
+        <biblio type="raw" xml:id="bibliography-padova-1">Padova, E. Sopra un teorema di geometria differenziale. <pubtitle>Reale Ist. Lombardo di sci. e let.</pubtitle>, vol. 23, 840<ndash/>844, 1890.</biblio>
+        <!-- Padova, E. -->
+        <biblio type="raw" xml:id="bibliography-padova-2">Sulla teoria generale delle superficie. <pubtitle>Mem. della R. Accad. dell' Ist. di Bologna</pubtitle>, ser. 4, vol. 10, 745<ndash/>772, 1890.</biblio>
+        <biblio type="raw" xml:id="bibliography-pellet-1">Pellet, A. Mém. sur la théorie des surfaces et des courbes. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 14, 287<ndash/>310, 1897.</biblio>
+        <!-- Pellet, A. -->
+        <biblio type="raw" xml:id="bibliography-pellet-2">Sur les surfaces de Weingarten. <pubtitle>C. R.</pubtitle>, vol. 125, 601<ndash/>602, 1897.</biblio>
+        <!-- Pellet, A. -->
+        <biblio type="raw" xml:id="bibliography-pellet-3">Sur les systèmes de surfaces orthogonales et isothermes. <pubtitle>C. R.</pubtitle>, vol. 124, 552<ndash/>554, 1897.</biblio>
+        <!-- Pellet, A. -->
+        <biblio type="raw" xml:id="bibliography-pellet-4">Sur les surfaces ayant même représentation sphérique. <pubtitle>C. R.</pubtitle>, vol. 124, 1291<ndash/>1294, 1897.</biblio>
+        <!-- Pellet, A. -->
+        <biblio type="raw" xml:id="bibliography-pellet-5">Sur les surfaces isometriques. <pubtitle>C. R.</pubtitle>, vol. 124, 1337<ndash/>1339, 1897.</biblio>
+        <!-- Pellet, A. -->
+        <biblio type="raw" xml:id="bibliography-pellet-6">Sur la théorie des surfaces. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 26, 138<ndash/>159, 1898; <pubtitle>C. R.</pubtitle>, vol. 124, 451<ndash/>452, 739<ndash/>741, 1897; Thesis, Paris, 1878.</biblio>
+        <!-- Pellet, A. -->
+        <biblio type="raw" xml:id="bibliography-pellet-7">Sur les surfaces applicables sur une surface de revolution. <pubtitle>C. R.</pubtitle>, vol. 125, 1159<ndash/>1160, 1897; vol. 126, 392<ndash/>394, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-peter-1">Peter, A. Die Flächen, deren Haupttangentencurven linearen Complexen angehören. <pubtitle>Archiv for Math. og Nat., Christiania</pubtitle>, vol. 17, No. 8, 1<ndash/>91, 1895.</biblio>
+
+        <!-- page 124 (PDF 138) -->
+        <biblio type="raw" xml:id="bibliography-petot-1">Petot, A. Sur les surfaces dont l'élément lineaire est reductible a la forme <m>ds^2 = F(U + V)(du^2 + dv^2)</m>. <pubtitle>C. R.</pubtitle>, vol. 110, 830<ndash/>833, 1890.</biblio>
+        <biblio type="raw" xml:id="bibliography-picard-1">Picard, Émile. Surfaces applicables. <pubtitle>Traité d'Analyse</pubtitle>, vol. 1, chap. 15, 420<ndash/>457; first ed., 1891; second ed., 1901.</biblio>
+        <biblio type="raw" xml:id="bibliography-pirondini-1">Pirondini, G. Studi geometrici relativi specialmente alle superficie gobbe. <pubtitle>Giornale di Mat.</pubtitle>, vol. 23, 288<ndash/>331, 1885.</biblio>
+        <!-- Pirondini, G. -->
+        <biblio type="raw" xml:id="bibliography-pirondini-2">Teorema relativo alle linee di curvatura delle superficie e sue applicazioni. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 16, 61<ndash/>84, 1888; vol. 21, 33<ndash/>46, 1893.</biblio>
+        <biblio type="raw" xml:id="bibliography-plucker-1">Plücker, Julius. Ueber die Krümmung einer beliebigen Fläche in einem gegebenen Puncte. <pubtitle>Journ. für Math.</pubtitle>, vol. 3, 324<ndash/>336, 1828.</biblio>
+        <biblio type="raw" xml:id="bibliography-poincare-1">Poincaré, H. Rapport sur un Mémoire de M. Hadamard, intitulé: Sur les lignes géodésiques des surfaces à courbures opposées. <pubtitle>C. R.</pubtitle>, vol. 125, 589<ndash/>591, 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-probst-1">Probst, F. <pubtitle>Ueber Flächen mit isogonalen systemen von geodätischen Kreisen</pubtitle>. Inaug.-diss. 46 pp., Würzburg, 1893.</biblio>
+        <biblio type="raw" xml:id="bibliography-raffy-1">Raffy, L. Sur certaines surfaces, dont les rayons de courbure sont liés par une relation. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 19, 158<ndash/>169, 1891.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-2">Determination des éléments linéaires doublement harmoniques. <pubtitle>Journ. de Math.</pubtitle>, ser. 4, vol. 10, 381<ndash/>390, 1894.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-3">Quelques proprietes des surfaces harmoniques. <pubtitle>Ann. de la Faculté des sci. de Toulouse</pubtitle>, vol. 9 C, 1<ndash/>44, 1895.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-4">Sur les spirales harmoniques. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 12, 145<ndash/>196, 1895.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-5">Surfaces rapportées à un réseau conjugué azimutal. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 24, 51<ndash/>56, 1896.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-6"><pubtitle>Leçons sur les applications géométriques de l'analyse</pubtitle>. Paris, vi + 251 pp., 1897.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-7">Contribution à la théorie des surfaces dont les rayons de courbure sont liés par une relation. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 25, 147<ndash/>172, 1897.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-8">Sur les formules fondamentales de la théorie des surfaces. <pubtitle>Bull. de la Soc. Math. de France</pubtitle>, vol. 25, 1<ndash/>3, 1897.</biblio>
+        <!-- Raffy, L. -->
+        <biblio type="raw" xml:id="bibliography-raffy-9">Détermination d'une surface par ses deux formes quadratiques fondamentales. <pubtitle>C. R.</pubtitle>, vol. 126, 1852<ndash/>1854, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-razziboni-1">Razziboni, Amilcare. Sulla rappresentazzione di una superficie su di un' altra al modo di Gauss.<!-- The u of "Sulla" is damaged on the page. --> <pubtitle>Giornali di Mat.</pubtitle>, vol. 27, 274<ndash/>302, 1889.</biblio>
+        <!-- Razziboni, Amilcare -->
+        <biblio type="raw" xml:id="bibliography-razziboni-2">Delle superficie sulle quali due serie di geodetiche formano un sistema conjugato. <pubtitle>Mem. della R. Accad. dell'Ist. di Bologna</pubtitle>, ser. 4, vol. 9, 765<ndash/>776, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-reina-1">Reina, V. Sulle linee conjugate di una superficie. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 4, vol. <m>6_1</m>, 156<ndash/>165, 203<ndash/>209, 1890.</biblio>
+        <!-- The right-hand column of p. 124 begins with the author's name repeated. -->
+        <!-- "super ficie" is broken at the line end without a hyphen; joined.  No comma is printed after "vol. 6₂" at the line end. -->
+        <biblio type="raw" xml:id="bibliography-reina-2">Reina, V. Di alcune formale relative alla teoria delle superficie. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 4, vol. <m>6_2</m> 103<ndash/>110, 176, 1890.</biblio>
+        <biblio type="raw" xml:id="bibliography-resal-1">Resal, H. <pubtitle>Exposition de la théorie des surfaces</pubtitle>. 1 vol., xiii + 171 pp. Paris, 1891. <pubtitle>Bull. des sci. Math.</pubtitle>, ser. 2, vol. 15, 226<ndash/>227, 1891; <pubtitle>Journ. de Math. spèciale à l'usage des candidats aux École Polyt.</pubtitle>, ser. 3, vol. 5, 165<ndash/>166, 1891.</biblio>
+        <biblio type="raw" xml:id="bibliography-ribaucour-1">Ribaucour, A. Sur la théorie de l'application des surfaces l'une sur l'autre. <pubtitle>L'Inst. Journ. universel des sci. et des soc. sav. en France</pubtitle>, sect. I, vol. 37, 371<ndash/>382, 1869.</biblio>
+        <!-- Ribaucour, A. -->
+        <biblio type="raw" xml:id="bibliography-ribaucour-2">Sur les surfaces orthogonales. <pubtitle>L'Inst. Journ. universel des sci. et des soc. sav. en France</pubtitle>, sect. I, vol. 37, 29<ndash/>30, 1869.</biblio>
+        <!-- Ribaucour, A. -->
+        <biblio type="raw" xml:id="bibliography-ribaucour-3">Sur la déformation des surfaces. <pubtitle>L'Inst. Journ. universel des sci. et des soc. sav. en France</pubtitle>, sect. I, vol. 37, 389, 1869; <pubtitle>C. R.</pubtitle>, vol. 70, 330, 1870.</biblio>
+        <!-- Ribaucour, A. -->
+        <biblio type="raw" xml:id="bibliography-ribaucour-4">Sur la théorie des surfaces. <pubtitle>L'Inst. Journ. universel des sci. et des soc. sav. en France</pubtitle>, sect. I, vol. 38, 60<ndash/>61, 141<ndash/>142, 236<ndash/>237, 1870.</biblio>
+        <!-- Ribaucour, A. -->
+        <biblio type="raw" xml:id="bibliography-ribaucour-5">Sur la représentation sphérique des surfaces. <pubtitle>C. R.</pubtitle>, vol. 75, 533<ndash/>536, 1872.</biblio>
+        <!-- Ribaucour, A. -->
+        <biblio type="raw" xml:id="bibliography-ribaucour-6">Sur les courbes enveloppes de cercles et sur les surfaces enveloppes de sphères. <pubtitle>Nouvelle Correspondance Math.</pubtitle>, vol. 5, 257<ndash/>263, 305<ndash/>315, 337<ndash/>343, 385<ndash/>393, 417<ndash/>425, 1879; vol. 6, 1<ndash/>7, 1880.</biblio>
+        <!-- Ribaucour, A. -->
+        <biblio type="raw" xml:id="bibliography-ribaucour-7">Mémoire sur la théorie générale des surfaces courbes. <pubtitle>Journ. de Math.</pubtitle>, ser. 4, vol. 7, 5<ndash/>108, 219<ndash/>270, 1891.</biblio>
+        <biblio type="raw" xml:id="bibliography-ricci-1">Ricci, G. Dei sistemi di coordinate atti a ridurre la expressione del quadrato dell' elemento lineaire di una superficie alla forma <m>ds^2 = (U + V)(du^2 + dv^2)</m>. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 5, vol. <m>2_1</m>, 73<ndash/>81, 1893.</biblio>
+        <!-- Ricci, G. -->
+        <biblio type="raw" xml:id="bibliography-ricci-2">A proposito di una memoria sulle linee geodetiche del sig. G. Königs. <pubtitle>Atti della Reale Accad. dei Lincei</pubtitle>, ser. 5, vol. <m>2_2</m>, 146<ndash/>148, 338<ndash/>339, 1893.</biblio>
+        <!-- Ricci, G. -->
+        <biblio type="raw" xml:id="bibliography-ricci-3">Sulla teoria delle linee geodetiche e dei sistemi isotermi di Liouville. <pubtitle>Atti del Reale Ist. Veneto</pubtitle>, ser 7, vol. 5, 643<ndash/>681, 1894.</biblio>
+        <!-- Ricci, G. -->
+        <biblio type="raw" xml:id="bibliography-ricci-4">Della equazione fondamentale di Weingarten nella teoria delle superficie applicabili. <pubtitle>Atti del Reale Inst. Veneto</pubtitle>, ser. 7, vol. 8, 1230<ndash/>1238, 1897.</biblio>
+        <!-- Ricci, G. -->
+        <biblio type="raw" xml:id="bibliography-ricci-5"><pubtitle>Lezioni sulla teoria delle superficie</pubtitle>. viii + 416 pp. Verona, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-rothe-1">Rothe, R. <pubtitle>Untersuchung über die Theorie der isothermen Flächen</pubtitle>. Diss., 42 pp. Berlin, 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-rothig-1">Röthig, O. Zur Theorie der Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 85, 250<ndash/>263, 1878.</biblio>
+        <biblio type="raw" xml:id="bibliography-ruffini-1">Ruffini, F. Di alcune proprietà della rappresentazione sferica del Gauss. <pubtitle>Mem. dell'Accad. Reale di sci. dell'Ist. di Bologna</pubtitle>, ser. 4, vol. 8, 661<ndash/>680, 1887.</biblio>
+        <biblio type="raw" xml:id="bibliography-ruoss-1">Ruoss, H. Zur Theorie des Gauss'schen Krümmungsmaases. <pubtitle>Zeitschrift für Math. und Phys.</pubtitle>, vol. 37, 378<ndash/>381, 1892.</biblio>
+
+        <!-- page 125 (PDF 139) -->
+        <biblio type="raw" xml:id="bibliography-saint-loup-1">Saint Loup. <pubtitle>Sur les propriétés des lignes géodésiques</pubtitle>. Thesis, 33<ndash/>96, Paris, 1857.</biblio>
+        <biblio type="raw" xml:id="bibliography-salmon-1">Salmon, George. <pubtitle>Analytische Geometrie des Raumes</pubtitle>. Revised by Wilhelm Fielder. Vol. II, lxxii + 696; Leipzig, 1880.</biblio>
+        <biblio type="raw" xml:id="bibliography-salvert-1">de Salvert, F. Mémoire sur la théorie de la courbure des surfaces. <pubtitle>Ann. de la Soc. sci. de Bruxelles</pubtitle>, vol. 5 B, 291<ndash/>473, 1881; Paris, Gauthier-villars, 1881.</biblio>
+        <!-- de Salvert, F. -->
+        <biblio type="raw" xml:id="bibliography-salvert-2">Mémoire sur l'emploi des coordonnées curvilignes dans les problèmes de Mècanique et les lignes géodésiques des surfaces isothermes. <pubtitle>Ann. de la Soc. sci. de Bruxelles</pubtitle>, vol. 11 B, 1<ndash/>138, 1887. Paris, 1887.</biblio>
+        <!-- de Salvert, F. -->
+        <biblio type="raw" xml:id="bibliography-salvert-3">Mémoire sur la recherche la plus générale d'un système orthogonal triplement isotherme. <pubtitle>Ann. de la Soc. sci. de Bruxelles</pubtitle>, vol. 13 B, 117<ndash/>260, 1889; vol. 14 B, 121<ndash/>283, 1890; vol. 15 B, 201<ndash/>394, 1891; vol. 16 B, 273<ndash/>366, 1892; vol. 17 B, 103<ndash/>272, 1893; vol. 18 B, 61<ndash/>64, 1894.</biblio>
+        <!-- de Salvert, F. -->
+        <biblio type="raw" xml:id="bibliography-salvert-4"><pubtitle>Théorie nouvelle du système orthogonal triplement isotherme et son application aux coordonnées curvilignes</pubtitle>. 2 vols., Paris, 1894.</biblio>
+        <biblio type="raw" xml:id="bibliography-scheffers-1">Scheffers, G. <pubtitle>Anwendung der Differential- und Integralrechung auf Geometrie</pubtitle>. Vol. I, x + 360 pp., Leipzig, Veit &amp; Co., 1901.</biblio>
+        <biblio type="raw" xml:id="bibliography-schering-1">Schering, E. Erweiterung des Gauss'schen Fundamentalsatzes für Dreiecke in stetig gekrümmten Flächen. <pubtitle>Nachr. der Kgl. Gesell. der Wissenschaften zu Göttingen</pubtitle>, 1867, 389<ndash/>391; 1868, 389<ndash/>391.</biblio>
+        <biblio type="raw" xml:id="bibliography-serret-1">Serret, Paul. Sur la courbure des surfaces. <pubtitle>C. R.</pubtitle>, vol. 84, 543<ndash/>546, 1877.</biblio>
+        <biblio type="raw" xml:id="bibliography-servais-1">Servais, C. Sur la courbure dans les surfaces. <pubtitle>Bull. de l'Acad. Royale de Belgique</pubtitle>, ser. 3, vol. 24, 467<ndash/>474, 1892.</biblio>
+        <!-- Servais, C. -->
+        <biblio type="raw" xml:id="bibliography-servais-2">Quelques formules sur la courbure des surfaces. <pubtitle>Bull. de l'Acad. Royale de Belgique</pubtitle>, ser. 3, vol. 27, 896<ndash/>904, 1894.</biblio>
+        <biblio type="raw" xml:id="bibliography-simonides-1">Simonides, J. Ueber die Krümmung der Flächen. <pubtitle>Zeitschrift zur Pflege der Math. und Phys.</pubtitle>, vol. 9, 267, 1880.</biblio>
+        <biblio type="raw" xml:id="bibliography-stackel-1">Stäckel, Paul. Zur Theorie des Gauss'schen Krümmungsmaasses. <pubtitle>Journ. für Math.</pubtitle>, vol. 111, 205<ndash/>206, 1893; <pubtitle>Berichte der Kgl. Gesell. der Wissenschaften zu Leipzig</pubtitle>, vol. 45, 163<ndash/>169, 170<ndash/>172, 1893.</biblio>
+        <!-- Stäckel, Paul -->
+        <biblio type="raw" xml:id="bibliography-stackel-2">Bemerkungen zur Geschichte der geodätischen Linien. <pubtitle>Berichte der Kgl. Gesell. der Wissenschaften zu Leipzig</pubtitle>, vol. 45, 444<ndash/>467, 1893.</biblio>
+        <!-- Stäckel, Paul -->
+        <biblio type="raw" xml:id="bibliography-stackel-3">Sur la déformation des surfaces. <pubtitle>C. R.</pubtitle>, vol. 123, 677<ndash/>680, 1896.</biblio>
+        <!-- Stäckel, Paul -->
+        <biblio type="raw" xml:id="bibliography-stackel-4">Biegungen und conjugirte Systeme. <pubtitle>Math. Annalen</pubtitle>, vol. 49, 255<ndash/>310, 1897.</biblio>
+        <!-- Stäckel, Paul -->
+        <biblio type="raw" xml:id="bibliography-stackel-5">Beiträge zur Flächentheorie. <pubtitle>Berichte der Kgl. Gesell. der Wissenschaften zu Leipzig</pubtitle>, vol. 48, 478<ndash/>504, 1896; vol. 50, 3<ndash/>20, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-stahl-kommerell-1">Stahl und Kommerell. <pubtitle>Die Grundformeln der allgemeinen Flächentheorie</pubtitle>. vi + 114 pp., Leipzig, 1893.</biblio>
+        <biblio type="raw" xml:id="bibliography-staude-1">Staude, O. Ueber das Vorzeichen der geodätischen Krümmung. <pubtitle>Dorpat Naturf. Ges. Ber.</pubtitle>, 1895, 72<ndash/>83.</biblio>
+        <biblio type="raw" xml:id="bibliography-stecker-1">Stecker, H. F. On the determination of surfaces capable of conformal representation upon the plane in such a manner that geodetic lines are represented by algebraic curves. <pubtitle>Trans. Amer. Math. Society</pubtitle>, vol. 2, 152<ndash/>165, 1901.</biblio>
+        <biblio type="raw" xml:id="bibliography-stouff-1">Stouff, X. Sur la valeur de la courbure totale d'une surface aux points d'une arête de rebroussement. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 9, 91<ndash/>100, 1892.</biblio>
+        <biblio type="raw" xml:id="bibliography-sturm-1">Sturm, Rudolf. Ein Analogon zu Gauss' Satz von der Krümmung der Flächen. <pubtitle>Math. Annalen</pubtitle>, vol. 21, 379<ndash/>384, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-stuyvaert-1">Stuyvaert, M. Sur la courbure des lignes et des surfaces<!-- As printed: no full stop after "surfaces". --> <pubtitle>Mém. couronnés et autr. mém. publ. par l'Acad. Royale de Belgique</pubtitle>, vol. 55, 19 pp., 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-tannenberg-1">de Tannenberg, W. <pubtitle>Leçons sur les applications géométriques du calcul differentiel</pubtitle>.<!-- The page shows a second, smaller point after this full stop. --> 192 pp. Paris, A. Hermann, 1899.</biblio>
+        <biblio type="raw" xml:id="bibliography-see-van-dorsten">van Dorsten, see (van) <xref ref="bibliography-dorsten-1" text="custom">Dorsten</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-see-von-escherich">von Escherich, see (von) <xref ref="bibliography-escherich-1" text="custom">Escherich</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-see-von-lilienthal">von Lilienthal, see (von) <xref ref="bibliography-lilienthal-1" text="custom">Lilienthal</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-see-von-mangoldt">von Mangoldt, see (von) <xref ref="bibliography-mangoldt-1" text="custom">Mangoldt</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-vivanti-1">Vivanti, G. Ueber diejenigen Berührungstransformationen, welche das Verhältniss der Krümmungsmaasse irgend zwei sich berührender Flächen im Berührungspunkte unverändert lassen. <pubtitle>Zeitschrift für Math. und Phys.</pubtitle>, vol. 37, 1<ndash/>7, 1892.</biblio>
+        <!-- Vivanti, G. -->
+        <biblio type="raw" xml:id="bibliography-vivanti-2">Sulle superficie a curvatura media costante. <pubtitle>Reale Ist. Lombardo di sci. e let. Milano</pubtitle>. Ser. 2, vol. 28, 353<ndash/>364, 1895.</biblio>
+        <biblio type="raw" xml:id="bibliography-voss-1">Voss, A. Ueber ein neues Princip der Abbildung krummer Oberflächen. <pubtitle>Math. Annalen</pubtitle>, vol. 19, 1<ndash/>26, 1882.</biblio>
+        <!-- Voss, A. -->
+        <biblio type="raw" xml:id="bibliography-voss-2">Ueber diejenigen Flächen, auf denen zwei Scharen geodätischer Linien ein conjugirtes System bilden. <pubtitle>Sitzungsb. der Kgl. Bayer. Akad. der Wissenschaften zu München</pubtitle>, vol. 18, 95<ndash/>102, 1888.</biblio>
+        <!-- Voss, A. -->
+        <biblio type="raw" xml:id="bibliography-voss-3">Zur Theorie der Krümmung der Flächen. <pubtitle>Math. Annalen</pubtitle>, vol. 39, 179<ndash/>256, 1891.</biblio>
+        <!-- Voss, A. -->
+        <biblio type="raw" xml:id="bibliography-voss-4">Ueber die Fundamentalgleichungen der Flächentheorie. <pubtitle>Sitzungb. der Kgl. Bayer Akad. der Wissenschaften zu München</pubtitle>, vol. 22, 247<ndash/>278, 1892.</biblio>
+        <!-- Voss, A. -->
+        <biblio type="raw" xml:id="bibliography-voss-5">Ueber isometrische Flächen. <pubtitle>Math. Annalen</pubtitle>, vol. 46, 97<ndash/>132, 1895.</biblio>
+        <!-- Voss, A. -->
+        <biblio type="raw" xml:id="bibliography-voss-6">Ueber infinitesimale Flächendeformationen. <pubtitle>Jahresb. der Deutschen Math. Vereinigung</pubtitle>, vol. 4, 132<ndash/>137, 1897.</biblio>
+        <!-- Voss, A. -->
+        <biblio type="raw" xml:id="bibliography-voss-7">Zur Theorie der infinitesimalen Biegungsdeformationen einer Fläche. <pubtitle>Sitzungsb. der Kgl. Akad. der Wissenschaften zu München</pubtitle>, vol. 27, 229<ndash/>301, 1897.</biblio>
+
+        <!-- page 126 (PDF 140) -->
+        <biblio type="raw" xml:id="bibliography-waelsch-1">Waelsch, E. Sur les surfaces à élément linéaire de Liouville et les surfaces à courbure constante. <pubtitle>C. R.</pubtitle>, vol. 116, 1435<ndash/>1437, 1893.</biblio>
+        <!-- Waelsch, E. -->
+        <biblio type="raw" xml:id="bibliography-waelsch-2">Sur les lignes géodésiques de certaines surfaces. <pubtitle>C. R.</pubtitle>, vol. 125, 521<ndash/>523, 1897.</biblio>
+        <!-- Waelsch, E. -->
+        <biblio type="raw" xml:id="bibliography-waelsch-3">Ueber Flächen mit Liouville'schem Bogenelement. <pubtitle>Sitzungsb. der Ksl. Akad. der Wissenschaften zu Wien</pubtitle>, vol. 106, 323<ndash/>328, 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-warren-1">Warren, J. W. An improved form of writing the formula of C. F. Gauss for the measure of curvature. <pubtitle>Quart. Journ. of Math.</pubtitle>, vol. 16, 219<ndash/>224, 1879.</biblio>
+        <!-- Warren, J. W. -->
+        <biblio type="raw" xml:id="bibliography-warren-2">Exercises in curvilinear and normal coordinates. <pubtitle>Trans. of Camb. Philos. Society</pubtitle>, vol. 12, 455<ndash/>522, 531<ndash/>545, 1879.</biblio>
+        <biblio type="raw" xml:id="bibliography-weierstrass-1">Weierstrass, Karl. Ueber die Flächen, deren mittlere Krümmung überall gleich Null ist. <pubtitle>Monatsb. der Akad. der Wissenschaften zu Berlin</pubtitle>, 1866, 612<ndash/>625.</biblio>
+        <biblio type="raw" xml:id="bibliography-weingarten-1">Weingarten, Julius. Ueber eine Klasse auf einander abwickelbarer Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 59, 382<ndash/>393, 1861.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-2">Ueber die Flächen deren Normalen eine gegebene Fläche berühren. <pubtitle>Journ. für Math.</pubtitle>, vol. 62, 61<ndash/>63, 1863.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-3">Ueber die Oberflächen, für welche einer der beiden Hauptkrümmungshalbmesser eine Function des andern ist. <pubtitle>Journ. für Math.</pubtitle>, vol. 62, 160<ndash/>173, 1863; vol. 103, 184, 1888.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-4">Ueber die Verschiebbarkeit geodätischer Dreiecke in krummen Flächen. <pubtitle>Sitzungsb. der Kgl. Akad. der Wissenschaften zu Berlin</pubtitle>, 1882, 453<ndash/>456.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-5">Ueber die Eigenschaften des Linienelements der Flächen von constantem Krümmungsmaass. <pubtitle>Journ. für Math.</pubtitle>, vol. 94, 181<ndash/>202, 1883; vol. 95, 325<ndash/>329, 1883.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-6">Ueber die Theorie der auf einander Abwickelbaren Oberflächen. <pubtitle>Festschrift d. Techn. Hochschule Berlin</pubtitle>, 1884.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-7">Ueber die unendlich kleinen Deformationen einer biegsamen, unausdehnbahren Fläche. <pubtitle>Sitzungsb. der Kgl. Akad. der Wissenschaften zu Berlin</pubtitle>, 1886, 83<ndash/>91.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-8">Eine neue Klasse auf einander abwickelbarer Flächen. <pubtitle>Nachr. der Kgl. Gesell. der Wissenschaften zu Göttingen</pubtitle>, 1887, 28<ndash/>31.</biblio>
+        <!-- The right-hand column of p. 126 begins with the author's name repeated. -->
+        <biblio type="raw" xml:id="bibliography-weingarten-9">Weingarten, Julius. Ueber die Deformationen einer biegsamen unausdehnbaren Fläche. <pubtitle>Journ. für Math.</pubtitle>, vol. 100, 296<ndash/>310, 1887.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-10">Sur la théorie des surfaces applicables sur une surface donnée. Extrait d'une lettre à M. Darboux. <pubtitle>C. R.</pubtitle>, vol. 112, 607<ndash/>610, 706<ndash/>707, 1891.</biblio>
+        <!-- Weingarten, Julius -->
+        <biblio type="raw" xml:id="bibliography-weingarten-11">Sur la déformation des surfaces. <pubtitle>Acta Mathematica</pubtitle>, vol. 20, 159<ndash/>200, 1897; note on same, vol. 22, 193<ndash/>199, 1899.</biblio>
+        <biblio type="raw" xml:id="bibliography-weyr-1">Weyr, Ed. Sur l'équation des lignes géodésiques. <pubtitle>Chicago Congr. Papers</pubtitle>, 408<ndash/>411, 1896.</biblio>
+        <!-- Weyr, Ed. -->
+        <biblio type="raw" xml:id="bibliography-weyr-2">Ueber das System der Orthogonalflächen. <pubtitle>Zeitschrift zur Pflege der Math. und Phys.</pubtitle>, vol. 25, 42<ndash/>46, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-willgrod-1">Willgrod, Heinrich. <pubtitle>Ueber Flächen, welche sich durch ihre Krümmungslinien in unendlich kleine Quadrate theilen lassen</pubtitle>. Diss., vi + 51 pp., Göttingen, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-williamson-1">Williamson, Benjamin. On curvilinear coordinates. <pubtitle>Trans. of the Royal Irish Acad., Dublin</pubtitle>, vol. 29, part 15, 515<ndash/>552, 1890.</biblio>
+        <!-- Williamson, Benjamin -->
+        <biblio type="raw" xml:id="bibliography-williamson-2">On Gauss's theorem of the measure of curvature at any point of a surface. <pubtitle>Quart. Journ. of Math.</pubtitle>, vol. 11, 362<ndash/>366, 1871.</biblio>
+        <biblio type="raw" xml:id="bibliography-wostokow-1">Wostokow, J. On the geodesic curvature of curves on a surface, (Russian.) <pubtitle>Works of the Warsaw Soc. of Sci.</pubtitle>, sect. 6, No. 8, 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-woudstra-1">Woudstra, M. <pubtitle>Kromming van oppervlakken volgens de theorie van Gauss</pubtitle>. Diss., Groningen, 1879.</biblio>
+        <biblio type="raw" xml:id="bibliography-zorawski-1">Zorawski, K. On deformation of surfaces. <pubtitle>Trans. of the Krakau Acad. of Sciences</pubtitle>, (Polish), ser. 2, vol. 1, 225<ndash/>291, 1891.</biblio>
+        <!-- Zorawski, K. -->
+        <biblio type="raw" xml:id="bibliography-zorawski-2"><pubtitle>Ueber Biegungsinvarianten. Eine Anwendung der Lie'schen Gruppentheorie</pubtitle>. Diss., Leipzig, 1891; <pubtitle>Acta Mathematica</pubtitle>, vol. 16, 1<ndash/>64, 1892.</biblio>
+        <!-- Zorawski, K. -->
+        <biblio type="raw" xml:id="bibliography-zorawski-3">On the fundamental magnitudes of the general theory of surfaces. <pubtitle>Memoirs of the Krakau Acad. of Science</pubtitle>, (Polish), vol. 28, 1<ndash/>7, 1895.<!-- A pen stroke crosses the k of "Krakau" on the page: a reader's mark. --></biblio>
+        <!-- Zorawski, K. -->
+        <biblio type="raw" xml:id="bibliography-zorawski-4">On some relations in the theory of surfaces. <pubtitle>Bull. of the Krakau Acad. of Sciences</pubtitle>, (Polish), vol. 88, 106<ndash/>119, 1898.<!-- The volume number may be 33: the scan does not separate 3 from 8 here; both OCRs read 88. --></biblio>
+    <!-- The entry ends at the foot of p. 126 (PDF 140); "Corrigenda et addenda" follows on PDF 141. -->
+    </references>
 </appendix>
