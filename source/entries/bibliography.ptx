@@ -159,7 +159,7 @@
         <!-- Chelini, D. -->
         <biblio type="raw" xml:id="bibliography-chelini-3">Teoria delle coordinate curvilinee nello spazio e nelle superficie. <pubtitle>Mem. dell'Accad. di Bologna</pubtitle>, ser. 2, vol. 8, 483<ndash/>533, 1868.</biblio>
         <biblio type="raw" xml:id="bibliography-christoffel-1">Christoffel, Elwin. Allgemeine Theorie der geodätische Dreiecke. <pubtitle>Abhandl. der Kgl. Akad. der Wissenschaften zu Berlin</pubtitle>, 1868, 119<ndash/>176.</biblio>
-        <biblio type="raw" xml:id="bibliography-codazzi-1">Codazzi, Delfino. Sulla teorica delle coordinate curvilinee e sull uogo de'centri di curvatura d'una superficie qualunque.<!-- As printed: "sull uogo"; should be "sul luogo". --> <pubtitle>Annali di Sci. Mat. e Fis.</pubtitle>, vol. 8, 129<ndash/>165, 1857.</biblio>
+        <biblio type="raw" xml:id="bibliography-codazzi-1">Codazzi, Delfino. Sulla teorica delle coordinate curvilinee e sull uogo de'centri di curvatura d'una superficie qualunque. <pubtitle>Annali di Sci. Mat. e Fis.</pubtitle>, vol. 8, 129<ndash/>165, 1857.</biblio>
         <!-- Codazzi, Delfino -->
         <biblio type="raw" xml:id="bibliography-codazzi-2">Sulle coordinate curvilinee d'una superficie e dello spazio. <pubtitle>Annali di Mat.</pubtitle>, ser. 2, vol. 1, 293<ndash/>316; vol. 2, 101<ndash/>119, 269<ndash/>287; vol. 4, 10<ndash/>24; vol. 5, 206<ndash/>222; 1867<ndash/>1871.</biblio>
         <biblio type="raw" xml:id="bibliography-combescure-1">Combescure, E. Sur les déterminants fonctionnels et les coordonnées curvilignes. <pubtitle>Ann. de l'École Normale</pubtitle>, ser 1, vol. 4, 93<ndash/>131, 1867.</biblio>
@@ -264,7 +264,7 @@
         <!-- Guichard, C. -->
         <biblio type="raw" xml:id="bibliography-guichard-5">Sur les surfaces à courbure totale constante. <pubtitle>C. R.</pubtitle>, vol. 126, 1556<ndash/>1558, 1616<ndash/>1618, 1898.</biblio>
         <!-- Guichard, C. -->
-        <biblio type="raw" xml:id="bibliography-guichard-6">Sur les systémes orthogonaux et les systémes cycliques.<!-- As printed: "systémes" (acute accent), twice; elsewhere the list prints "systèmes". --> <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 14, 467<ndash/>516, 1897; vol. 15, 179<ndash/>227, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-guichard-6">Sur les systémes orthogonaux et les systémes cycliques. <pubtitle>Ann. de l'École Normale</pubtitle>, ser. 3, vol. 14, 467<ndash/>516, 1897; vol. 15, 179<ndash/>227, 1898.</biblio>
         <biblio type="raw" xml:id="bibliography-guldberg-1">Guldberg, Alf. Om Bestemmelsen af de geodaetiske Linier paa visse specielle Flader. <pubtitle>Nyt Tidsskrift for Math. Kjöbenhavn</pubtitle>, vol. 6 B, 1<ndash/>6, 1895.</biblio>
         <biblio type="raw" xml:id="bibliography-hadamard-1">Hadamard, J. Sur les lignes géodésiques des surfaces spirales et les équations différentielles qui s'y rapportent. <pubtitle>Procès verbeaux de la Soc. des sci. de Bordeaux</pubtitle>, 1895<ndash/>96, 55<ndash/>58.</biblio>
         <!-- Hadamard, J. -->
@@ -323,7 +323,7 @@
         <biblio type="raw" xml:id="bibliography-kottfritzsch-1">Köttfritzsch, Th. Zur Frage über isotherme Coordinatensysteme. <pubtitle>Zeitschrift für Math. und Phys.</pubtitle>, vol. 19, 265<ndash/>270, 1874.</biblio>
         <biblio type="raw" xml:id="bibliography-kummer-1">Kummer, E. E. Allgemeine Theorie der geradlinigen Strahlensysteme. <pubtitle>Journ. für Math.</pubtitle>, vol. 57, 189<ndash/>230, 1860.</biblio>
         <biblio type="raw" xml:id="bibliography-laguerre-1">Laguerre. Sur les formules fondamentales de la théorie des surfaces. <pubtitle>Nouv. Ann. de Math.</pubtitle>, ser. 2, vol. 11, 60<ndash/>66, 1872.</biblio>
-        <biblio type="raw" xml:id="bibliography-lamarle-1">Lamarle, E. Exposé géometrique du calcul differential et integral. Chaps. x<ndash/>xiii. <pubtitle>Mém. couronnés et autr. mém. publ. par l'Acad. Royale de Belgique</pubtitle>, vol. 15, 418<ndash/>605, 1863.</biblio>
+        <biblio type="raw" xml:id="bibliography-lamarle-1">Lamarle, E. Exposé géométrique du calcul differential et integral. Chaps. x<ndash/>xiii. <pubtitle>Mém. couronnés et autr. mém. publ. par l'Acad. Royale de Belgique</pubtitle>, vol. 15, 418<ndash/>605, 1863.</biblio>
         <biblio type="raw" xml:id="bibliography-lame-1">Lamé, Gabriel. Mémoire sur les coordonnées curvilignes. <pubtitle>Journ. de Math.</pubtitle>, vol. 5, 313<ndash/>347, 1840.</biblio>
         <!-- Lamé, Gabriel -->
         <biblio type="raw" xml:id="bibliography-lame-2"><pubtitle>Leçons sur les coordonnées curvilignes</pubtitle>. Paris, 1859.</biblio>
@@ -388,7 +388,7 @@
         <biblio type="raw" xml:id="bibliography-maxwell-1">Maxwell, J. Clerk. On the Transformation of Surfaces by Bending. <pubtitle>Trans. of Camb. Philos. Soc.</pubtitle>, vol. 9, 445<ndash/>470, 1856.</biblio>
         <biblio type="raw" xml:id="bibliography-minding-1">Minding, Ferdinand. Ueber die Biegung gewisser Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 18, 297<ndash/>302, 365<ndash/>368, 1838.</biblio>
         <!-- Minding, Ferdinand -->
-        <biblio type="raw" xml:id="bibliography-minding-2">Wie sich entscheiden lässt, ob zwei gegebone krumme Flächen auf einander abwickelbar sind oder nicht; nebst Bemerkungen über die Flächen von veränderlichen Krümmungsmaasse.<!-- As printed: "gegebone"; should be "gegebene". --> <pubtitle>Journ. für Math.</pubtitle>, vol. 19, 370<ndash/>387, 1839.</biblio>
+        <biblio type="raw" xml:id="bibliography-minding-2">Wie sich entscheiden lässt, ob zwei gegebone krumme Flächen auf einander abwickelbar sind oder nicht; nebst Bemerkungen über die Flächen von veränderlichen Krümmungsmaasse. <pubtitle>Journ. für Math.</pubtitle>, vol. 19, 370<ndash/>387, 1839.</biblio>
         <!-- Minding, Ferdinand -->
         <biblio type="raw" xml:id="bibliography-minding-3">Beiträge zur Theorie der kürzesten Linien auf krummen Flächen. <pubtitle>Journ. für Math.</pubtitle>, vol. 20, 323<ndash/>327, 1840.</biblio>
         <!-- Minding, Ferdinand -->
@@ -409,7 +409,6 @@
         <biblio type="raw" xml:id="bibliography-moutard-4">Sur la déformation des surfaces. <pubtitle>Bull. de la Soc. Philomatique</pubtitle>, p. 45, 1869.</biblio>
         <!-- Moutard, T. F. -->
         <!-- The formula is set in the line of text (the fraction ends one line, "= λ(x, y)" begins the next). -->
-        <!-- As printed: the first fraction is 1 over x (the glyph matches the x of "dx" on a 600-dpi zoom); Moutard's equation has 1 over z. -->
         <biblio type="raw" xml:id="bibliography-moutard-5">Sur la construction des équations de la forme <m>\frac{1}{x} \cdot \frac{d^2 z}{dx\,dy} = \lambda(x, y)</m>, qui admettent une intégrale générale explicite. <pubtitle>Journ. de l'École Polyt.</pubtitle>, cahier 45, vol. 28, 1<ndash/>11, 1878.</biblio>
         <!-- Nannei is printed before Naccari, out of alphabetical order. -->
         <biblio type="raw" xml:id="bibliography-nannei-1">Nannei, E. Le superficie ipercicliche. <pubtitle>Rend. dell'Accad. di Napoli</pubtitle>, ser. 2, vol. 2, 119<ndash/>121, 1888; <pubtitle>Giornale di Mat.</pubtitle>, vol. 26, 201<ndash/>233, 1888.</biblio>
