@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: gauss-general-investigations-curved-1902
+scan: {provider: internet-archive, provider_id: "generalinvestiga00gausuoft", sha256: 275200ce5d89c624e3d35295f9d233346f264d5f68582501cbd6be9c5dda4827}
