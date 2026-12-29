@@ -1,7 +1,184 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="introduction" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introduction</title>
+    <!-- The Introduction prints no byline; it is signed H. D. Thompson at its end (PDF 11). -->
+
+    <!-- page iii (PDF 9) -->
     <p>
-        Not yet transcribed (printed pages iii-v).
+        In 1827 Gauss presented to the Royal Society of Göttingen his important paper on
+        the theory of surfaces, which seventy-three years afterward the eminent French
+        geometer, who has done more than any one else to propagate these principles,
+        characterizes as one of Gauss's chief titles to fame, and as still the most finished
+        and useful introduction to the study of infinitesimal
+        geometry<fn xml:id="introduction-fn-1">G. Darboux, <pubtitle>Bulletin des Sciences Math.</pubtitle> Ser. 2, vol. 24, page 278, 1900.</fn>.
+        This memoir may be called:
+        <xref ref="paper-1827" text="custom">General Investigations of Curved Surfaces</xref>,
+        or the Paper of 1827, to distinguish it from the original draft written out in 1825,
+        but not published until 1900. A list of the editions and translations of the Paper of
+        1827 follows. There are three editions in Latin, two translations into French, and two
+        into German. The paper was originally published in Latin under the title:
     </p>
+
+    <blockquote xml:id="introduction-ed-Ia">
+        <p>
+            I <em>a</em>. Disquisitiones generales circa superficies curvas
+        </p>
+        <p>
+            auctore Carolo Friderico Gauss
+        </p>
+        <p>
+            Societati regiæ oblatæ D. 8. Octob. 1827,
+        </p>
+    </blockquote>
+
+    <p>
+        and was printed in: <pubtitle>Commentationes societatis regiæ scientiarum Gottingensis
+        recentiores, Commentationes classis mathematicæ</pubtitle>.
+        <!-- The page shows a small comma-like mark before "Tom." (a speck or a broken stop); left out. -->
+        Tom. VI. (ad a. 1823<ndash/>1827). Gottingæ, 1828, pages 99<ndash/>146. This sixth volume
+        is rare; so much so, indeed, that the British Museum Catalogue indicates that it is
+        missing in that collection. With the signatures changed, and the paging changed to
+        pages 1<ndash/>50, <xref ref="introduction-ed-Ia" text="custom">I<em>a</em></xref> also
+        appears with the title page added:
+    </p>
+
+    <blockquote xml:id="introduction-ed-Ib">
+        <p>
+            I <em>b</em>. Disquisitiones generales circa superficies curvas
+        </p>
+        <p>
+            auctore Carolo Friderico Gauss.
+        </p>
+        <p>
+            Gottingæ. Typis Dieterichianis. 1828.
+        </p>
+    </blockquote>
+
+    <p xml:id="introduction-ed-II">
+        II. In Monge's <pubtitle>Application de l'analyse à la géométrie</pubtitle>, fifth
+        edition, edited by Liouville, Paris, 1850, on pages 505<ndash/>546, is a reprint, added
+        by the Editor, in Latin under the title: <articletitle>Recherches sur la théorie
+        générale des surfaces courbes; Par M. C.<ndash/>F. Gauss</articletitle>.
+    </p>
+
+    <!-- page iv (PDF 10) -->
+    <p xml:id="introduction-ed-IIIa">
+        III<em>a</em>. A third Latin edition of this paper stands in: Gauss,
+        <pubtitle>Werke</pubtitle>, Herausgegeben von der Königlichen Gesellschaft der
+        Wissenschaften zu Göttingen, Vol. 4, Göttingen, 1873, pages 217<ndash/>258, without
+        change of the title of the original paper
+        (<xref ref="introduction-ed-Ia" text="custom">I<em>a</em></xref>).
+    </p>
+
+    <p xml:id="introduction-ed-IIIb">
+        III<em>b</em>. The same, without change, in Vol. 4 of Gauss, <pubtitle>Werke</pubtitle>,
+        Zweiter Abdruck, Göttingen, 1880.
+    </p>
+
+    <p xml:id="introduction-ed-IV">
+        IV. A French translation was made from Liouville's edition,
+        <xref ref="introduction-ed-II" text="custom">II</xref>, by Captain Tiburce Abadie,
+        ancien élève de l'École Polytechnique, and appears in <pubtitle>Nouvelles Annales de
+        Mathématique</pubtitle>, Vol. 11, Paris, 1852, pages 195<ndash/>252, under the title:
+        <articletitle>Recherches générales sur les surfaces courbes; Par M. Gauss</articletitle><fn xml:id="introduction-corrected-1">The original prints <q>M,</q>, an apparent typo.</fn>.
+        This latter also appears under its own title.
+    </p>
+
+    <p xml:id="introduction-ed-Va">
+        V<em>a</em>. Another French translation is: <pubtitle>Recherches Générales sur les
+        Surfaces Courbes</pubtitle>. Par M. C.<ndash/>F. Gauss, traduites en français, suivies
+        de notes et d'études sur divers points de la Théorie des Surfaces et sur certaines
+        classes de Courbes, par M. E. Roger, Paris, 1855.
+    </p>
+
+    <p xml:id="introduction-ed-Vb">
+        V<em>b</em>. The same. Deuxième Édition. Grenoble (or Paris), 1870 (or 1871), 160
+        pages.
+    </p>
+
+    <p xml:id="introduction-ed-VI">
+        VI. A German translation is the first portion of the second part, namely, pages
+        198<ndash/>232, of: Otto Böklen, <pubtitle>Analytische Geometrie des Raumes</pubtitle>,
+        Zweite Auflage, Stuttgart, 1884, under the title (on page 198):
+        <articletitle>Untersuchungen über die allgemeine Theorie der krummen Flächen</articletitle>.
+        Von C. F. Gauss. On the title page of the book the second part stands as:
+        <articletitle>Disquisitiones generales circa superficies curvas von C. F. Gauss, ins
+        Deutsche übertragen mit Anwendungen und Zusätzen</articletitle> <ellipsis/>.
+    </p>
+
+    <p xml:id="introduction-ed-VIIa">
+        VII<em>a</em>. A second German translation is No. 5 of Ostwald's <pubtitle>Klassiker der
+        exacten Wissenschaften</pubtitle>: <pubtitle>Allgemeine Flächentheorie (Disquisitiones
+        generales circa superficies curvas)</pubtitle> von Carl Friedrich Gauss, (1827). Deutsch
+        herausgegeben von A. Wangerin. Leipzig, 1889. 62 pages.
+    </p>
+
+    <p xml:id="introduction-ed-VIIb">
+        VII<em>b</em>. The same. Zweite revidirte Auflage. Leipzig, 1900. 64 pages.
+    </p>
+
+    <p>
+        The English translation of the Paper of 1827 here given is from a copy of the
+        original paper, <xref ref="introduction-ed-Ia" text="custom">I<em>a</em></xref>; but in
+        the preparation of the translation and the notes all the other editions, except
+        <xref ref="introduction-ed-Va" text="custom">V<em>a</em></xref>, were at hand, and were
+        used. The excellent edition of Professor Wangerin,
+        <xref ref="introduction-ed-VIIa" text="custom">VII</xref>, has been used throughout most
+        freely for the text and notes, even when special notice of this is not made. It has
+        been the endeavor of the translators to retain as far as possible the notation, the
+        form and punctuation of the formulæ, and the general style of the original papers.
+        Some changes have been made in order to conform to more recent notations, and the
+        most important of these are mentioned in the
+        <xref ref="notes-1827" text="custom">notes</xref>.
+    </p>
+
+    <!-- page v (PDF 11) -->
+    <!-- The first line of page v is set flush left, without the paragraph indent; read as a new paragraph, since page iv ends with a short line. -->
+    <p>
+        The second paper, the translation of which is here given, is the
+        <xref ref="abstract-1827" text="custom">abstract</xref> (Anzeige) which Gauss presented
+        in German to the Royal Society of Göttingen, and which was published in the
+        <pubtitle>Göttingische gelehrte Anzeigen</pubtitle>. Stück 177. Pages
+        1761<ndash/>1768. 1827. November 5. It has been translated into English from pages
+        341<ndash/>347 of the fourth volume of Gauss's Works. This abstract is in the nature of
+        a note on the Paper of 1827, and is printed before the
+        <xref ref="notes-1827" text="custom">notes on that paper</xref>.
+    </p>
+
+    <p>
+        Recently the eighth volume of Gauss's Works has appeared. This contains on pages
+        408<ndash/>442 the paper which Gauss wrote out, but did not publish, in 1825. This paper
+        may be called the
+        <xref ref="paper-1825" text="custom">New General Investigations of Curved Surfaces</xref>,
+        or the Paper of 1825, to distinguish it from the Paper of 1827. The Paper of 1825 shows
+        the manner in which many of the ideas were evolved, and while incomplete and in some
+        cases inconsistent, nevertheless, when taken in connection with the Paper of 1827,
+        shows the development of these ideas in the mind of Gauss. In both papers are found
+        the method of the spherical representation, and, as types, the three important
+        theorems: The measure of curvature is equal to the product of the reciprocals of the
+        principal radii of curvature of the surface, The measure of curvature remains
+        unchanged by a mere bending of the surface, The excess of the sum of the angles of a
+        geodesic triangle is measured by the area of the corresponding triangle on the
+        auxiliary sphere. But in the Paper of 1825 the first six sections, more than
+        one-fifth of the whole paper, take up the consideration of theorems on curvature in a
+        plane, as an introduction, before the ideas are used in space; whereas the Paper of
+        1827 takes up these ideas for space only. Moreover, while Gauss introduces the
+        geodesic polar coordinates in the Paper of 1825, in the Paper of 1827 he uses the
+        general coordinates, <m>p</m>, <m>q</m>, thus introducing a new method, as well as
+        employing the principles used by Monge and others.
+    </p>
+
+    <p>
+        The publication of this translation has been made possible by the liberality of the
+        Princeton Library Publishing Association and of the Alumni of the University who
+        founded the Mathematical Seminary.
+    </p>
+
+    <!-- Signature, set flush right; the address and date below it, flush left, in small capitals. -->
+    <attribution>
+        <line>H. D. Thompson.</line>
+        <line>Mathematical Seminary,</line>
+        <line>Princeton University Library,</line>
+        <line>January 29, 1902.</line>
+    </attribution>
 </preface>
