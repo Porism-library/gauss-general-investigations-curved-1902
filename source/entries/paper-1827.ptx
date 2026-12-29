@@ -191,7 +191,7 @@
             the pyramid formed by the points <m>L, L', L''</m> and the centre of the sphere. Whence,
             finally, it is clear that the expression <m>\pm \frac{1}{6} \Delta</m> expresses generally the volume of any
             pyramid contained between the origin of coordinates and the three points whose coordinates
-            are <m>z, y, z;\ x', y', z';\ x'', y'', z''</m><!-- As printed: "z, y, z" (the first letter is a clear italic z on PDF 20); x, y, z is meant. -->.
+            are <m>x, y, z;\ x', y', z';\ x'', y'', z''</m><fn xml:id="paper-1827-corrected-1">The original prints <m>z, y, z</m>, an apparent misprint. The three points are L, L', L'' with coordinates x, y, z; x', y', z'; x'', y'', z'' given in VII, and the pattern of the other two triples requires x.</fn>.
         </p>
     </section>
 
@@ -873,11 +873,11 @@
             If we substitute these different expressions in the formula for the measure of curvature
             derived at the end of the preceding article, we obtain the following formula, which
             involves only the quantities <m>E</m>, <m>F</m>, <m>G</m> and their differential quotients of the first and
-            second orders:
+            second orders:<fn xml:id="paper-1827-corrected-2">The original prints <m>4 \frac{\partial E}{\partial p} \cdot \frac{\partial F}{\partial q}</m>. The author's own list of errata corrects it. The Corrigenda (Art. 11, p. 20, l. 6) gives <q>The fourth E should be F</q>; Gauss's formula has the term <m>4 F_p F_q</m> in the coefficient of <m>F</m>.</fn>
             <!-- A reader's pencil line crosses this display on PDF 34; it is not part of the print. -->
             <md>
                 <mrow>4 (EG - F^2)^2 k \amp = E \left(\frac{\partial E}{\partial q} \cdot \frac{\partial G}{\partial q} - 2 \frac{\partial F}{\partial p} \cdot \frac{\partial G}{\partial q} + \left(\frac{\partial G}{\partial p}\right)^2\right)</mrow>
-                <mrow>\amp \quad + F \left(\frac{\partial E}{\partial p} \cdot \frac{\partial G}{\partial q} - \frac{\partial E}{\partial q} \cdot \frac{\partial G}{\partial p} - 2 \frac{\partial E}{\partial q} \cdot \frac{\partial F}{\partial q} + 4 \frac{\partial E}{\partial p} \cdot \frac{\partial F}{\partial q} - 2 \frac{\partial F}{\partial p} \cdot \frac{\partial G}{\partial p}\right)</mrow>
+                <mrow>\amp \quad + F \left(\frac{\partial E}{\partial p} \cdot \frac{\partial G}{\partial q} - \frac{\partial E}{\partial q} \cdot \frac{\partial G}{\partial p} - 2 \frac{\partial E}{\partial q} \cdot \frac{\partial F}{\partial q} + 4 \frac{\partial F}{\partial p} \cdot \frac{\partial F}{\partial q} - 2 \frac{\partial F}{\partial p} \cdot \frac{\partial G}{\partial p}\right)</mrow>
                 <mrow>\amp \quad + G \left(\frac{\partial E}{\partial p} \cdot \frac{\partial G}{\partial p} - 2 \frac{\partial E}{\partial p} \cdot \frac{\partial F}{\partial q} + \left(\frac{\partial E}{\partial q}\right)^2\right) - 2 (EG - F^2) \left(\frac{\partial^2 E}{\partial q^2} - 2 \frac{\partial^2 F}{\partial p \cdot \partial q} + \frac{\partial^2 G}{\partial p^2}\right)</mrow>
             </md>
         </p>
@@ -1239,12 +1239,12 @@
                 <mrow>\amp \qquad + \int \delta p \left(\frac{\frac{\partial E}{\partial p} \cdot dp^2 + 2 \frac{\partial F}{\partial p} \cdot dp \cdot dq + \frac{\partial G}{\partial p} \cdot dq^2}{2\, ds} - d \cdot \frac{E\, dp + F\, dq}{ds}\right)</mrow>
             </md>
             and we know that what is included under the integral sign must vanish independently
-            of <m>\delta p</m>. Thus we have
+            of <m>\delta p</m>. Thus we have<fn xml:id="paper-1827-corrected-3">The original prints <m>\sqrt{EG - F^2} \cdot dp \cdot d\theta</m>. The author's own list of errata corrects it. The Corrigenda (Art. 18, p. 27, l. 7) asks for this; the line before has <m>-2\, ds \cdot d\theta \cdot \sqrt{E} \sin\theta</m> with <m>\sqrt{E}\sin\theta\, ds = \sqrt{EG - F^2}\, dq</m>, and the line after has <m>-2\sqrt{EG - F^2} \cdot dq \cdot d\theta</m>.</fn>
             <md>
                 <mrow>\frac{\partial E}{\partial p} \cdot dp^2 + 2 \frac{\partial F}{\partial p} \cdot dp \cdot dq + \frac{\partial G}{\partial p} \cdot dq^2 \amp = 2\, ds \cdot d \cdot \frac{E\, dp + F\, dq}{ds}</mrow>
                 <mrow>\amp = 2\, ds \cdot d \cdot \sqrt{E} \cdot \cos \theta</mrow>
                 <mrow>\amp = \frac{ds \cdot dE \cdot \cos \theta}{\sqrt{E}} - 2\, ds \cdot d\theta \cdot \sqrt{E} \cdot \sin \theta</mrow>
-                <mrow>\amp = \frac{(E\, dp + F\, dq)\, dE}{E} - \sqrt{EG - F^2} \cdot dp \cdot d\theta<!-- As printed: "- sqrt(EG - F^2) . dp . dtheta"; the line before and the line after give "- 2 sqrt(EG - F^2) . dq . dtheta". --></mrow>
+                <mrow>\amp = \frac{(E\, dp + F\, dq)\, dE}{E} - 2 \sqrt{EG - F^2} \cdot dq \cdot d\theta</mrow>
                 <mrow>\amp = \left(\frac{E\, dp + F\, dq}{E}\right) \cdot \left(\frac{\partial E}{\partial p} \cdot dp + \frac{\partial E}{\partial q} \cdot dq\right) - 2 \sqrt{EG - F^2} \cdot dq \cdot d\theta</mrow>
             </md>
             This gives the following conditional equation for a shortest line:
@@ -1290,7 +1290,7 @@
             most important is that in which all the lines of one of the two systems, <em>e. g.</em>, the
             first, are shortest lines. Here for a constant value of <m>q</m> the angle <m>\theta</m> becomes equal to
             zero, and therefore the equation for the variation of <m>\theta</m> just given shows that we must
-            have <m>\frac{\partial E}{\partial q} = 0</m>, or that the coefficient <m>E</m> must be independent of <m>q</m>; <em>i. e.</em>, <m>E</m> must be
+            have <m>\frac{\partial E}{\partial q} = 0</m>, or that the coefficient <m>E</m> must be independent of <m>q</m><fn xml:id="paper-1827-corrected-4">The original prints <m>g</m>. The author's own list of errata corrects it. The Corrigenda (Art. 19, p. 28, l. 10) reads <q>For g read q</q>; the statement is <m>\partial E/\partial q = 0</m>.</fn>; <em>i. e.</em>, <m>E</m> must be
             either a constant or a function of <m>p</m> alone. It will be simplest to take for <m>p</m>
             the length of each line of the first system, which length, when all the lines of the
             first system meet in a point, is to be measured from this point, or, if there is no
@@ -1334,7 +1334,7 @@
             the angle which any element <m>ds</m> makes with the element <m>dp</m>; finally, let us denote
             by <m>\theta^\circ, \theta'</m> the values of the angle <m>\theta</m> at the points <m>B, C</m>. We have thus on the curved
             surface a triangle formed by shortest lines. The angles of this triangle at <m>B</m> and <m>C</m>
-            we shall denote simply by the same letters, and <m>B</m> will be equal to <m>180^\circ - \theta</m><!-- As printed: "180° − θ" (no degree mark on the theta, PDF 43); θ° is meant, as in the display below. -->, <m>C</m> to <m>\theta'</m>
+            we shall denote simply by the same letters, and <m>B</m> will be equal to <m>180^\circ - \theta^\circ</m><fn xml:id="paper-1827-corrected-5">The original prints <m>180^\circ - \theta</m>, an apparent misprint. The angle at <m>B</m> is the supplement of <m>\theta^\circ</m>, the value of <m>\theta</m> at <m>B</m>, as the display <m>\theta^\circ = \pi - B</m> just below states.</fn>, <m>C</m> to <m>\theta'</m>
             itself. But, since it is easily seen from our analysis that all the angles are supposed
             to be expressed, not in degrees, but by numbers, in such a way that the angle <m>57^\circ 17' 45''</m>,
             to which corresponds an arc equal to the radius, is taken for the unit, we must set
@@ -1347,9 +1347,9 @@
                 <mrow>\int k\, d\sigma,</mrow>
             </md>
             <m>d\sigma</m> denoting a surface element of the triangle. Wherefore, since this element is expressed
-            by <m>m\, dp \cdot dq</m>, we must extend the integral
+            by <m>m\, dp \cdot dq</m>, we must extend the integral<fn xml:id="paper-1827-corrected-6">The original prints <m>\iint m\, dp \cdot dq</m>, an apparent misprint. The integral curvature is <m>\int k\, d\sigma</m> with <m>d\sigma = m\, dp \cdot dq</m>, and the next step, using <m>k = -\frac{1}{m}\frac{\partial^2 m}{\partial p^2}</m>, integrates <m>k m\, dp</m> to <m>\text{const.} - \frac{\partial m}{\partial p}</m>.</fn>
             <md>
-                <mrow>\iint m\, dp \cdot dq<!-- As printed: the integrand is "m dp . dq"; with k dσ = k m dp . dq, "k m dp . dq" is meant. --></mrow>
+                <mrow>\iint k m\, dp \cdot dq</mrow>
             </md>
             over the whole surface of the triangle. Let us begin by integration with respect to
             <m>p</m>, which, because
@@ -1364,14 +1364,14 @@
             which correspond the values <m>q, q + dq</m> of the second indeterminate. Since this integral
             <!-- page 30 (PDF 44) -->
             curvature must vanish for <m>p = 0</m>, the constant introduced by integration must be
-            equal to the value of <m>\frac{\partial m}{\partial q}</m><!-- As printed: "∂m/∂q" (clear on PDF 44); ∂m/∂p is meant (Art. 19). --> for <m>p = 0</m>, <em>i. e.</em>, equal to unity. Thus we have
+            equal to the value of <m>\frac{\partial m}{\partial p}</m><fn xml:id="paper-1827-corrected-7">The original prints <m>\frac{\partial m}{\partial q}</m>, an apparent misprint. The constant must cancel <m>-\frac{\partial m}{\partial p}</m> at <m>p = 0</m>, where Art. 19 gives <m>\frac{\partial m}{\partial p} = 1</m> (<q>equal to unity</q>); the next display is <m>dq(1 - \frac{\partial m}{\partial p})</m>.</fn> for <m>p = 0</m>, <em>i. e.</em>, equal to unity. Thus we have
             <md>
                 <mrow>dq \left(1 - \frac{\partial m}{\partial p}\right),</mrow>
             </md>
             where for <m>\frac{\partial m}{\partial p}</m> must be taken the value corresponding to the end of this area on the
-            line <m>CB</m>. But on this line we have, by the preceding article,
+            line <m>CB</m>. But on this line we have, by the preceding article,<fn xml:id="paper-1827-corrected-8">The original prints <m>\frac{\partial m}{\partial q} \cdot dq = -d\theta</m>, an apparent misprint. Art. 19 gives <m>d\theta = -\frac{\partial m}{\partial p} \cdot dq</m>, and only this turns <m>dq(1 - \frac{\partial m}{\partial p})</m> into <m>dq + d\theta</m>.</fn>
             <md>
-                <mrow>\frac{\partial m}{\partial q} \cdot dq = -d\theta,<!-- As printed: "∂m/∂q" (clear on PDF 44); Art. 19 gives dθ = −(∂m/∂p) . dq. --></mrow>
+                <mrow>\frac{\partial m}{\partial p} \cdot dq = -d\theta,</mrow>
             </md>
             whence our expression is changed into <m>dq + d\theta</m>. Now by a second integration, taken
             from <m>q = 0</m> to <m>q = A</m>, we obtain for the integral curvature
@@ -1844,11 +1844,11 @@
             <md>
                 <mrow>c \sin B = p \left(1 - \tfrac{1}{3} f^\circ q^2 - \tfrac{1}{4} f' p q^2 - \tfrac{1}{2} g^\circ q^3 - \text{etc.}\right)</mrow>
             </md>
-            can be changed into the following:
+            can be changed into the following:<fn xml:id="paper-1827-corrected-9">The original prints <m>-6p^3</m>, an apparent misprint. With <m>c \sin B</m> from <xref ref="paper-1827-formula-2"/>, the <m>g^\circ</m> term of the first series becomes <m>(q + q')(3p^2 + 4q^2 + 4q'^2) - 10q^3</m>, which gives <m>-6q^3</m>; the series in <m>\alpha, \beta, \gamma</m> that follows also reproduces <m>-6q^3</m>.</fn>
             <md>
                 <mrow>\sigma \amp = \tfrac{1}{2} ac \sin B \bigl(1 - \tfrac{1}{6} f^\circ (p^2 - q^2 + qq' + q'^2)</mrow>
                 <mrow>\amp \qquad - \tfrac{1}{60} f' p (6p^2 - 8q^2 + 7qq' + 7q'^2)</mrow>
-                <mrow>\amp \qquad - \tfrac{1}{20} g^\circ (3p^2 q + 3p^2 q' - 6p^3 + 4q^2 q' + 4qq'^2 + 4q'^3)\bigr)<!-- As printed: "- 6 p^3" (a clear p on PDF 53); the expansion of the line before gives "- 6 q^3". --></mrow>
+                <mrow>\amp \qquad - \tfrac{1}{20} g^\circ (3p^2 q + 3p^2 q' - 6q^3 + 4q^2 q' + 4qq'^2 + 4q'^3)\bigr)</mrow>
             </md>
             The measure of curvature for any point whatever of the surface becomes (by <xref ref="paper-1827-art-19" text="custom">Art. 19</xref>,
             where <m>m, p, q</m> were what <m>n, q, p</m> are here)

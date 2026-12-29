@@ -1,0 +1,133 @@
+entry: paper-1827
+decisions:
+  - pdf_page: 20
+    where: "Art. 2 VII, last sentence: 'the three points whose coordinates are z, y, z; ...'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'z, y, z;\ x'''
+    corrected: 'x, y, z;\ x'''
+    prints: '$z, y, z$'
+    means: '$x, y, z$'
+    reason: 'The three points are L, L'', L'''' with coordinates x, y, z; x'', y'', z''; x'''', y'''', z'''' given in VII, and the pattern of the other two triples requires x.'
+    note: "300 dpi zoom shows a clear curled italic z as the first letter; x is the only reading that fits the other two triples and VII"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 34
+    where: "Art. 11, the formula for 4(EG - F^2)^2 k, second line (+F(...)), fourth term"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: errata
+    printed: '4 \frac{\partial E}{\partial p} \cdot \frac{\partial F}{\partial q}'
+    corrected: '4 \frac{\partial F}{\partial p} \cdot \frac{\partial F}{\partial q}'
+    prints: '$4 \frac{\partial E}{\partial p} \cdot \frac{\partial F}{\partial q}$'
+    means: '$4 \frac{\partial F}{\partial p} \cdot \frac{\partial F}{\partial q}$'
+    reason: 'The Corrigenda (Art. 11, p. 20, l. 6) gives "The fourth E should be F"; Gauss''s formula has the term $4 F_p F_q$ in the coefficient of $F$.'
+    note: "Corrigenda item 1. The zoom shows a printed E (a reader's pencil stroke crosses it and an F is pencilled in the margin; the pencil is not print). The fourth E in that line is this one."
+  - pdf_page: 41
+    where: "Art. 18, fourth line of the chain after 'Thus we have'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: errata
+    printed: '- \sqrt{EG - F^2} \cdot dp \cdot d\theta'
+    corrected: '- 2 \sqrt{EG - F^2} \cdot dq \cdot d\theta'
+    prints: '$\sqrt{EG - F^2} \cdot dp \cdot d\theta$'
+    means: '$2 \sqrt{EG - F^2} \cdot dq \cdot d\theta$'
+    reason: 'The Corrigenda (Art. 18, p. 27, l. 7) asks for this; the line before has $-2\, ds \cdot d\theta \cdot \sqrt{E} \sin\theta$ with $\sqrt{E}\sin\theta\, ds = \sqrt{EG - F^2}\, dq$, and the line after has $-2\sqrt{EG - F^2} \cdot dq \cdot d\theta$.'
+    note: "Corrigenda item 2, which also matches the reviewer's finding; the page prints the uncorrected term"
+  - pdf_page: 42
+    where: "Art. 19: 'the coefficient E must be independent of g'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints an italic g (closed lower loop); the transcription had silently set q. Restored to g, and the correction goes through the errata decision below"
+  - pdf_page: 42
+    where: "Art. 19: 'the coefficient E must be independent of g'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: errata
+    printed: 'independent of <m>g</m>'
+    corrected: 'independent of <m>q</m>'
+    prints: '$g$'
+    means: '$q$'
+    reason: 'The Corrigenda (Art. 19, p. 28, l. 10) reads "For g read q"; the statement is $\partial E/\partial q = 0$.'
+    note: "Corrigenda item 3; line 10 of p. 28 is this line"
+  - pdf_page: 43
+    where: "Art. 20, 'B will be equal to 180° − θ'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '180^\circ - \theta</m>'
+    corrected: '180^\circ - \theta^\circ</m>'
+    prints: '$180^\circ - \theta$'
+    means: '$180^\circ - \theta^\circ$'
+    reason: 'The angle at $B$ is the supplement of $\theta^\circ$, the value of $\theta$ at $B$, as the display $\theta^\circ = \pi - B$ just below states.'
+    note: "the zoom shows no degree mark on the θ; θ° is defined two lines earlier as the value at B and the next display uses it"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 43
+    where: "Art. 20, display after 'we must extend the integral'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\iint m\, dp \cdot dq'
+    corrected: '\iint k m\, dp \cdot dq'
+    prints: '$\iint m\, dp \cdot dq$'
+    means: '$\iint k m\, dp \cdot dq$'
+    reason: 'The integral curvature is $\int k\, d\sigma$ with $d\sigma = m\, dp \cdot dq$, and the next step, using $k = -\frac{1}{m}\frac{\partial^2 m}{\partial p^2}$, integrates $k m\, dp$ to $\text{const.} - \frac{\partial m}{\partial p}$.'
+    note: "the zoom shows ∬ m dp . dq with no k; the integration with respect to p that follows only works with k m"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 44
+    where: "Art. 20, 'equal to the value of ∂m/∂q for p = 0'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'value of <m>\frac{\partial m}{\partial q}</m>'
+    corrected: 'value of <m>\frac{\partial m}{\partial p}</m>'
+    prints: '$\frac{\partial m}{\partial q}$'
+    means: '$\frac{\partial m}{\partial p}$'
+    reason: 'The constant must cancel $-\frac{\partial m}{\partial p}$ at $p = 0$, where Art. 19 gives $\frac{\partial m}{\partial p} = 1$ ("equal to unity"); the next display is $dq(1 - \frac{\partial m}{\partial p})$.'
+    note: "the zoom shows ∂q clearly; only ∂p gives the stated unity and the next display"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 44
+    where: "Art. 20, display after 'by the preceding article'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: '\frac{\partial m}{\partial q} \cdot dq = -d\theta'
+    corrected: '\frac{\partial m}{\partial p} \cdot dq = -d\theta'
+    prints: '$\frac{\partial m}{\partial q} \cdot dq = -d\theta$'
+    means: '$\frac{\partial m}{\partial p} \cdot dq = -d\theta$'
+    reason: 'Art. 19 gives $d\theta = -\frac{\partial m}{\partial p} \cdot dq$, and only this turns $dq(1 - \frac{\partial m}{\partial p})$ into $dq + d\theta$.'
+    note: "the zoom shows ∂q clearly; a separate place from correction 7"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 53
+    where: "Art. 25, third line of the second σ series ('can be changed into the following')"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: '- 6p^3'
+    corrected: '- 6q^3'
+    prints: '$-6p^3$'
+    means: '$-6q^3$'
+    reason: 'With $c \sin B$ from [[paper-1827-formula-2]], the $g^\circ$ term of the first series becomes $(q + q'')(3p^2 + 4q^2 + 4q''^2) - 10q^3$, which gives $-6q^3$; the series in $\alpha, \beta, \gamma$ that follows also reproduces $-6q^3$.'
+    note: "the zoom shows a clear p; the expansion and the next formula (β, γ terms with -6g°q, -6g°q') both require q³"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All seven findings of the one reviewer hold on the scan. Nine slips go to the worker for correction with notes: three items from the author's Corrigenda (PDF 141: the fourth E for F in Art. 11, the Art. 18 term, g for q in Art. 19) and six others from the page. The g in Art. 19 had been silently mended to q, so it is restored to what the page prints. The Corrigenda's 'q for p' item (Art. 22, Art. 24) concerns the Latin original: the translation already prints p (checked on PDF 48), so it gets no decision. No new conventions were needed."
