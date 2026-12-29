@@ -1,0 +1,78 @@
+entry: paper-1825
+decisions:
+  - pdf_page: 96
+    pdf_pages: [96, 107, 108, 113]
+    where: "Art. 2 (α, α', αα', αλ); Art. 11 (α, β, γ; α', β', γ'); Art. 13 (coordinates of 𝔏)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the flag the conventions ask for; on PDF 96 the directions α, α' are an upright, heavier Greek letter, plainly distinct from the italic a, a' of the points in the same lines, and the α, β, γ family agrees; \\alpha is right"
+  - pdf_page: 102
+    where: "Art. 7, proof of the theorem, first line of the display after \"Therefore\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: "\\cos LL' \\cos L''L''' - \\cos LL'' \\cos L'L''"
+    corrected: "\\cos LL' \\cos L''L''' - \\cos LL'' \\cos L'L'''"
+    prints: "$\\cos L'L''$"
+    means: "$\\cos L'L'''$"
+    reason: 'The theorem being proved and the fourth line of the preceding display have $\cos L''L''''''$, and the expansion that follows uses $\cos t'' \cos t''''''$, which comes only from $\cos L''L''''''$.'
+    note: "zoom (300 dpi) shows L'L'' clearly; the theorem statement, the preceding list and the expansion that follows all require L'L'''; nothing later relies on the printed form; the old 'As printed' comment is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 103
+    where: "Art. 7, item 6), the three-line display after \"principles of spherical trigonometry,\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: the page prints sin L'L''·sin LL''·sin L' = sin L'L''·sin LL'·sin L'' = sin L'L''·sin L'L''·sin L (transcription faithful). Since sin L'L''·cos λL is the base times the sine of the height from L, spherical trigonometry gives sin L'L''·sin LL''·sin L'' = sin L'L''·sin LL'·sin L' = sin LL'·sin LL''·sin L: every line has a wrong factor (angles L' and L'' swapped in the first two, and the third repeats sin L'L''). No single slip mends it, and the translators' own Notes (note on p. 89, ll. 14–21) already say the statement is incorrect and give the corrected form, so it is kept as printed; a mathematician decides whether readers need a further note here. The archive's full-size photograph (zooms p103-sph-display, p103-sph-primes, compared with the clear L', L'' of the cosine list in p103-cos-primes) shows every prime sharply, with no blot or broken type: the page does print exactly these factors, so the transcription is confirmed. The doubt is about the mathematics alone, not the reading, and this note relies on the mathematics for it."
+  - pdf_page: 106
+    where: "Art. 9, last display, denominator of the first fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: "-\\xi' t - \\eta' \\mu + \\zeta'"
+    corrected: "-\\xi' t - \\eta' u + \\zeta'"
+    prints: "$\\eta' \\mu$"
+    means: "$\\eta' u$"
+    reason: 'The display divides the line before it, $(\zeta'' - t \xi'' - u \eta'') \frac{ds}{r} = (\xi^2 T + 2 \xi \eta U + \eta^2 V) ds$, by $ds$ and by its left-hand factor, so the denominator must be $-\xi'' t - \eta'' u + \zeta''$.'
+    note: "zoom shows a Greek μ with a descender; dividing the preceding line forces u; the old 'As printed' comment is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 109
+    where: "Art. 11, \"the surface is non-uniformily curved\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: "non-uniformily"
+    corrected: "non-uniformly"
+    prints: '"non-uniformily"'
+    means: '"non-uniformly"'
+    note: "the page clearly prints 'non-uniformily'; p. 82 (PDF 96) has 'uniformly'; the old 'As printed' comment is removed"
+  - pdf_page: 122
+    where: "Art. 18, \"We can easily show that ∂ξ'/∂s, ∂η'/∂s, dζ'/∂s also are proportional to X, Y, Z\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: "\\frac{d \\zeta'}{\\partial s}"
+    corrected: "\\frac{\\partial \\zeta'}{\\partial s}"
+    prints: "$\\frac{d \\zeta'}{\\partial s}$"
+    means: "$\\frac{\\partial \\zeta'}{\\partial s}$"
+    reason: 'The two quantities beside it are partial derivatives with respect to $s$, and the same quantity is written $\frac{\partial \zeta''}{\partial s} = p'' Z$ a few lines later.'
+    note: "zoom shows an italic d in the numerator over ∂s; the series, the denominator ∂s and the later ∂ζ'/∂s = p'Z all require ∂; the old 'As printed' comment is removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 123
+    where: "Art. 18, footnote after \"differentiating with respect to s, we have\" (paper-1825-fn-1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "the page marks the footnote with an asterisk; added the comment <!-- Original: footnote mark * --> before the sentence, as other numbered items carry their original label"
+summary: "All seven findings of the single reviewer were checked on the page images. The transcription matched the scan everywhere; one comment recording the printed footnote mark * was added, and the α/a flag is rejected (the glyph is clearly α). Four slips of the original go to correction (cos L'L'' for L'L''', η'μ for η'u, 'non-uniformily', dζ' for ∂ζ'). The faulty spherical-trigonometry identity on PDF 103 is a question for a mathematician (possible error of Gauss's own, already noted by the translators). The Corrigenda (PDF 141) list nothing for pp. 79–110."
