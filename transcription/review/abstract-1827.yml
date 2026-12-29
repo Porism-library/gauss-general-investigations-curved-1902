@@ -1,0 +1,10 @@
+entry: abstract-1827
+decisions:
+  - pdf_page: 63
+    where: "last paragraph: α, β, γ in the text, in ⅓(α + β + γ)σ, and in the three lines of the display"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "flagged only because the conventions ask for every a/α; on the page these are the round upright α of the α, β, γ family, unlike the italic a of the sides a, b, c in the same lines, so \\alpha is right as transcribed"
+summary: "The single finding (the α reading on PDF 63) is rejected: the page prints α, as transcribed. The author's corrigenda (PDF 141) have no items for pp. 45–49, and a look over PDF 61–63 turned up no other errors, so the entry is unchanged."
