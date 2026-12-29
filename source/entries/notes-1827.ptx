@@ -249,10 +249,9 @@
             <mrow>\left(\frac{\partial (r^2)}{\partial p}\right)^2 \amp = 4p^2 + \left(\frac{\partial R_3}{\partial p}\right)^2 + \left(\frac{\partial R_4}{\partial p}\right)^2 + 4p \left(\frac{\partial R_3}{\partial p}\right) + 4p \frac{\partial R_4}{\partial p}</mrow>
             <mrow>\amp \qquad + 4p \frac{\partial R_5}{\partial p} + 4p \frac{\partial R_6}{\partial p} + 2 \frac{\partial R_3}{\partial p} \frac{\partial R_4}{\partial p} + 2 \frac{\partial R_3}{\partial p} \frac{\partial R_5}{\partial p},</mrow>
         </md>
-        and
+        and<fn xml:id="notes-1827-corrected-1">The original prints <m>\left(\frac{\partial (r^2)}{\partial p}\right)^2</m>. The author's own list of errata corrects it. The right side is the square of the derivative with respect to <m>q</m>, and the Corrigenda (Note on Art. 23, p. 55, l. 2 fr. bot.) reads <m>q</m> for <m>p</m>.</fn>
         <md>
-            <!-- As printed: the left side has \partial p in the denominator; \partial q is meant (the right side is in q). -->
-            <mrow>\left(\frac{\partial (r^2)}{\partial p}\right)^2 \amp = 4q^2 + \left(\frac{\partial R_3}{\partial q}\right)^2 + \left(\frac{\partial R_4}{\partial q}\right)^2 + 4q \frac{\partial R_3}{\partial q} + 4q \frac{\partial R_4}{\partial q}</mrow>
+            <mrow>\left(\frac{\partial (r^2)}{\partial q}\right)^2 \amp = 4q^2 + \left(\frac{\partial R_3}{\partial q}\right)^2 + \left(\frac{\partial R_4}{\partial q}\right)^2 + 4q \frac{\partial R_3}{\partial q} + 4q \frac{\partial R_4}{\partial q}</mrow>
             <mrow>\amp \qquad + 4q \frac{\partial R_5}{\partial q} + 4q \frac{\partial R_6}{\partial q} + 2 \frac{\partial R_3}{\partial q} \frac{\partial R_4}{\partial q} + 2 \frac{\partial R_3}{\partial q} \frac{\partial R_5}{\partial q}.</mrow>
         </md>
     </p>
@@ -378,13 +377,12 @@
             <mrow xml:id="notes-1827-f4-eq4">\frac{r \sin \psi}{n} \amp = p - \tfrac{4}{3} f^\circ p q^2 - \tfrac{5}{4} f' p^2 q^2 - \left(\tfrac{6}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 - \text{etc.} \tag{4}</mrow>
             <mrow>\amp \qquad - \tfrac{3}{2} g^\circ p q^3 - \tfrac{7}{5} g' p^2 q^3 - \left(\tfrac{8}{5} h^\circ - \tfrac{68}{45} f^{\circ 2}\right) p q^4.</mrow>
         </md>
-        Multiplying <xref ref="notes-1827-f4-eq2" text="custom">(2)</xref> by <xref ref="notes-1827-f4-eq4" text="custom">(4)</xref>, we have
+        Multiplying <xref ref="notes-1827-f4-eq2" text="custom">(2)</xref> by <xref ref="notes-1827-f4-eq4" text="custom">(4)</xref>, we have<fn xml:id="notes-1827-corrected-2">The original prints <m>\tfrac{3}{2} g^\circ p q^3</m> with no sign, an apparent misprint. The term is <m>1</m> times the term <m>-\tfrac{3}{2} g^\circ p q^3</m> of <xref ref="notes-1827-f4-eq4" text="custom">(4)</xref>. The sum on the next page carries it with a minus sign.</fn>
         <md>
             <mrow xml:id="notes-1827-f4-eq5">\frac{r \sin \psi}{n} \cdot \frac{\partial (r \cos \phi)}{\partial p} \amp = p + p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + p \frac{\partial R_5}{\partial p} - \left(\tfrac{6}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 \tag{5}</mrow>
             <mrow>\amp \qquad - \tfrac{4}{3} f^\circ p q^2 - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_3}{\partial p} - \tfrac{7}{5} g' p^2 q^3</mrow>
             <mrow>\amp \qquad - \tfrac{5}{4} f' p^2 q^2 \qquad - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_2}{\partial p} - \left(\tfrac{8}{5} h^\circ - \tfrac{68}{45} f^{\circ 2}\right) p q^4</mrow>
-            <!-- As printed: no sign before the first term of this line, 3/2 g° p q^3 (a minus is meant, as in (4) and on page 59). -->
-            <mrow>\amp \qquad \tfrac{3}{2} g^\circ p q^3 \qquad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} - \text{etc.}</mrow>
+            <mrow>\amp \qquad - \tfrac{3}{2} g^\circ p q^3 \qquad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} - \text{etc.}</mrow>
         </md>
     </p>
     <!-- page 59 (PDF 73) -->
@@ -478,11 +476,10 @@
         <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 38<!-- XREF: paper-1827, Art. 24, page 38 (PDF 52) -->. Derivation of formula <xref ref="paper-1827-formula-6" text="custom">[6]</xref>.
     </p>
     <p>
-        Differentiating <m>n</m> on page 36<!-- XREF: paper-1827, Art. 23, page 36 (PDF 50), the series for n --> with respect to <m>q</m>, we obtain
+        Differentiating <m>n</m> on page 36<!-- XREF: paper-1827, Art. 23, page 36 (PDF 50), the series for n --> with respect to <m>q</m>, we obtain<fn xml:id="notes-1827-corrected-3">The original prints <m>3 g^\circ q^2</m> with no sign, an apparent misprint. It is the derivative of the term <m>g^\circ q^3</m> of <m>n</m> with respect to <m>q</m>. The next line also begins with a plus.</fn>
         <md>
             <mrow xml:id="notes-1827-f6-eq1">\frac{\partial n}{\partial q} \amp = 2 f^\circ q + 2 f' p q + 2 f'' p^2 q + \text{etc.} \tag{1}</mrow>
-            <!-- As printed: no sign before 3 g° q^2 (a plus is meant). -->
-            <mrow>\amp \qquad 3 g^\circ q^2 + 3 g' p q^2 + \text{etc.}</mrow>
+            <mrow>\amp \qquad + 3 g^\circ q^2 + 3 g' p q^2 + \text{etc.}</mrow>
             <mrow>\amp \qquad\qquad + 4 h^\circ q^3 + \text{etc., etc.}</mrow>
         </md>
         and hence, multiplying this series by <xref ref="notes-1827-f4-eq4" text="custom">(4) on page 58</xref>, we find
@@ -521,16 +518,14 @@
         <md>
             <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial n}{\partial q} + \frac{r \sin \psi}{n} \cdot \frac{\partial (\psi + \phi)}{\partial p} + r \cos \psi \cdot \frac{\partial (\psi + \phi)}{\partial q} = 0,</mrow>
         </md>
-        we shall have, by adding <xref ref="notes-1827-f6-eq2" text="custom">(2)</xref>, <xref ref="notes-1827-f6-eq5" text="custom">(5)</xref>, and <xref ref="notes-1827-f6-eq6" text="custom">(6)</xref>,
+        we shall have, by adding <xref ref="notes-1827-f6-eq2" text="custom">(2)</xref>, <xref ref="notes-1827-f6-eq5" text="custom">(5)</xref>, and <xref ref="notes-1827-f6-eq6" text="custom">(6)</xref>,<fn xml:id="notes-1827-corrected-4">The original prints <m>q \frac{\partial R_1}{\partial q}</m> with no sign, an apparent misprint. The term comes with a plus sign from <xref ref="notes-1827-f6-eq6" text="custom">(6)</xref>.</fn><fn xml:id="notes-1827-corrected-5">The original prints <m>\tfrac{5}{4} f^\circ p^2 q^2 \frac{\partial R_1}{\partial p}</m>, an apparent misprint. The only source of this term is <m>-\tfrac{5}{4} f' p^2 q^2 \frac{\partial R_1}{\partial p}</m> in <xref ref="notes-1827-f6-eq5" text="custom">(5)</xref>.</fn>
         <md>
-            <mrow>0 \amp = p \frac{\partial R_1}{\partial p} + 2 f^\circ p q + 2 f' p^2 q + 2 f'' p^3 q - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_1}{\partial p}</mrow>
-            <!-- As printed: no sign before the first term of this line (a plus is meant). -->
-            <mrow>\amp \quad q \frac{\partial R_1}{\partial q} + p \frac{\partial R_2}{\partial p} + 3 g^\circ p q^2 + 3 g' p^2 q^2 + q \frac{\partial R_4}{\partial q}</mrow>
+            <mrow>0 \amp =p \frac{\partial R_1}{\partial p} + 2 f^\circ p q + 2 f' p^2 q + 2 f'' p^3 q - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_1}{\partial p}</mrow>
+            <mrow>\amp \quad + q \frac{\partial R_1}{\partial q} + p \frac{\partial R_2}{\partial p} + 3 g^\circ p q^2 + 3 g' p^2 q^2 + q \frac{\partial R_4}{\partial q}</mrow>
             <mrow>\amp \qquad + q \frac{\partial R_2}{\partial q} + p \frac{\partial R_3}{\partial p} + \left(4 h^\circ - \tfrac{8}{3} f^{\circ 2}\right) p q^3 + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q}</mrow>
             <mrow>\amp \qquad\qquad - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_1}{\partial p} + p \frac{\partial R_4}{\partial p} + \tfrac{1}{2} f' p^3 q \frac{\partial R_1}{\partial q}</mrow>
             <mrow>\amp \qquad\qquad + q \frac{\partial R_3}{\partial q} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_1}{\partial q}</mrow>
-            <!-- As printed: 5/4 f° in the second term (display (5) has 5/4 f'). -->
-            <mrow>\amp \qquad\qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_1}{\partial q} - \tfrac{5}{4} f^\circ p^2 q^2 \frac{\partial R_1}{\partial p} + \text{etc.}</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_1}{\partial q} - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_1}{\partial p} + \text{etc.}</mrow>
         </md>
         From this equation we find
         <md>
@@ -1017,13 +1012,12 @@
         </md>
     </p>
     <p>
-        Multiplying <xref ref="paper-1827-formula-2" text="custom">[2] on page 36</xref> by <m>(q - q')</m>, we obtain at once
+        Multiplying <xref ref="paper-1827-formula-2" text="custom">[2] on page 36</xref> by <m>(q - q')</m>, we obtain at once<fn xml:id="notes-1827-corrected-6">The original prints <m>\tfrac{2}{5} h^\circ</m>, an apparent misprint. The display is formula <xref ref="notes-1827-formula-2" text="custom">([2])</xref> multiplied by <m>(q - q')</m>, and that formula has <m>\tfrac{3}{5} h^\circ</m>. So does the matching display <xref ref="notes-1827-f13-eq4" text="custom">(4)</xref>.</fn>
         <md>
             <mrow xml:id="notes-1827-f12-eq4">\amp (q - q') r \sin \psi, \text{ or } ac \sin B \tag{4}</mrow>
             <mrow>\amp = p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ q^2 - \tfrac{1}{4} f' p q^2 - \left(\tfrac{1}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^2 q^2 + \text{etc.}</mrow>
             <mrow>\amp \qquad - \tfrac{1}{2} g^\circ q^3 - \tfrac{2}{5} g' p q^3</mrow>
-            <!-- As printed: 2/5 h°, read at 600 dpi (its numerator is shaped like the 2s, not the 3s, of this page); formula [2] and the corresponding display (4) on page 74 have 3/5 h°. -->
-            <mrow>\amp \qquad\qquad - \left(\tfrac{2}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) q^4\bigr).</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{3}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) q^4\bigr).</mrow>
         </md>
     </p>
     <p>
@@ -1285,7 +1279,7 @@
     <p xml:id="notes-1827-art27-p42-l16">
         <xref ref="paper-1827-art-27" text="custom">Art. 27</xref>, p. 42, l. 16<!-- XREF: paper-1827, Art. 27, page 42 (PDF 56), line 16 -->. This theorem of Legendre is found in the <pubtitle>Mémoires (Histoire)
         de l'Academie Royale de Paris</pubtitle>, 1787, p. 358, and also in his <pubtitle>Trigonometry</pubtitle>,
-        Appendix, § V. He states it as follows in his <pubtitle>Trigonometry</pubtitle>:<mdash/>
+        Appendix, § V. He states it as follows in his <pubtitle>Trigonometry</pubtitle>:
     </p>
     <p>
         <em>The very slightly curved spherical triangle, whose angles are <m>A</m>, <m>B</m>, <m>C</m> and whose sides
@@ -1355,7 +1349,7 @@
             <mrow>1 + \frac{\alpha}{12} (a^2 + b^2 + c^2) = \frac{\sin A \,.\, \sin B \,.\, \sin C}{\sin A^* \,.\, \sin B^* \,.\, \sin C^*}.</mrow>
         </md>
         Finally, taking the square root of both members of this equation, we have, with the
-        same exactness,
+        same exactness,<fn xml:id="notes-1827-reading-1">The last display prints <m>\sigma = 1 + \frac{\alpha}{24}(a^2+b^2+c^2) = \sqrt{\cdots}</m>. The square root of the preceding equation has no <m>\sigma</m>, and Art. 29 gives <m>\sigma = \sigma^*(1 + \frac{\alpha}{24}(a^2+b^2+c^2))</m>, so the left side is probably meant to be <m>\sigma/\sigma^*</m>. <url href="https://github.com/Porism-library/gauss-general-investigations-curved-1902/issues/10" visual="the question on GitHub">See the question on GitHub</url></fn>
         <md>
             <!-- As printed: the left side is sigma alone; sigma/sigma* is meant (Art. 29 has sigma = sigma*(1 + alpha/24 (a^2 + b^2 + c^2))). -->
             <mrow>\sigma = 1 + \frac{\alpha}{24} (a^2 + b^2 + c^2) = \sqrt{\left(\frac{\sin A \,.\, \sin B \,.\, \sin C}{\sin A^* \,.\, \sin B^* \,.\, \sin C^*}\right)}.</mrow>
