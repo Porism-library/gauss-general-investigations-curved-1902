@@ -1,7 +1,1368 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="notes-1827" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Notes</title>
+    <!-- No byline is printed; the notes are the translators'. -->
+
+    <!-- page 51 (PDF 65) -->
+    <p xml:id="notes-1827-art1-p3">
+        <xref ref="paper-1827-art-1" text="custom">Art. 1</xref>, p. 3, l. 3<!-- XREF: paper-1827, Art. 1, page 3 (PDF 17), line 3 -->. Gauss got the idea of using the auxiliary sphere from astronomy.
+        <em>Cf.</em> <xref ref="abstract-1827" text="custom">Gauss's Abstract</xref>, p. 45<!-- XREF: abstract-1827, page 45 (PDF 59) -->.
+    </p>
+    <p xml:id="notes-1827-art2-p3">
+        <xref ref="paper-1827-art-2" text="custom">Art. 2</xref>, p. 3, l. 2 fr. bot.<!-- XREF: paper-1827, Art. 2, page 3 (PDF 17), line 2 from the bottom --> In the Latin text <foreign xml:lang="la">situs</foreign> is used for the direction or
+        orientation of a plane, the position of a plane, the direction of a line, and the position
+        of a point.
+    </p>
+    <p xml:id="notes-1827-art2-p4-l14">
+        <xref ref="paper-1827-art-2" text="custom">Art. 2</xref>, p. 4, l. 14<!-- XREF: paper-1827, Art. 2, page 4 (PDF 18), line 14, the display in V -->. In the Latin texts the notation
+        <md>
+            <mrow>\cos (1) L^2 + \cos (2) L^2 + \cos (3) L^2 = 1</mrow>
+        </md>
+        is used. This is replaced in the translations (except Böklen's) by the more recent
+        notation
+        <md>
+            <mrow>\cos^2 (1) L + \cos^2 (2) L + \cos^2 (3) L = 1.</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-art2-p4-l3">
+        <xref ref="paper-1827-art-2" text="custom">Art. 2</xref>, p. 4, l. 3 fr. bot.<!-- XREF: paper-1827, Art. 2, page 4 (PDF 18), line 3 from the bottom, in the demonstration of VI --> This stands in the original and in Liouville's reprint,
+        <md>
+            <!-- The last "sin" is printed in italic. -->
+            <mrow>\cos A\, (\cos t \sin t' - \sin t \cos t')\, (\cos t'' \sin t''' - \sin t'' \sin t''').</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-art2-pp4-6">
+        <xref ref="paper-1827-art-2" text="custom">Art. 2</xref>, pp. 4<ndash/>6<!-- XREF: paper-1827, Art. 2, pages 4-6 (PDF 18-20), Theorems VI and VII -->. Theorem <xref ref="paper-1827-art-2-vi" text="custom">VI</xref> is original with Gauss, as is also the method of
+        deriving <xref ref="paper-1827-art-2-vii" text="custom">VII</xref>. The following figures show the points and lines of Theorems VI and
+        VII:
+    </p>
+    <sidebyside widths="45% 45%" margins="auto">
+        <figure xml:id="notes-1827-fig-1">
+            <!-- No caption is printed; the two figures stand side by side, unlabelled. -->
+            <caption/>
+            <image source="notes-1827-figure-1">
+                <description><p>Spherical arcs for Theorem VI: two arcs from a common point on the left, crossed by arcs between labelled points on them, forming a quadrilateral with its diagonals.</p></description>
+            </image>
+        </figure>
+        <figure xml:id="notes-1827-fig-2">
+            <caption/>
+            <image source="notes-1827-figure-2">
+                <description><p>Spherical figure for Theorem VII: a dome of great-circle arcs from a top point to two points on a lower arc, with many dashed arcs joining labelled points inside it and to two points on a further arc below.</p></description>
+            </image>
+        </figure>
+    </sidebyside>
+    <p xml:id="notes-1827-art3-p6">
+        <xref ref="paper-1827-art-3" text="custom">Art. 3</xref>, p. 6<!-- XREF: paper-1827, Art. 3, page 6 (PDF 20) -->. The geometric condition here stated, that the curvature be continuous
+        for each point of the surface, or part of the surface, considered is equivalent to
+        the analytic condition that the first and second derivatives of the function or functions
+        defining the surface be finite and continuous for all points of the surface, or
+        part of the surface, considered.
+    </p>
+    <p xml:id="notes-1827-art4-p7-l20">
+        <xref ref="paper-1827-art-4" text="custom">Art. 4</xref>, p. 7, l. 20<!-- XREF: paper-1827, Art. 4, page 7 (PDF 21), line 20 -->. In the Latin texts the notation <m>XX</m> for <m>X^2</m>, etc., is used.
+    </p>
+
+    <!-- page 52 (PDF 66) -->
+    <p xml:id="notes-1827-art4-p7">
+        <xref ref="paper-1827-art-4" text="custom">Art. 4</xref>, p. 7<!-- XREF: paper-1827, Art. 4, page 7 (PDF 21) -->. <q>The second method of representing a surface (the expression of
+        the coordinates by means of two auxiliary variables) was first used by Gauss for
+        arbitrary surfaces in the case of the problem of conformal mapping. [<pubtitle>Astronomische
+        Abhandlungen</pubtitle>, edited by H. C. Schumacher, vol. III, Altona, 1825; Gauss, <pubtitle>Werke</pubtitle>,
+        vol. IV, p. 189; reprinted in vol. 55 of <pubtitle>Ostwald's Klassiker</pubtitle>.<mdash/><em>Cf.</em> also Gauss, <pubtitle>Theoria
+        attractionis corporum sphaer. ellipt.</pubtitle>, <pubtitle>Comment. Gott.</pubtitle> II, 1813; Gauss, <pubtitle>Werke</pubtitle>, vol. V,
+        p. 10.] Here he applies this representation for the first time to the determination of
+        the direction of the surface normal, and later also to the study of curvature and of
+        geodetic lines. The geometrical significance of the variables <m>p</m>, <m>q</m> is discussed more fully
+        in <xref ref="paper-1827-art-17" text="custom">Art. 17</xref>. This method of representation forms the source of many new theorems,
+        of which these are particularly worthy of mention: the corollary, that the measure of
+        curvature remains unchanged by the bending of the surface (Art. <xref ref="paper-1827-art-11" text="custom">11</xref>, <xref ref="paper-1827-art-12" text="custom">12</xref>); the theorems
+        of Art. <xref ref="paper-1827-art-15" text="custom">15</xref>, <xref ref="paper-1827-art-16" text="custom">16</xref> concerning geodetic lines; the theorem of <xref ref="paper-1827-art-20" text="custom">Art. 20</xref>; and, finally, the
+        results derived in the conclusion, which refer a geodetic triangle to the rectilinear triangle
+        whose sides are of the same length.</q> [Wangerin.]
+    </p>
+    <p xml:id="notes-1827-art5-p8">
+        <xref ref="paper-1827-art-5" text="custom">Art. 5</xref>, p. 8<!-- XREF: paper-1827, Art. 5, page 8 (PDF 22) -->. <!-- The quotation runs across two displays, so its marks are lq and rq. --><lq/>To decide the question, which of the two systems of values found
+        in <xref ref="paper-1827-art-4" text="custom">Art. 4</xref> for <m>X</m>, <m>Y</m>, <m>Z</m> belong to the normal directed outwards, which to the normal
+        directed inwards, we need only to apply the theorem of <xref ref="paper-1827-art-2-vii" text="custom">Art. 2 (VII)</xref>, provided we use
+        the second method of representing the surface. If, on the contrary, the surface is
+        defined by the equation between the coordinates <m>W = 0</m>, then the following simpler con-considerations<!-- As printed: "con-" at the end of a line and "considerations" on the next, a doubled syllable; "considerations" is meant. -->
+        lead to the answer. We draw the line <m>d\sigma</m> from the point <m>A</m> towards
+        the outer side, then, if <m>dx</m>, <m>dy</m>, <m>dz</m> are the projections of <m>d\sigma</m>, we have
+        <md>
+            <mrow>P\, dx + Q\, dy + R\, dz \gt 0.</mrow>
+        </md>
+        On the other hand, if the angle between <m>\sigma</m> and the normal taken outward is acute,
+        then
+        <md>
+            <mrow>\frac{dx}{d\sigma} X + \frac{dy}{d\sigma} Y + \frac{dz}{d\sigma} Z \gt 0.</mrow>
+        </md>
+        This condition, since <m>d\sigma</m> is positive, must be combined with the preceding, if the first
+        solution is taken for <m>X</m>, <m>Y</m>, <m>Z</m>. This result is obtained in a similar way, if the surface
+        is analytically defined by the third method.<rq/> [Wangerin.]
+    </p>
+    <p xml:id="notes-1827-art6-p10">
+        <xref ref="paper-1827-art-6" text="custom">Art. 6</xref>, p. 10, l. 4<!-- XREF: paper-1827, Art. 6, page 10 (PDF 24), line 4 -->. The definition of measure of curvature here given is the one
+        generally used. But Sophie Germain defined as a measure of curvature at a point of
+        a surface the sum of the reciprocals of the principal radii of curvature at that point,
+        or double the so-called mean curvature. <em>Cf.</em> <pubtitle>Crelle's Journ. für Math.</pubtitle>, vol. VII.
+        Casorati defined as a measure of curvature one-half the sum of the squares of the
+        reciprocals of the principal radii of curvature at a point of the surface. <em>Cf.</em> <pubtitle>Rend.
+        del R. Istituto Lombardo</pubtitle>, ser. 2, vol. 22, 1889; <pubtitle>Acta Mathem.</pubtitle> vol. XIV, p. 95, 1890.
+    </p>
+
+    <!-- page 53 (PDF 67) -->
+    <p xml:id="notes-1827-art6-p11">
+        <xref ref="paper-1827-art-6" text="custom">Art. 6</xref>, p. 11, l. 21<!-- XREF: paper-1827, Art. 6, page 11 (PDF 25), line 21 -->. Gauss did not carry out his intention of studying the most
+        general cases of figures mapped on the sphere.
+    </p>
+    <p xml:id="notes-1827-art7-p11">
+        <xref ref="paper-1827-art-7" text="custom">Art. 7</xref>, p. 11, l. 31<!-- XREF: paper-1827, Art. 7, page 11 (PDF 25), line 31 -->. <q>That the consideration of a surface element which has the
+        form of a triangle can be used in the calculation of the measure of curvature, follows
+        from this fact that, according to the formula developed on page 12<!-- XREF: paper-1827, Art. 7, page 12 (PDF 26), the formula for k -->, <m>k</m> is independent
+        of the magnitudes <m>dx</m>, <m>dy</m>, <m>\delta x</m>, <m>\delta y</m>, and that, consequently, <m>k</m> has the same value for
+        every infinitely small triangle at the same point of the surface, therefore also for surface
+        elements of any form whatever lying at that point.</q> [Wangerin.]
+    </p>
+    <p xml:id="notes-1827-art7-p12">
+        <xref ref="paper-1827-art-7" text="custom">Art. 7</xref>, p. 12, l. 20<!-- XREF: paper-1827, Art. 7, page 12 (PDF 26), line 20 -->. The notation in the Latin text for the partial derivatives:
+        <md>
+            <mrow>\frac{dX}{dx},\ \frac{dX}{dy},\ \text{etc.,}</mrow>
+        </md>
+        has been replaced throughout by the more recent notation:
+        <md>
+            <mrow>\frac{\partial X}{\partial x},\ \frac{\partial X}{\partial y},\ \text{etc.}</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-art7-p13">
+        <xref ref="paper-1827-art-7" text="custom">Art. 7</xref>, p. 13, l. 16<!-- XREF: paper-1827, Art. 7, page 13 (PDF 27), line 16 -->. This formula, as it stands in the original and in Liouville's
+        reprint, is
+        <md>
+            <mrow>dY = -Z^3 tu\, dt - Z^3 (1 + t^2)\, du.</mrow>
+        </md>
+        The incorrect sign in the second member has been corrected in the reprint in Gauss,
+        <pubtitle>Werke</pubtitle>, vol. IV, and in the translations.
+    </p>
+    <p xml:id="notes-1827-art8-p15">
+        <xref ref="paper-1827-art-8" text="custom">Art. 8</xref>, p. 15, l. 3<!-- XREF: paper-1827, Art. 8, page 15 (PDF 29), line 3 -->. Euler's work here referred to is found in <pubtitle>Mem. de l'Acad.
+        de Berlin</pubtitle>, vol. XVI, 1760.
+    </p>
+    <p xml:id="notes-1827-art10-p18">
+        <xref ref="paper-1827-art-10" text="custom">Art. 10</xref>, p. 18, ll. 8, 9, 10<!-- XREF: paper-1827, Art. 10, page 18 (PDF 32), lines 8-10, the definitions of D, D', D'' -->. Instead of <m>D</m>, <m>D'</m>, <m>D''</m> as here defined, the Italian
+        geometers have introduced magnitudes denoted by the same letters and equal, in
+        Gauss's notation, to
+        <md>
+            <mrow>\frac{D}{\sqrt{EG - F^2}},\ \frac{D'}{\sqrt{EG - F^2}},\ \frac{D''}{\sqrt{EG - F^2}}</mrow>
+        </md>
+        respectively.
+    </p>
+    <p xml:id="notes-1827-art11-p19">
+        <xref ref="paper-1827-art-11" text="custom">Art. 11</xref>, p. 19, ll. 4, 6, fr. bot.<!-- XREF: paper-1827, Art. 11, page 19 (PDF 33), lines 4 and 6 from the bottom --> In the original and in Liouville's reprint, two of
+        these formulæ are incorrectly given:
+        <md>
+            <mrow>\frac{\partial F}{\partial q} = m'' + n, \quad n = \frac{\partial F}{\partial q} - \frac{1}{2} \cdot \frac{\partial E}{\partial q}.</mrow>
+        </md>
+        The proper corrections have been made in Gauss, <pubtitle>Werke</pubtitle>, vol. IV, and in the translations.
+    </p>
+    <p xml:id="notes-1827-art13-p21">
+        <xref ref="paper-1827-art-13" text="custom">Art. 13</xref>, p. 21, l. 20<!-- XREF: paper-1827, Art. 13, page 21 (PDF 35), line 20 -->. Gauss published nothing further on the properties of developable
+        surfaces.
+    </p>
+
+    <!-- page 54 (PDF 68) -->
+    <p xml:id="notes-1827-art14-p22">
+        <xref ref="paper-1827-art-14" text="custom">Art. 14</xref>, p. 22, l. 8<!-- XREF: paper-1827, Art. 14, page 22 (PDF 36), line 8 -->. The transformation is easily made by means of integration
+        by parts.
+    </p>
+    <p xml:id="notes-1827-art17-p25">
+        <xref ref="paper-1827-art-17" text="custom">Art. 17</xref>, p. 25<!-- XREF: paper-1827, Art. 17, page 25 (PDF 39) -->. If we go from the point <m>p, q</m> to the point <m>(p + dp, q)</m>, and if the
+        Cartesian coordinates of the first point are <m>x, y, z</m>, and of the second <m>x + dx</m>, <m>y + dy</m>,
+        <m>z + dz</m>; with <m>ds</m> the linear element between the two points, then the direction cosines
+        of <m>ds</m> are
+        <md>
+            <mrow>\cos \alpha = \frac{dx}{ds}, \quad \cos \beta = \frac{dy}{ds}, \quad \cos \gamma = \frac{dz}{ds}.</mrow>
+        </md>
+        Since we assume here <m>q = \text{Constant}</m> or <m>dq = 0</m>, we have also
+        <md>
+            <mrow>dx = \frac{\partial x}{\partial p} \cdot dp, \quad dy = \frac{\partial y}{\partial p} \cdot dp, \quad dz = \frac{\partial z}{\partial p} \cdot dp, \quad ds = \pm \sqrt{E} \,.\, dp.</mrow>
+        </md>
+        If <m>dp</m> is positive, the change <m>ds</m> will be taken in the positive direction. Therefore
+        <m>ds = \sqrt{E} \,.\, dp</m>,
+        <md>
+            <mrow>\cos \alpha = \frac{1}{\sqrt{E}} \cdot \frac{\partial x}{\partial p}, \quad \cos \beta = \frac{1}{\sqrt{E}} \cdot \frac{\partial y}{\partial p}, \quad \cos \gamma = \frac{1}{\sqrt{E}} \cdot \frac{\partial z}{\partial p},</mrow>
+        </md>
+        In like manner, along the line <m>p = \text{Constant}</m>, if <m>\cos \alpha'</m>, <m>\cos \beta'</m>, <m>\cos \gamma'</m> are the direction
+        cosines, we obtain
+        <md>
+            <mrow>\cos \alpha' = \frac{1}{\sqrt{G}} \cdot \frac{\partial x}{\partial q}, \quad \cos \beta' = \frac{1}{\sqrt{G}} \cdot \frac{\partial y}{\partial q}, \quad \cos \gamma' = \frac{1}{\sqrt{G}} \cdot \frac{\partial z}{\partial q}.</mrow>
+        </md>
+        And since
+        <md>
+            <mrow>\cos \omega \amp = \cos \alpha \cos \alpha' + \cos \beta \cos \beta' + \cos \gamma \cos \gamma',</mrow>
+            <mrow>\cos \omega \amp = \frac{F}{\sqrt{EG}}.</mrow>
+        </md>
+        From this follows
+        <md>
+            <mrow>\sin \omega = \frac{\sqrt{EG - F^2}}{\sqrt{EG}}.</mrow>
+        </md>
+        And the area of the quadrilateral formed by the lines <m>p</m>, <m>p + dp</m>, <m>q</m>, <m>q + dq</m> is
+        <md>
+            <mrow>d\sigma = \sqrt{EG - F^2} \,.\, dp \,.\, dq.</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-art21-p33">
+        <xref ref="paper-1827-art-21" text="custom">Art. 21</xref>, p. 33, l. 12<!-- XREF: paper-1827, Art. 21, page 33 (PDF 47), line 12 -->. In the original, in Liouville's reprint, in the two French
+        translations, and in Böklen's translation, the next to the last formula of this article
+        is written
+        <md>
+            <!-- As printed: the numerator reads EG - F'^2 (with a prime on F); the paper's formula has EG - F^2. Kept as printed. -->
+            <mrow>E \beta \delta - F (\alpha \delta + \beta \gamma) + G \alpha \gamma = \frac{EG - F'^2}{E'G' - F'^2} \cdot F'</mrow>
+        </md>
+        <!-- page 55 (PDF 69) -->
+        The proper correction in sign has been made in Gauss, <pubtitle>Werke</pubtitle>, vol. IV, and in Wangerin's
+        translation.
+    </p>
+    <p xml:id="notes-1827-art23-p35-l13">
+        <xref ref="paper-1827-art-23" text="custom">Art. 23</xref>, p. 35, l. 13 fr. bot.<!-- XREF: paper-1827, Art. 23, page 35 (PDF 49), line 13 from the bottom --> In the Latin texts and in Roger's and Böklen's
+        translations this formula has a minus sign on the right hand side. The correction in
+        sign has been made in Abadie's and Wangerin's translations.
+    </p>
+    <p xml:id="notes-1827-art23-p35">
+        <xref ref="paper-1827-art-23" text="custom">Art. 23</xref>, p. 35<!-- XREF: paper-1827, Art. 23, page 35 (PDF 49) -->. The figure below represents the lines and angles mentioned in
+        this and the following articles:
+    </p>
+    <figure xml:id="notes-1827-fig-3">
+        <!-- No caption is printed. -->
+        <caption/>
+        <image source="notes-1827-figure-3" width="55%">
+            <description><p>Geodesic lines of Art. 23 and the following: from the point A, the line p along the bottom to D and on by dp to D-prime, and the lines r to B and r-prime to C; the line DCB, perpendicular to AD (angle 90 degrees at D), with segments q-prime (D to C) and q minus q-prime (C to B); angles psi at B, psi-prime and pi minus psi-prime at C, phi and phi-prime at A; a second line through D-prime to B-prime, and the segment from B to B-double-prime on it.</p></description>
+        </image>
+    </figure>
+    <p xml:id="notes-1827-f1">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 36<!-- XREF: paper-1827, Art. 24, page 36 (PDF 50) -->. Derivation of formula <xref ref="paper-1827-formula-1" text="custom">[1]</xref>.
+        <md>
+            <mrow>\text{Let } r^2 = p^2 + q^2 + R_3 + R_4 + R_5 + R_6 + \text{etc.}</mrow>
+        </md>
+        where <m>R_3</m> is the aggregate of all the terms of the third degree in <m>p</m> and <m>q</m>, <m>R_4</m> of all
+        the terms of the fourth degree, etc. Then by differentiating, squaring, and omitting
+        terms above the sixth degree, we obtain
+        <md>
+            <mrow>\left(\frac{\partial (r^2)}{\partial p}\right)^2 \amp = 4p^2 + \left(\frac{\partial R_3}{\partial p}\right)^2 + \left(\frac{\partial R_4}{\partial p}\right)^2 + 4p \left(\frac{\partial R_3}{\partial p}\right) + 4p \frac{\partial R_4}{\partial p}</mrow>
+            <mrow>\amp \qquad + 4p \frac{\partial R_5}{\partial p} + 4p \frac{\partial R_6}{\partial p} + 2 \frac{\partial R_3}{\partial p} \frac{\partial R_4}{\partial p} + 2 \frac{\partial R_3}{\partial p} \frac{\partial R_5}{\partial p},</mrow>
+        </md>
+        and
+        <md>
+            <!-- As printed: the left side has \partial p in the denominator; \partial q is meant (the right side is in q). -->
+            <mrow>\left(\frac{\partial (r^2)}{\partial p}\right)^2 \amp = 4q^2 + \left(\frac{\partial R_3}{\partial q}\right)^2 + \left(\frac{\partial R_4}{\partial q}\right)^2 + 4q \frac{\partial R_3}{\partial q} + 4q \frac{\partial R_4}{\partial q}</mrow>
+            <mrow>\amp \qquad + 4q \frac{\partial R_5}{\partial q} + 4q \frac{\partial R_6}{\partial q} + 2 \frac{\partial R_3}{\partial q} \frac{\partial R_4}{\partial q} + 2 \frac{\partial R_3}{\partial q} \frac{\partial R_5}{\partial q}.</mrow>
+        </md>
+    </p>
+    <!-- page 56 (PDF 70) -->
     <p>
-        Not yet transcribed (printed pages 51-78).
+        Hence we have
+        <md>
+            <mrow>\amp \left(\frac{\partial (r^2)}{\partial p}\right)^2 + \left(\frac{\partial (r^2)}{\partial q}\right)^2 - 4r^2</mrow>
+            <mrow>\amp \quad = 4 \left(p \frac{\partial R_3}{\partial p} + q \frac{\partial R_3}{\partial q} - R_3\right) + 4 \left(p \frac{\partial R_4}{\partial p} + q \frac{\partial R_4}{\partial q} - R_4 + \tfrac{1}{4} \left(\frac{\partial R_3}{\partial p}\right)^2 + \tfrac{1}{4} \left(\frac{\partial R_3}{\partial q}\right)^2\right)</mrow>
+            <mrow>\amp \qquad + 4 \left(p \frac{\partial R_5}{\partial p} + q \frac{\partial R_5}{\partial q} - R_5 + \tfrac{1}{2} \frac{\partial R_3}{\partial p} \frac{\partial R_4}{\partial p} + \tfrac{1}{2} \frac{\partial R_3}{\partial q} \frac{\partial R_4}{\partial q}\right)</mrow>
+            <mrow>\amp \qquad + 4 \left(p \frac{\partial R_6}{\partial p} + q \frac{\partial R_6}{\partial q} - R_6 + \tfrac{1}{4} \left(\frac{\partial R_4}{\partial p}\right)^2 + \tfrac{1}{4} \left(\frac{\partial R_4}{\partial q}\right)^2 + \tfrac{1}{2} \frac{\partial R_3}{\partial p} \frac{\partial R_5}{\partial p} + \tfrac{1}{2} \frac{\partial R_3}{\partial q} \frac{\partial R_5}{\partial q}\right)</mrow>
+            <mrow>\amp \quad = 8 R_3 + 4 \left(3 R_4 + \tfrac{1}{4} \left(\frac{\partial R_3}{\partial p}\right)^2 + \tfrac{1}{4} \left(\frac{\partial R_3}{\partial q}\right)^2\right) + 4 \left(4 R_5 + \tfrac{1}{2} \frac{\partial R_3}{\partial p} \frac{\partial R_4}{\partial p} + \tfrac{1}{2} \frac{\partial R_3}{\partial q} \frac{\partial R_4}{\partial q}\right)</mrow>
+            <mrow>\amp \qquad + 4 \left(5 R_6 + \tfrac{1}{4} \left(\frac{\partial R_4}{\partial p}\right)^2 + \tfrac{1}{4} \left(\frac{\partial R_4}{\partial q}\right)^2 + \tfrac{1}{2} \frac{\partial R_3}{\partial p} \frac{\partial R_5}{\partial p} + \tfrac{1}{2} \frac{\partial R_3}{\partial q} \frac{\partial R_5}{\partial q}\right),</mrow>
+        </md>
+        since, according to a familiar theorem for homogeneous functions,
+        <md>
+            <mrow>p \frac{\partial R_3}{\partial p} + q \frac{\partial R_3}{\partial q} = 3 R_3, \quad \text{etc.}</mrow>
+        </md>
+        By dividing unity by the square of the value of <m>n</m>, given at the end of <xref ref="paper-1827-art-23" text="custom">Art. 23</xref>, and
+        omitting terms above the fourth degree, we have
+        <md>
+            <mrow>1 - \frac{1}{n^2} = 2 f^\circ q^2 + 2 f' p q^2 + 2 g^\circ q^3 - 3 f^{\circ 2} q^4 + 2 f'' p^2 q^2 + 2 g' p q^3 + 2 h^\circ q^4.</mrow>
+        </md>
+        This, multiplied by the last equation but one of the preceding page, on rejecting terms
+        above the sixth degree, becomes
+        <md>
+            <mrow>\left(1 - \frac{1}{n^2}\right) \left(\frac{\partial (r^2)}{\partial p}\right)^2 \amp = 8 f^\circ p^2 q^2 + 8 f' p^3 q^2 - 12 f^{\circ 2} p^2 q^4 + 8 h^\circ p^2 q^4</mrow>
+            <mrow>\amp \qquad + 8 g^\circ p^2 q^3 + 8 f'' p^4 q^2 + 2 f^\circ q^2 \left(\frac{\partial R_3}{\partial p}\right)^2</mrow>
+            <mrow>\amp \qquad + 8 f^\circ p q^2 \frac{\partial R_3}{\partial p} + 8 g' p^3 q^3 + 8 f' p^2 q^2 \frac{\partial R_3}{\partial p} + 8 g^\circ p q^3 \frac{\partial R_3}{\partial p}</mrow>
+            <mrow>\amp \qquad + 8 f^\circ p q^2 \frac{\partial R_4}{\partial p}.</mrow>
+        </md>
+        Therefore, since from the fifth equation of <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>:
+        <md>
+            <mrow>\left(\frac{\partial (r^2)}{\partial p}\right)^2 + \left(\frac{\partial (r^2)}{\partial q}\right)^2 - 4r^2 = \left(1 - \frac{1}{n^2}\right) \left(\frac{\partial (r^2)}{\partial p}\right)^2,</mrow>
+        </md>
+        <!-- page 57 (PDF 71) -->
+        we have
+        <md>
+            <mrow>\amp 8 R_3 + 4 \left(3 R_4 + \tfrac{1}{4} \left(\frac{\partial R_3}{\partial p}\right)^2 + \tfrac{1}{4} \left(\frac{\partial R_3}{\partial q}\right)^2\right) + 4 \left(4 R_5 + \tfrac{1}{2} \frac{\partial R_3}{\partial p} \frac{\partial R_4}{\partial p} + \tfrac{1}{2} \frac{\partial R_3}{\partial q} \frac{\partial R_4}{\partial q}\right)</mrow>
+            <mrow>\amp + 4 \left(5 R_6 + \tfrac{1}{4} \left(\frac{\partial R_4}{\partial p}\right)^2 + \tfrac{1}{4} \left(\frac{\partial R_4}{\partial q}\right)^2 + \tfrac{1}{2} \frac{\partial R_3}{\partial p} \frac{\partial R_5}{\partial p} + \tfrac{1}{2} \frac{\partial R_3}{\partial q} \frac{\partial R_5}{\partial q}\right)</mrow>
+            <mrow>\amp \quad = 8 f^\circ p^2 q^2 + 8 f' p^3 q^2 + 8 g^\circ p^2 q^3 + 8 f^\circ p q^2 \frac{\partial R_3}{\partial p} - 12 f^{\circ 2} p^2 q^4 + 8 f'' p^4 q^2</mrow>
+            <mrow>\amp \qquad + 8 g' p^3 q^3 + 8 h^\circ p^2 q^4 + 2 f^\circ q^2 \left(\frac{\partial R_3}{\partial p}\right)^2 + 8 f' p^2 q^2 \frac{\partial R_3}{\partial p} + 8 f^\circ p q^2 \frac{\partial R_4}{\partial p} + 8 g^\circ p q^3 \frac{\partial R_3}{\partial p}.</mrow>
+        </md>
+        Whence, by the method of undetermined coefficients, we find
+        <md>
+            <mrow>\amp R_3 = 0, \quad R_4 = \tfrac{2}{3} f^\circ p^2 q^2, \quad R_5 = \tfrac{1}{2} f' p^3 q^2 + \tfrac{1}{2} g^\circ p^2 q^3,</mrow>
+            <mrow>\amp R_6 = \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q^2 + \tfrac{2}{5} g' p^3 q^3 + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 q^4.</mrow>
+        </md>
+        And therefore we have
+        <md>
+            <!-- Original: [1] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-1">r^2 \amp = p^2 + \tfrac{2}{3} f^\circ p^2 q^2 + \tfrac{1}{2} f' p^3 q^2 + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q^2 + \text{etc.} \tag{[1]}</mrow>
+            <mrow>\amp \quad + q^2 \qquad\quad + \tfrac{1}{2} g^\circ p^2 q^3 + \tfrac{2}{5} g' p^3 q^3</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 q^4.</mrow>
+        </md>
+    </p>
+    <p>
+        This method for deriving formula <xref ref="notes-1827-formula-1" text="custom">[1]</xref> is taken from Wangerin.
+    </p>
+    <p xml:id="notes-1827-f2">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 36<!-- XREF: paper-1827, Art. 24, page 36 (PDF 50) -->. Derivation of formula <xref ref="paper-1827-formula-2" text="custom">[2]</xref>.
+    </p>
+    <p>
+        By taking one-half the reciprocal of the series for <m>n</m> given in <xref ref="paper-1827-art-23" text="custom">Art. 23</xref>, p. 36<!-- XREF: paper-1827, Art. 23, page 36 (PDF 50), the series for n at the end of the article -->, we
+        obtain
+        <md>
+            <mrow>\frac{1}{2n} = \tfrac{1}{2} \left[1 - f^\circ q^2 - f' p q^2 - g^\circ q^3 - f'' p^2 q^2 - g' p q^3 - \left(h^\circ - f^{\circ 2}\right) q^4 - \text{etc.}\right].</mrow>
+        </md>
+        And by differentiating formula <xref ref="notes-1827-formula-1" text="custom">[1]</xref> with respect to <m>p</m>, we obtain
+        <md>
+            <mrow>\frac{\partial (r^2)}{\partial p} \amp = 2 \left[p + \tfrac{2}{3} f^\circ p q^2 + \tfrac{3}{4} f' p^2 q^2 + 2 \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^3 q^2\right.</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{1}{2} g^\circ p q^3 + \tfrac{3}{5} g' p^2 q^3</mrow>
+            <mrow>\amp \qquad\qquad\qquad \left. + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p q^4 + \text{etc.}\right].</mrow>
+        </md>
+        Therefore, since
+        <md>
+            <mrow>r \sin \psi = \frac{1}{2n} \cdot \frac{\partial (r^2)}{\partial p},</mrow>
+        </md>
+        we have, by multiplying together the two series above,
+        <md>
+            <!-- Original: [2] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-2">r \sin \psi \amp = p - \tfrac{1}{3} f^\circ p q^2 - \tfrac{1}{4} f' p^2 q^2 - \left(\tfrac{1}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 - \text{etc.} \tag{[2]}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{2} g^\circ p q^3 - \tfrac{2}{5} g' p^2 q^3</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{3}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) p q^4.</mrow>
+        </md>
+    </p>
+    <!-- page 58 (PDF 72) -->
+    <p xml:id="notes-1827-f3">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 37<!-- XREF: paper-1827, Art. 24, page 37 (PDF 51) -->. Derivation of formula <xref ref="paper-1827-formula-3" text="custom">[3]</xref>.
+    </p>
+    <p>
+        By differentiating <xref ref="notes-1827-formula-1" text="custom">[1] on page 57</xref> with respect to <m>q</m>, we find
+        <md>
+            <mrow>\frac{\partial (r^2)}{\partial q} \amp = 2 \left[q + \tfrac{2}{3} f^\circ p^2 q + \tfrac{1}{2} f' p^3 q + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q\right.</mrow>
+            <mrow>\amp \qquad\qquad \left. + \tfrac{3}{4} g^\circ p^2 q^2 + \tfrac{3}{5} g' p^3 q^2 + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q^3 + \text{etc.}\right].</mrow>
+        </md>
+        Therefore we have, since
+        <md>
+            <mrow>r \cos \psi = \tfrac{1}{2} \frac{\partial (r^2)}{\partial q},</mrow>
+        </md>
+        <md>
+            <!-- Original: [3] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-3">r \cos \psi \amp = q + \tfrac{2}{3} f^\circ p^2 q + \tfrac{1}{2} f' p^3 q + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q + \text{etc.} \tag{[3]}</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{4} g^\circ p^2 q^2 + \tfrac{3}{5} g' p^3 q^2 + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q^3.</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-f4">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 37<!-- XREF: paper-1827, Art. 24, page 37 (PDF 51) -->. Derivation of formula <xref ref="paper-1827-formula-4" text="custom">[4]</xref>.
+    </p>
+    <p>
+        Since <m>r \cos \phi</m> becomes equal to <m>p</m> for infinitely small values of <m>p</m> and <m>q</m>, the series
+        for <m>r \cos \phi</m> must begin with <m>p</m>. Hence we set
+        <md>
+            <mrow xml:id="notes-1827-f4-eq1">r \cos \phi = p + R_2 + R_3 + R_4 + R_5 + \text{etc.} \tag{1}</mrow>
+        </md>
+        Then, by differentiating, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f4-eq2">\frac{\partial (r \cos \phi)}{\partial p} \amp = 1 + \frac{\partial R_2}{\partial p} + \frac{\partial R_3}{\partial p} + \frac{\partial R_4}{\partial p} + \frac{\partial R_5}{\partial p} + \text{etc.} \tag{2}</mrow>
+            <mrow xml:id="notes-1827-f4-eq3">\frac{\partial (r \cos \phi)}{\partial q} \amp = \frac{\partial R_2}{\partial q} + \frac{\partial R_3}{\partial q} + \frac{\partial R_4}{\partial q} + \frac{\partial R_5}{\partial q} + \text{etc.} \tag{3}</mrow>
+        </md>
+        By dividing <xref ref="notes-1827-formula-2" text="custom">[2] p. 57</xref> by <m>n</m> on page 36<!-- XREF: paper-1827, Art. 23, page 36 (PDF 50), the series for n -->, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f4-eq4">\frac{r \sin \psi}{n} \amp = p - \tfrac{4}{3} f^\circ p q^2 - \tfrac{5}{4} f' p^2 q^2 - \left(\tfrac{6}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 - \text{etc.} \tag{4}</mrow>
+            <mrow>\amp \qquad - \tfrac{3}{2} g^\circ p q^3 - \tfrac{7}{5} g' p^2 q^3 - \left(\tfrac{8}{5} h^\circ - \tfrac{68}{45} f^{\circ 2}\right) p q^4.</mrow>
+        </md>
+        Multiplying <xref ref="notes-1827-f4-eq2" text="custom">(2)</xref> by <xref ref="notes-1827-f4-eq4" text="custom">(4)</xref>, we have
+        <md>
+            <mrow xml:id="notes-1827-f4-eq5">\frac{r \sin \psi}{n} \cdot \frac{\partial (r \cos \phi)}{\partial p} \amp = p + p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + p \frac{\partial R_5}{\partial p} - \left(\tfrac{6}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 \tag{5}</mrow>
+            <mrow>\amp \qquad - \tfrac{4}{3} f^\circ p q^2 - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_3}{\partial p} - \tfrac{7}{5} g' p^2 q^3</mrow>
+            <mrow>\amp \qquad - \tfrac{5}{4} f' p^2 q^2 \qquad - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_2}{\partial p} - \left(\tfrac{8}{5} h^\circ - \tfrac{68}{45} f^{\circ 2}\right) p q^4</mrow>
+            <!-- As printed: no sign before the first term of this line, 3/2 g° p q^3 (a minus is meant, as in (4) and on page 59). -->
+            <mrow>\amp \qquad \tfrac{3}{2} g^\circ p q^3 \qquad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} - \text{etc.}</mrow>
+        </md>
+    </p>
+    <!-- page 59 (PDF 73) -->
+    <p>
+        Multiplying <xref ref="notes-1827-f4-eq3" text="custom">(3)</xref> by <xref ref="notes-1827-formula-3" text="custom">[3] p. 58</xref>, we have
+        <md>
+            <mrow xml:id="notes-1827-f4-eq6">r \cos \psi \cdot \frac{\partial (r \cos \phi)}{\partial q} \amp = q \frac{\partial R_2}{\partial q} + q \frac{\partial R_3}{\partial q} + q \frac{\partial R_4}{\partial q} + q \frac{\partial R_5}{\partial q} + \tfrac{1}{2} f' p^3 q \frac{\partial R_2}{\partial q} \tag{6}</mrow>
+            <mrow>\amp \qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_3}{\partial q} + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_2}{\partial q} + \text{etc.}</mrow>
+        </md>
+        Since
+        <md>
+            <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial (r \cos \phi)}{\partial p} + r \cos \psi \cdot \frac{\partial (r \cos \phi)}{\partial q} = r \cos \phi,</mrow>
+        </md>
+        we have, by setting <xref ref="notes-1827-f4-eq1" text="custom">(1)</xref> equal to the sum of <xref ref="notes-1827-f4-eq5" text="custom">(5)</xref> and <xref ref="notes-1827-f4-eq6" text="custom">(6)</xref>,
+        <md>
+            <mrow>\amp p + R_2 + R_3 + R_4 + R_5 + \text{etc.}</mrow>
+            <mrow>\amp \quad = p + p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + p \frac{\partial R_5}{\partial p} - \left(\tfrac{8}{5} h^\circ - \tfrac{68}{45} f^{\circ 2}\right) p q^4</mrow>
+            <mrow>\amp \qquad + q \frac{\partial R_2}{\partial q} - \tfrac{4}{3} f^\circ p q^2 - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_3}{\partial p} + q \frac{\partial R_5}{\partial q}</mrow>
+            <mrow>\amp \qquad\qquad + q \frac{\partial R_3}{\partial q} - \tfrac{5}{4} f' p^2 q^2 - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_2}{\partial p} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_3}{\partial q}</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \tfrac{3}{2} g^\circ p q^3 - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} + \tfrac{1}{2} f' p^3 q \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad\qquad + q \frac{\partial R_4}{\partial q} - \left(\tfrac{6}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q} - \tfrac{7}{5} g' p^2 q^3 + \text{etc.,}</mrow>
+        </md>
+        from which we find
+        <md>
+            <mrow>\amp R_2 = 0, \quad R_3 = \tfrac{2}{3} f^\circ p q^2, \quad R_4 = \tfrac{5}{12} f' p^2 q^2 + \tfrac{1}{2} g^\circ p q^3,</mrow>
+            <mrow>\amp R_5 = \tfrac{7}{20} g' p^2 q^3 + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p q^4 + \left(\tfrac{3}{10} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2.</mrow>
+        </md>
+        Therefore we have finally
+        <md>
+            <!-- Original: [4] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-4">r \cos \phi \amp = p + \tfrac{2}{3} f^\circ p q^2 + \tfrac{5}{12} f' p^2 q^2 + \left(\tfrac{3}{10} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 + \text{etc.} \tag{[4]}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{2} g^\circ p q^3 + \tfrac{7}{20} g' p^2 q^3</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p q^4.</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-f5">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 37<!-- XREF: paper-1827, Art. 24, page 37 (PDF 51) -->. Derivation of formula <xref ref="paper-1827-formula-5" text="custom">[5]</xref>.
+    </p>
+    <p>
+        Again, since <m>r \sin \phi</m> becomes equal to <m>q</m> for infinitely small values of <m>p</m> and <m>q</m>,
+        we set
+        <md>
+            <mrow xml:id="notes-1827-f5-eq1">r \sin \phi = q + R_2 + R_3 + R_4 + R_5 + \text{etc.} \tag{1}</mrow>
+        </md>
+        <!-- page 60 (PDF 74) -->
+        Then we have by differentiation
+        <md>
+            <mrow xml:id="notes-1827-f5-eq2">\frac{\partial (r \sin \phi)}{\partial p} \amp = \frac{\partial R_2}{\partial p} + \frac{\partial R_3}{\partial p} + \frac{\partial R_4}{\partial p} + \frac{\partial R_5}{\partial p} + \text{etc.} \tag{2}</mrow>
+            <mrow xml:id="notes-1827-f5-eq3">\frac{\partial (r \sin \phi)}{\partial q} \amp = 1 + \frac{\partial R_2}{\partial q} + \frac{\partial R_3}{\partial q} + \frac{\partial R_4}{\partial q} + \frac{\partial R_5}{\partial q} + \text{etc.} \tag{3}</mrow>
+        </md>
+        Multiplying <xref ref="notes-1827-f4-eq4" text="custom">(4) p. 58</xref> by this <xref ref="notes-1827-f5-eq2" text="custom">(2)</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f5-eq4">\frac{r \sin \psi}{n} \cdot \frac{\partial (r \sin \phi)}{\partial p} \amp = p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + p \frac{\partial R_5}{\partial p} - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_2}{\partial p} \tag{4}</mrow>
+            <mrow>\amp \qquad - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_3}{\partial p} - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} - \text{etc.}</mrow>
+        </md>
+        Likewise from <xref ref="notes-1827-f5-eq3" text="custom">(3)</xref> and <xref ref="notes-1827-formula-3" text="custom">[3] p. 58</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f5-eq5">r \cos \psi \cdot \frac{\partial (r \sin \phi)}{\partial q} \amp = q + q \frac{\partial R_2}{\partial q} + q \frac{\partial R_3}{\partial q} + q \frac{\partial R_4}{\partial q} + q \frac{\partial R_5}{\partial q} + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q \tag{5}</mrow>
+            <mrow>\amp \qquad + \tfrac{2}{3} f^\circ p^2 q + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_3}{\partial q} + \tfrac{3}{5} g' p^3 q^2</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{1}{2} f' p^3 q + \tfrac{1}{2} f' p^3 q \frac{\partial R_2}{\partial q} + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q^3</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{4} g^\circ p^2 q^2 + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_2}{\partial q} + \text{etc.}</mrow>
+        </md>
+        Since
+        <md>
+            <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial (r \sin \phi)}{\partial p} + r \cos \psi \cdot \frac{\partial (r \sin \phi)}{\partial q} = r \sin \phi,</mrow>
+        </md>
+        by setting <xref ref="notes-1827-f5-eq1" text="custom">(1)</xref> equal to the sum of <xref ref="notes-1827-f5-eq4" text="custom">(4)</xref> and <xref ref="notes-1827-f5-eq5" text="custom">(5)</xref>, we have
+        <md>
+            <mrow>\amp q + R_2 + R_3 + R_4 + R_5 + \text{etc.}</mrow>
+            <mrow>\amp = q + p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + \tfrac{1}{2} f' p^3 q + p \frac{\partial R_5}{\partial p} + \tfrac{1}{2} f' p^3 q \frac{\partial R_2}{\partial q} + q \frac{\partial R_5}{\partial q} + \text{etc.}</mrow>
+            <mrow>\amp \quad + q \frac{\partial R_2}{\partial q} + q \frac{\partial R_3}{\partial q} + q \frac{\partial R_4}{\partial q} + \tfrac{3}{4} g^\circ p^2 q^2 - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_3}{\partial p} + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_2}{\partial q} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_3}{\partial q}</mrow>
+            <mrow>\amp \qquad + \tfrac{2}{3} f^\circ p^2 q - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_2}{\partial p} + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q</mrow>
+            <mrow>\amp \qquad\quad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q} - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} + \tfrac{3}{5} g' p^3 q^2 + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q^3.</mrow>
+        </md>
+        <!-- page 61 (PDF 75) -->
+        from which we find
+        <md>
+            <mrow>\amp R_2 = 0, \quad R_3 = -\tfrac{1}{3} f^\circ p^2 q, \quad R_4 = -\tfrac{1}{6} f' p^3 q - \tfrac{1}{4} g^\circ p^2 q^2,</mrow>
+            <mrow>\amp R_5 = -\left(\tfrac{1}{10} f'' - \tfrac{7}{90} f^{\circ 2}\right) p^4 q - \tfrac{3}{20} g' p^3 q^2 - \left(\tfrac{1}{5} h^\circ + \tfrac{13}{90} f^{\circ 2}\right) p^2 q^3.</mrow>
+        </md>
+        Therefore, substituting these values in <xref ref="notes-1827-f5-eq1" text="custom">(1)</xref>, we have
+        <md>
+            <!-- Original: [5] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-5">r \sin \phi \amp = q - \tfrac{1}{3} f^\circ p^2 q - \tfrac{1}{6} f' p^3 q - \left(\tfrac{1}{10} f'' - \tfrac{7}{90} f^{\circ 2}\right) p^4 q - \text{etc.} \tag{[5]}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{4} g^\circ p^2 q^2 - \tfrac{3}{20} g' p^3 q^2</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{1}{5} h^\circ + \tfrac{13}{90} f^{\circ 2}\right) p^2 q^3.</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-f6">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 38<!-- XREF: paper-1827, Art. 24, page 38 (PDF 52) -->. Derivation of formula <xref ref="paper-1827-formula-6" text="custom">[6]</xref>.
+    </p>
+    <p>
+        Differentiating <m>n</m> on page 36<!-- XREF: paper-1827, Art. 23, page 36 (PDF 50), the series for n --> with respect to <m>q</m>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f6-eq1">\frac{\partial n}{\partial q} \amp = 2 f^\circ q + 2 f' p q + 2 f'' p^2 q + \text{etc.} \tag{1}</mrow>
+            <!-- As printed: no sign before 3 g° q^2 (a plus is meant). -->
+            <mrow>\amp \qquad 3 g^\circ q^2 + 3 g' p q^2 + \text{etc.}</mrow>
+            <mrow>\amp \qquad\qquad + 4 h^\circ q^3 + \text{etc., etc.}</mrow>
+        </md>
+        and hence, multiplying this series by <xref ref="notes-1827-f4-eq4" text="custom">(4) on page 58</xref>, we find
+        <md>
+            <mrow xml:id="notes-1827-f6-eq2">\frac{r \sin \psi}{n} \cdot \frac{\partial n}{\partial q} \amp = 2 f^\circ p q + 2 f' p^2 q + 2 f'' p^3 q + 3 g' p^2 q^2 + \text{etc.} \tag{2}</mrow>
+            <mrow>\amp \qquad + 3 g^\circ p q^2 + \left(4 h^\circ - \tfrac{8}{3} f^{\circ 2}\right) p q^3.</mrow>
+        </md>
+    </p>
+    <p>
+        For infinitely small values of <m>r</m>, <m>\psi + \phi = \frac{\pi}{2}</m>, as is evident from the <xref ref="notes-1827-fig-3" text="custom">figure on page
+        55</xref>. Hence we set
+        <md>
+            <mrow>\psi + \phi = \frac{\pi}{2} + R_1 + R_2 + R_3 + R_4 + \text{etc.}</mrow>
+        </md>
+        Then we shall have, by differentiation,
+        <md>
+            <mrow xml:id="notes-1827-f6-eq3">\frac{\partial (\psi + \phi)}{\partial p} \amp = \frac{\partial R_1}{\partial p} + \frac{\partial R_2}{\partial p} + \frac{\partial R_3}{\partial p} + \frac{\partial R_4}{\partial p} + \text{etc.} \tag{3}</mrow>
+            <mrow xml:id="notes-1827-f6-eq4">\frac{\partial (\psi + \phi)}{\partial q} \amp = \frac{\partial R_1}{\partial q} + \frac{\partial R_2}{\partial q} + \frac{\partial R_3}{\partial q} + \frac{\partial R_4}{\partial q} + \text{etc.} \tag{4}</mrow>
+        </md>
+        Therefore, multiplying <xref ref="notes-1827-f4-eq4" text="custom">(4) on page 58</xref> by <xref ref="notes-1827-f6-eq3" text="custom">(3)</xref>, we find
+        <md>
+            <mrow xml:id="notes-1827-f6-eq5">\frac{r \sin \psi}{n} \cdot \frac{\partial (\psi + \phi)}{\partial p} \amp = p \frac{\partial R_1}{\partial p} + p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + \text{etc.} \tag{5}</mrow>
+            <mrow>\amp \qquad - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_1}{\partial p} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p}</mrow>
+            <mrow>\amp \qquad - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_1}{\partial p}</mrow>
+            <mrow>\amp \qquad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_1}{\partial p},</mrow>
+        </md>
+        <!-- page 62 (PDF 76) -->
+        and, multiplying <xref ref="notes-1827-formula-3" text="custom">[3] on page 58</xref> by <xref ref="notes-1827-f6-eq4" text="custom">(4)</xref>, we find
+        <md>
+            <mrow xml:id="notes-1827-f6-eq6">r \cos \psi \cdot \frac{\partial (\psi + \phi)}{\partial q} \amp = q \frac{\partial R_1}{\partial q} + q \frac{\partial R_2}{\partial q} + q \frac{\partial R_3}{\partial q} + q \frac{\partial R_4}{\partial q} + \text{etc.} \tag{6}</mrow>
+            <mrow>\amp \qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_1}{\partial q} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{2} f' p^3 q \frac{\partial R_1}{\partial q}</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_1}{\partial q}.</mrow>
+        </md>
+        And since
+        <md>
+            <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial n}{\partial q} + \frac{r \sin \psi}{n} \cdot \frac{\partial (\psi + \phi)}{\partial p} + r \cos \psi \cdot \frac{\partial (\psi + \phi)}{\partial q} = 0,</mrow>
+        </md>
+        we shall have, by adding <xref ref="notes-1827-f6-eq2" text="custom">(2)</xref>, <xref ref="notes-1827-f6-eq5" text="custom">(5)</xref>, and <xref ref="notes-1827-f6-eq6" text="custom">(6)</xref>,
+        <md>
+            <mrow>0 \amp = p \frac{\partial R_1}{\partial p} + 2 f^\circ p q + 2 f' p^2 q + 2 f'' p^3 q - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_1}{\partial p}</mrow>
+            <!-- As printed: no sign before the first term of this line (a plus is meant). -->
+            <mrow>\amp \quad q \frac{\partial R_1}{\partial q} + p \frac{\partial R_2}{\partial p} + 3 g^\circ p q^2 + 3 g' p^2 q^2 + q \frac{\partial R_4}{\partial q}</mrow>
+            <mrow>\amp \qquad + q \frac{\partial R_2}{\partial q} + p \frac{\partial R_3}{\partial p} + \left(4 h^\circ - \tfrac{8}{3} f^{\circ 2}\right) p q^3 + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_1}{\partial p} + p \frac{\partial R_4}{\partial p} + \tfrac{1}{2} f' p^3 q \frac{\partial R_1}{\partial q}</mrow>
+            <mrow>\amp \qquad\qquad + q \frac{\partial R_3}{\partial q} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_1}{\partial q}</mrow>
+            <!-- As printed: 5/4 f° in the second term (display (5) has 5/4 f'). -->
+            <mrow>\amp \qquad\qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_1}{\partial q} - \tfrac{5}{4} f^\circ p^2 q^2 \frac{\partial R_1}{\partial p} + \text{etc.}</mrow>
+        </md>
+        From this equation we find
+        <md>
+            <mrow>\amp R_1 = 0, \quad R_2 = -f^\circ p q, \quad R_3 = -\tfrac{2}{3} f' p^2 q - g^\circ p q^2,</mrow>
+            <mrow>\amp R_4 = -\left(\tfrac{1}{2} f'' - \tfrac{1}{6} f^{\circ 2}\right) p^3 q - \tfrac{3}{4} g' p^2 q^2 - \left(h^\circ - \tfrac{1}{3} f^{\circ 2}\right) p q^3.</mrow>
+        </md>
+        Therefore we have finally
+        <md>
+            <!-- Original: [6] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-6">\psi + \phi \amp = \frac{\pi}{2} - f^\circ p q - \tfrac{2}{3} f' p^2 q - \left(\tfrac{1}{2} f'' - \tfrac{1}{6} f^{\circ 2}\right) p^3 q - \text{etc.} \tag{[6]}</mrow>
+            <mrow>\amp \qquad - g^\circ p q^2 - \tfrac{3}{4} g' p^2 q^2</mrow>
+            <mrow>\amp \qquad\qquad - \left(h^\circ - \tfrac{1}{3} f^{\circ 2}\right) p q^3.</mrow>
+        </md>
+    </p>
+    <!-- page 63 (PDF 77) -->
+    <p xml:id="notes-1827-art24-p38-l19">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 38, l. 19<!-- XREF: paper-1827, Art. 24, page 38 (PDF 52), line 19, the conditional equation for S -->. The differential equation from which formula <xref ref="paper-1827-formula-7" text="custom">[7]</xref> follows
+        is derived in the following manner. In the <xref ref="notes-1827-fig-3" text="custom">figure on page 55</xref>, prolong <m>AD</m> to <m>D'</m>,
+        making <m>DD' = dp</m>, through <m>D'</m> perpendicular to <m>AD'</m> draw a geodesic line, which will
+        cut <m>AB</m> in <m>B'</m>. Finally, take <m>D'B'' = DB</m>, so that <m>BB''</m> is perpendicular to <m>B'D'</m>.
+        Then, if by <m>ABD</m> we mean the area of the triangle <m>ABD</m>,
+        <md>
+            <mrow>\frac{\partial S}{\partial r} = \lim \frac{AB'D' - ABD}{BB'} = \lim \frac{BDD'B'}{BB'} = \lim \frac{BDD'B''}{DD'} \cdot \lim \frac{DD'}{BB'},</mrow>
+        </md>
+        since the surface <m>BDD'B''</m> differs from <m>BDD'B'</m> only by an infinitesimal of the
+        second order. And since
+        <md>
+            <mrow>BDD'B'' = dp \,.\, \int n\, dq, \text{ or } \lim \frac{BDD'B''}{DD'} = \int n\, dq,</mrow>
+        </md>
+        and since, further,
+        <md>
+            <mrow>\lim \frac{DD'}{BB'} = \frac{\partial p}{\partial r},</mrow>
+        </md>
+        consequently
+        <md>
+            <mrow>\frac{\partial S}{\partial r} = \frac{\partial p}{\partial r} \cdot \int n\, dq.</mrow>
+        </md>
+        Therefore also
+        <md>
+            <mrow>\frac{\partial S}{\partial p} \cdot \frac{\partial p}{\partial r} + \frac{\partial S}{\partial q} \cdot \frac{\partial q}{\partial r} = \frac{\partial p}{\partial r} \cdot \int n\, dq.</mrow>
+        </md>
+        Finally, from the values for <m>\frac{\partial r}{\partial p}</m>, <m>\frac{\partial r}{\partial q}</m> given at the beginning of <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 36<!-- XREF: paper-1827, Art. 24, page 36 (PDF 50), the equations at the beginning of the article -->, we have
+        <md>
+            <mrow>\frac{\partial p}{\partial r} = \frac{1}{n} \sin \psi, \quad \frac{\partial q}{\partial r} = \cos \psi,</mrow>
+        </md>
+        so that we have
+        <md>
+            <mrow>\frac{\partial S}{\partial p} \cdot \frac{\sin \psi}{n} + \frac{\partial S}{\partial q} \cdot \cos \psi = \frac{\sin \psi}{n} \cdot \int n\, dq.</mrow>
+        </md>
+        [Wangerin.]
+    </p>
+    <p xml:id="notes-1827-f7">
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 38<!-- XREF: paper-1827, Art. 24, page 38 (PDF 52) -->. Derivation of formula <xref ref="paper-1827-formula-7" text="custom">[7]</xref>.
+    </p>
+    <p>
+        For infinitely small values of <m>p</m> and <m>q</m>, the area of the triangle <m>ABC</m> becomes
+        equal to <m>\frac{1}{2} pq</m>. The series for this area, which is denoted by <m>S</m>, must therefore begin
+        with <m>\frac{1}{2} pq</m>, or <m>R_2</m>. Hence we put
+        <md>
+            <mrow>S = R_2 + R_3 + R_4 + R_5 + R_6 + \text{etc.}</mrow>
+        </md>
+        <!-- page 64 (PDF 78) -->
+        By differentiating, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f7-eq1">\frac{\partial S}{\partial p} \amp = \frac{\partial R_2}{\partial p} + \frac{\partial R_3}{\partial p} + \frac{\partial R_4}{\partial p} + \frac{\partial R_5}{\partial p} + \frac{\partial R_6}{\partial p} + \text{etc.,} \tag{1}</mrow>
+            <mrow xml:id="notes-1827-f7-eq2">\frac{\partial S}{\partial q} \amp = \frac{\partial R_2}{\partial q} + \frac{\partial R_3}{\partial q} + \frac{\partial R_4}{\partial q} + \frac{\partial R_5}{\partial q} + \frac{\partial R_6}{\partial q} + \text{etc.,} \tag{2}</mrow>
+        </md>
+        and therefore, by multiplying <xref ref="notes-1827-f4-eq4" text="custom">(4) on page 58</xref> by <xref ref="notes-1827-f7-eq1" text="custom">(1)</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f7-eq3">\frac{r \sin \psi}{n} \cdot \frac{\partial S}{\partial p} \amp = p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + p \frac{\partial R_5}{\partial p} + p \frac{\partial R_6}{\partial p} + \text{etc.} \tag{3}</mrow>
+            <mrow>\amp \qquad - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_3}{\partial p} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_4}{\partial p}</mrow>
+            <mrow>\amp \qquad - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_2}{\partial p} - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_3}{\partial p}</mrow>
+            <mrow>\amp \qquad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_3}{\partial p}</mrow>
+            <mrow>\amp \qquad - \left(\tfrac{6}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 \frac{\partial R_2}{\partial p}</mrow>
+            <mrow>\amp \qquad - \tfrac{7}{5} g' p^2 q^3 \frac{\partial R_2}{\partial p}</mrow>
+            <mrow>\amp \qquad - \left(\tfrac{8}{5} h^\circ - \tfrac{68}{45} f^{\circ 2}\right) p q^4 \frac{\partial R_2}{\partial p},</mrow>
+        </md>
+        and multiplying <xref ref="notes-1827-formula-3" text="custom">[3] on page 58</xref> by <xref ref="notes-1827-f7-eq2" text="custom">(2)</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f7-eq4">r \cos \psi \cdot \frac{\partial S}{\partial q} \amp = q \frac{\partial R_2}{\partial q} + q \frac{\partial R_3}{\partial q} + q \frac{\partial R_4}{\partial q} + q \frac{\partial R_5}{\partial q} + q \frac{\partial R_6}{\partial q} + \text{etc.} \tag{4}</mrow>
+            <mrow>\amp \qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_3}{\partial q} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_4}{\partial q}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{2} f' p^3 q \frac{\partial R_2}{\partial q} + \tfrac{1}{2} f' p^3 q \frac{\partial R_3}{\partial q}</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_2}{\partial q} + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_3}{\partial q}</mrow>
+            <mrow>\amp \qquad + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{5} g' p^3 q^2 \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q^3 \frac{\partial R_2}{\partial q}.</mrow>
+        </md>
+        <!-- page 65 (PDF 79) -->
+        Integrating <m>n</m> on page 36<!-- XREF: paper-1827, Art. 23, page 36 (PDF 50), the series for n --> with respect to <m>q</m>, we find
+        <md>
+            <mrow xml:id="notes-1827-f7-eq5">\int n\, dq \amp = q + \tfrac{1}{3} f^\circ q^3 + \tfrac{1}{3} f' p q^3 + \tfrac{1}{3} f'' p^2 q^3 + \text{etc.} \tag{5}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{4} g^\circ q^4 + \tfrac{1}{4} g' p q^4 + \text{etc.}</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{1}{5} h^\circ q^5 + \text{etc. etc.}</mrow>
+        </md>
+        Multiplying <xref ref="notes-1827-f4-eq4" text="custom">(4) on page 58</xref> by <xref ref="notes-1827-f7-eq5" text="custom">(5)</xref>, we find
+        <md>
+            <mrow xml:id="notes-1827-f7-eq6">\frac{r \sin \psi}{n} \cdot \int n\, dq \amp = p q - f^\circ p q^3 - \tfrac{11}{12} f' p^2 q^3 - \left(\tfrac{13}{15} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^3 - \text{etc.} \tag{6}</mrow>
+            <mrow>\amp \qquad - \tfrac{5}{4} g^\circ p q^4 - \tfrac{23}{20} g' p^2 q^4</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{7}{5} h^\circ - \tfrac{16}{15} f^{\circ 2}\right) p q^5.</mrow>
+        </md>
+        Since
+        <md>
+            <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial S}{\partial p} + r \cos \psi \cdot \frac{\partial S}{\partial q} = \frac{r \sin \psi}{n} \cdot \int n\, dq,</mrow>
+        </md>
+        we obtain, by setting <xref ref="notes-1827-f7-eq6" text="custom">(6)</xref> equal to the sum of <xref ref="notes-1827-f7-eq3" text="custom">(3)</xref> and <xref ref="notes-1827-f7-eq4" text="custom">(4)</xref>,
+        <md>
+            <mrow>\amp p q - f^\circ p q^3 - \tfrac{11}{12} f' p^2 q^3 - \left(\tfrac{13}{15} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^3 - \text{etc.}</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{5}{4} g^\circ p q^4 - \tfrac{23}{20} g' p^2 q^4</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \left(\tfrac{7}{5} h^\circ - \tfrac{16}{15} f^{\circ 2}\right) p q^5</mrow>
+            <mrow>\amp = p \frac{\partial R_2}{\partial p} + p \frac{\partial R_3}{\partial p} + p \frac{\partial R_4}{\partial p} + p \frac{\partial R_5}{\partial p} + q \frac{\partial R_5}{\partial q} + p \frac{\partial R_6}{\partial p} + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_3}{\partial q} + \text{etc.}</mrow>
+            <mrow>\amp \quad + q \frac{\partial R_2}{\partial q} + q \frac{\partial R_3}{\partial q} + q \frac{\partial R_4}{\partial q} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_3}{\partial p} + q \frac{\partial R_6}{\partial q} - \left(\tfrac{6}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 \frac{\partial R_2}{\partial p}</mrow>
+            <mrow>\amp \qquad - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_2}{\partial p} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_3}{\partial q} - \tfrac{4}{3} f^\circ p q^2 \frac{\partial R_4}{\partial p} + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_2}{\partial q} - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_2}{\partial p} + \tfrac{2}{3} f^\circ p^2 q \frac{\partial R_4}{\partial q} - \tfrac{7}{5} g' p^2 q^3 \frac{\partial R_2}{\partial p}</mrow>
+            <mrow>\amp \qquad\quad + \tfrac{1}{2} f' p^3 q \frac{\partial R_2}{\partial q} - \tfrac{5}{4} f' p^2 q^2 \frac{\partial R_3}{\partial p} + \tfrac{3}{5} g' p^3 q^2 \frac{\partial R_2}{\partial q}</mrow>
+            <mrow>\amp \qquad\quad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} + \tfrac{1}{2} f' p^3 q \frac{\partial R_3}{\partial q} - \left(\tfrac{8}{5} h^\circ - \tfrac{68}{45} f^{\circ 2}\right) p q^4 \frac{\partial R_2}{\partial p}</mrow>
+            <mrow>\amp \qquad\quad + \tfrac{3}{4} g^\circ p^2 q^2 \frac{\partial R_2}{\partial q} - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_3}{\partial p} + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q^3 \frac{\partial R_2}{\partial q}.</mrow>
+        </md>
+        From this equation we find
+        <md>
+            <mrow>\amp R_2 = \tfrac{1}{2} p q, \quad R_3 = 0, \quad R_4 = -\tfrac{1}{12} f^\circ p q^3 - \tfrac{1}{12} f^\circ p^3 q,</mrow>
+            <mrow>\amp R_5 = -\tfrac{1}{20} f' p^4 q - \tfrac{3}{40} g^\circ p^3 q^2 - \tfrac{7}{120} f' p^2 q^3 - \tfrac{1}{10} g^\circ p q^4,</mrow>
+            <mrow>\amp R_6 = -\left(\tfrac{1}{10} h^\circ - \tfrac{1}{30} f^{\circ 2}\right) p q^5 - \left(\tfrac{1}{15} h^\circ + \tfrac{2}{45} f'' + \tfrac{1}{60} f^{\circ 2}\right) p^3 q^3</mrow>
+            <mrow>\amp \qquad - \tfrac{3}{40} g' p^2 q^4 - \left(\tfrac{1}{30} f'' - \tfrac{1}{60} f^{\circ 2}\right) p^5 q - \tfrac{1}{20} g' p^4 q^2.</mrow>
+        </md>
+        <!-- page 66 (PDF 80) -->
+        Therefore we have
+        <md>
+            <!-- Original: [7] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-7">S \amp = \tfrac{1}{2} p q - \tfrac{1}{12} f^\circ p q^3 - \tfrac{1}{20} f' p^4 q - \left(\tfrac{1}{30} f'' - \tfrac{1}{60} f^{\circ 2}\right) p^5 q - \text{etc.} \tag{[7]}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{12} f^\circ p^3 q - \tfrac{3}{40} g^\circ p^3 q^2 - \tfrac{1}{20} g' p^4 q^2</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{7}{120} f' p^2 q^3 - \left(\tfrac{1}{15} h^\circ + \tfrac{2}{45} f'' + \tfrac{1}{60} f^{\circ 2}\right) p^3 q^3</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{10} g^\circ p q^4 - \tfrac{3}{40} g' p^2 q^4</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \left(\tfrac{1}{10} h^\circ - \tfrac{1}{30} f^{\circ 2}\right) p q^5.</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-art25-p39">
+        <xref ref="paper-1827-art-25" text="custom">Art. 25</xref>, p. 39, l. 17<!-- XREF: paper-1827, Art. 25, page 39 (PDF 53), line 17 -->. <m>3p^2 + 4q^2 + 4qq' + 4q'^2</m> is replaced by <m>3p^2 + 4q^2 + 4q'^2</m>.
+        This error appears in all the reprints and translations (except Wangerin's).
+    </p>
+    <p xml:id="notes-1827-art25-p40-l8">
+        <xref ref="paper-1827-art-25" text="custom">Art. 25</xref>, p. 40, l. 8<!-- XREF: paper-1827, Art. 25, page 40 (PDF 54), line 8 -->. <m>3p^2 - 2q^2 + qq' + 4qq'</m> is replaced by <m>3p^2 - 2q^2 + qq'
+        + 4q'^2</m>. This correction is noted in all the translations, and in Liouville's reprint.
+    </p>
+    <p xml:id="notes-1827-f8">
+        <xref ref="paper-1827-art-25" text="custom">Art. 25</xref>, p. 40<!-- XREF: paper-1827, Art. 25, page 40 (PDF 54) -->. Derivation of formulæ <xref ref="paper-1827-formula-8" text="custom">[8]</xref>, <xref ref="paper-1827-formula-9" text="custom">[9]</xref>, <xref ref="paper-1827-formula-10" text="custom">[10]</xref>.
+    </p>
+    <p>
+        By priming the <m>q</m>'s in <xref ref="notes-1827-formula-7" text="custom">[7]</xref> we obtain at once a series for <m>S'</m>. Then, since
+        <m>\sigma = S - S'</m>, we have
+        <md>
+            <mrow>\sigma \amp = \tfrac{1}{2} p (q - q') - \tfrac{1}{12} f^\circ p^3 (q - q') - \tfrac{1}{20} f' p^4 (q - q') - \tfrac{3}{40} g^\circ p^3 (q^2 - q'^2)</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{12} f^\circ p (q^3 - q'^3) - \tfrac{7}{120} f' p^2 (q^3 - q'^3) - \tfrac{1}{10} g^\circ p (q^4 - q'^4),</mrow>
+        </md>
+        correct to terms of the sixth degree.
+    </p>
+    <p>
+        This expression may be written as follows:
+        <md>
+            <mrow>\sigma \amp = \tfrac{1}{2} p (q - q') \bigl(1 - \tfrac{1}{6} f^\circ (p^2 + q^2 + qq' + q'^2)</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{60} f' p (6p^2 + 7q^2 + 7qq' + 7q'^2)</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{20} g^\circ (q + q') (3p^2 + 4q^2 + 4q'^2)\bigr),</mrow>
+        </md>
+        or, after factoring,
+        <md>
+            <!-- A speck after the "1" of the second factor, "(1. -", is not a mark of the formula. -->
+            <mrow xml:id="notes-1827-f8-eq1">\sigma \amp = \tfrac{1}{2} p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ q^2 - \tfrac{1}{4} f' p q^2 - \tfrac{1}{2} g^\circ q^3\bigr) \bigl(1 - \tfrac{1}{6} f^\circ (p^2 - q^2 + qq' + q'^2) \tag{1}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{60} f' p (6p^2 - 8q^2 + 7qq' + 7q'^2) - \tfrac{1}{20} g^\circ (3p^2 q + 3p^2 q' - 6q^3 + 4q^2 q' + 4qq'^2 + 4q'^3)\bigr).</mrow>
+        </md>
+        The last factor on the right in <xref ref="notes-1827-f8-eq1" text="custom">(1)</xref> can be written thus:
+        <md>
+            <mrow>\amp \bigl(1 - \tfrac{2}{120} f^\circ (4p^2) - \tfrac{2}{120} f^\circ (3p^2) - \tfrac{2}{120} f' p (6qq') - \tfrac{2}{120} f^\circ (3p^2) - \tfrac{2}{120} f' p (qq')</mrow>
+            <mrow>\amp \quad + \tfrac{2}{120} f^\circ (2q^2) + \tfrac{2}{120} f^\circ (6q^2) - \tfrac{2}{120} f' p (3q'^2) + \tfrac{2}{120} f^\circ (2q^2) - \tfrac{2}{120} f' p (4q'^2)</mrow>
+            <mrow>\amp \quad - \tfrac{2}{120} f^\circ (3qq') - \tfrac{2}{120} f^\circ (6qq') - \tfrac{6}{120} g^\circ q (3p^2) - \tfrac{2}{120} f^\circ (qq') - \tfrac{6}{120} g^\circ q' (3p^2)</mrow>
+            <mrow>\amp \quad - \tfrac{2}{120} f^\circ (3q'^2) - \tfrac{2}{120} f^\circ (3q'^2) + \tfrac{6}{120} g^\circ q (6q^2) - \tfrac{2}{120} f^\circ (4q'^2) + \tfrac{6}{120} g^\circ q' (2q^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad - \tfrac{2}{120} f' p (3p^2) - \tfrac{6}{120} g^\circ q (6qq') - \tfrac{2}{120} f' p (3p^2) - \tfrac{6}{120} g^\circ q' (qq')</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad + \tfrac{2}{120} f' p (6q^2) - \tfrac{6}{120} g^\circ q (3q'^2) + \tfrac{2}{120} f' p (2q^2) - \tfrac{6}{120} g^\circ q' (4q'^2)\bigr).</mrow>
+        </md>
+        We know, further, that
+        <md>
+            <mrow>k = -\frac{1}{n} \cdot \frac{\partial^2 n}{\partial q^2} = -2f - 6gq - (12h - 2f^2)\, q^2 - \text{etc.},</mrow>
+        </md>
+        <!-- page 67 (PDF 81) -->
+        <md>
+            <mrow>f \amp = f^\circ + f' p + f'' p^2 + \text{etc.},</mrow>
+            <mrow>g \amp = g^\circ + g' p + g'' p^2 + \text{etc.},</mrow>
+            <mrow>h \amp = h^\circ + h' p + h'' p^2 + \text{etc.}</mrow>
+        </md>
+        Hence, substituting these values for <m>f</m>, <m>g</m>, and <m>h</m> in <m>k</m>, we have at <m>B</m> where <m>k = \beta</m>,
+        correct to terms of the third degree,
+        <md>
+            <mrow>\beta = -2 f^\circ - 2 f' p - 6 g^\circ q - 2 f'' p^2 - 6 g' p q - (12 h^\circ - 2 f^{\circ 2})\, q^2.</mrow>
+        </md>
+        Likewise, remembering that <m>q</m> becomes <m>q'</m> at <m>C</m>, and that both <m>p</m> and <m>q</m> vanish at <m>A</m>,
+        we have
+        <md>
+            <mrow>\gamma \amp = -2 f^\circ - 2 f' p - 6 g^\circ q' - 2 f'' p^2 - 6 g' p q' - (12 h^\circ - 2 f^{\circ 2})\, q'^2,</mrow>
+            <mrow>\alpha \amp = -2 f^\circ.</mrow>
+        </md>
+        And since <m>c \sin B = r \sin \psi</m>,
+        <md>
+            <mrow>c \sin B = p \left(1 - \tfrac{1}{3} f^\circ q^2 - \tfrac{1}{4} f' p q^2 - \tfrac{1}{2} g^\circ q^3 - \text{etc.}\right).</mrow>
+        </md>
+    </p>
+    <p>
+        Now, if we substitute in <xref ref="notes-1827-f8-eq1" text="custom">(1)</xref> <m>c \sin B</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> for the series which they represent,
+        and <m>a</m> for <m>q - q'</m>, we obtain (still correct to terms of the sixth degree)
+        <md>
+            <mrow>\sigma \amp = \tfrac{1}{2} ac \sin B \bigl(1 + \tfrac{1}{120} \alpha (4p^2 - 2q^2 + 3qq' + 3q'^2)</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{120} \beta (3p^2 - 6q^2 + 6qq' + 3q'^2)</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{120} \gamma (3p^2 - 2q^2 + qq' + 4q'^2)\bigr).</mrow>
+        </md>
+        And if in this equation we replace <m>p</m>, <m>q</m>, <m>q'</m> by <m>c \sin B</m>, <m>c \cos B</m>, <m>c \cos B - a</m>, respectively,
+        we shall have
+        <md>
+            <!-- Original: [8] (printed at the left). A speck after the "1", "(1. +", is not a mark of the formula. -->
+            <mrow xml:id="notes-1827-formula-8">\sigma \amp = \tfrac{1}{2} ac \sin B \bigl(1 + \tfrac{1}{120} \alpha (3a^2 + 4c^2 - 9ac \cos B) \tag{[8]}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{120} \beta (3a^2 + 3c^2 - 12ac \cos B)</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{120} \gamma (4a^2 + 3c^2 - 9ac \cos B)\bigr).</mrow>
+        </md>
+    </p>
+    <p>
+        By writing for <m>B</m>, <m>\alpha</m>, <m>\beta</m>, <m>a</m> in <xref ref="notes-1827-formula-8" text="custom">[8]</xref>, <m>A</m>, <m>\beta</m>, <m>\alpha</m>, <m>b</m> respectively, we obtain at once
+        formula <xref ref="paper-1827-formula-9" text="custom">[9]</xref>. Likewise by writing for <m>B</m>, <m>\beta</m>, <m>\gamma</m>, <m>c</m> in <xref ref="notes-1827-formula-8" text="custom">[8]</xref>, <m>C</m>, <m>\gamma</m>, <m>\beta</m>, <m>b</m> respectively, we
+        obtain formula <xref ref="paper-1827-formula-10" text="custom">[10]</xref>. Formulæ <xref ref="paper-1827-formula-9" text="custom">[9]</xref> and <xref ref="paper-1827-formula-10" text="custom">[10]</xref> can, of course, also be derived by the
+        method used to derive <xref ref="notes-1827-formula-8" text="custom">[8]</xref>.
+    </p>
+    <p xml:id="notes-1827-art26-p41-l11">
+        <xref ref="paper-1827-art-26" text="custom">Art. 26</xref>, p. 41, l. 11<!-- XREF: paper-1827, Art. 26, page 41 (PDF 55), line 11 -->. The right hand side of this equation should have the positive
+        sign. All the editions prior to Wangerin's have the incorrect sign.
+    </p>
+    <p xml:id="notes-1827-f11">
+        <xref ref="paper-1827-art-26" text="custom">Art. 26</xref>, p. 41<!-- XREF: paper-1827, Art. 26, page 41 (PDF 55) -->. Derivation of formula <xref ref="paper-1827-formula-11" text="custom">[11]</xref>.
+    </p>
+    <p>
+        We have
+        <md>
+            <mrow xml:id="notes-1827-f11-eq1">\amp r^2 + r'^2 - (q - q')^2 - 2r \cos \phi \,.\, r' \cos \phi' - 2r \sin \phi \,.\, r' \sin \phi' \tag{1}</mrow>
+            <mrow>\amp \quad = b^2 + c^2 - a^2 - 2bc \cos (\phi - \phi')</mrow>
+            <mrow>\amp \quad = 2bc (\cos A^* - \cos A),</mrow>
+        </md>
+        since <m>b^2 + c^2 - a^2 = 2bc \cos A^*</m> and <m>\cos (\phi - \phi') = \cos A</m>.
+    </p>
+    <!-- page 68 (PDF 82) -->
+    <p>
+        By priming the <m>q</m>'s in formulæ <xref ref="notes-1827-formula-1" text="custom">[1]</xref>, <xref ref="notes-1827-formula-4" text="custom">[4]</xref>, <xref ref="notes-1827-formula-5" text="custom">[5]</xref> we obtain at once series for <m>r'^2</m>,
+        <m>r' \cos \phi'</m>, <m>r' \sin \phi'</m>. Hence we have series for all the terms in the above expression,
+        and also for the terms in the expression:
+        <md>
+            <mrow xml:id="notes-1827-f11-eq2">r \sin \phi \,.\, r' \cos \phi' - r \cos \phi \,.\, r' \sin \phi' = bc \sin A, \tag{2}</mrow>
+        </md>
+        namely,
+        <md>
+            <mrow xml:id="notes-1827-f11-eq3">r^2 \amp = p^2 + \tfrac{2}{3} f^\circ p^2 q^2 + \tfrac{1}{2} f' p^3 q^2 + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q^2 + \text{etc.} \tag{3}</mrow>
+            <mrow>\amp \quad + q^2 \qquad\qquad + \tfrac{1}{2} g^\circ p^2 q^3 + \tfrac{2}{5} g' p^3 q^3</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 q^4,</mrow>
+        </md>
+        <md>
+            <mrow xml:id="notes-1827-f11-eq4">r'^2 \amp = p^2 + \tfrac{2}{3} f^\circ p^2 q'^2 + \tfrac{1}{2} f' p^3 q'^2 + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q'^2 + \text{etc.} \tag{4}</mrow>
+            <mrow>\amp \quad + q'^2 \qquad\qquad + \tfrac{1}{2} g^\circ p^2 q'^3 + \tfrac{2}{5} g' p^3 q'^3</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 q'^4,</mrow>
+        </md>
+        <md>
+            <mrow xml:id="notes-1827-f11-eq5">-(q - q')^2 = -q^2 + 2qq' - q'^2, \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="notes-1827-f11-eq6">2r \cos \phi \amp = 2p + \tfrac{4}{3} f^\circ p q^2 + \tfrac{10}{12} f' p^2 q^2 + \left(\tfrac{6}{10} f'' - \tfrac{16}{45} f^{\circ 2}\right) p^3 q^2 + \text{etc.} \tag{6}</mrow>
+            <mrow>\amp \qquad + g^\circ p q^3 + \tfrac{14}{20} g' p^2 q^3</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p q^4,</mrow>
+        </md>
+        <md>
+            <mrow xml:id="notes-1827-f11-eq7">r' \cos \phi' \amp = p + \tfrac{2}{3} f^\circ p q'^2 + \tfrac{5}{12} f' p^2 q'^2 + \left(\tfrac{3}{10} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^3 q'^2 + \text{etc.} \tag{7}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{2} g^\circ p q'^3 + \tfrac{7}{20} g' p^2 q'^3</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p q'^4,</mrow>
+        </md>
+        <md>
+            <mrow xml:id="notes-1827-f11-eq8">2r \sin \phi \amp = 2q - \tfrac{2}{3} f^\circ p^2 q - \tfrac{2}{6} f' p^3 q - \left(\tfrac{2}{10} f'' - \tfrac{14}{90} f^{\circ 2}\right) p^4 q - \text{etc.} \tag{8}</mrow>
+            <mrow>\amp \qquad - \tfrac{2}{4} g^\circ p^2 q^2 - \tfrac{6}{20} g' p^3 q^2</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{2}{5} h^\circ + \tfrac{26}{90} f^{\circ 2}\right) p^2 q^3,</mrow>
+        </md>
+        <md>
+            <mrow xml:id="notes-1827-f11-eq9">r' \sin \phi' \amp = q' - \tfrac{1}{3} f^\circ p^2 q' - \tfrac{1}{6} f' p^3 q' - \left(\tfrac{1}{10} f'' - \tfrac{7}{90} f^{\circ 2}\right) p^4 q' - \text{etc.} \tag{9}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{4} g^\circ p^2 q'^2 - \tfrac{3}{20} g' p^3 q'^2</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{1}{5} h^\circ + \tfrac{13}{90} f^{\circ 2}\right) p^2 q'^3.</mrow>
+        </md>
+        By adding <xref ref="notes-1827-f11-eq3" text="custom">(3)</xref>, <xref ref="notes-1827-f11-eq4" text="custom">(4)</xref>, and <xref ref="notes-1827-f11-eq5" text="custom">(5)</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f11-eq10">\amp r^2 + r'^2 - (q - q')^2 = 2p^2 + \tfrac{2}{3} f^\circ p^2 (q^2 + q'^2) + \tfrac{1}{2} f' p^3 (q^2 + q'^2) + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 (q^2 + q'^2) + \text{etc.} \tag{10}</mrow>
+            <mrow>\amp \qquad\qquad + 2qq' \qquad\qquad + \tfrac{1}{2} g^\circ p^2 (q^3 + q'^3) + \tfrac{2}{5} g' p^3 (q^3 + q'^3)</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 (q^4 + q'^4).</mrow>
+        </md>
+        On multiplying <xref ref="notes-1827-f11-eq6" text="custom">(6)</xref> by <xref ref="notes-1827-f11-eq7" text="custom">(7)</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f11-eq11">\amp 2r \cos \phi \,.\, r' \cos \phi' \tag{11}</mrow>
+            <mrow>\amp = 2p^2 + \tfrac{4}{3} f^\circ p^2 (q^2 + q'^2) + \tfrac{5}{6} f' p^3 (q^2 + q'^2) + \left(\tfrac{3}{5} f'' - \tfrac{16}{45} f^{\circ 2}\right) p^4 (q^2 + q'^2) + \text{etc.}</mrow>
+            <mrow>\amp \qquad + g^\circ p^2 (q^3 + q'^3) + \tfrac{7}{10} g' p^3 (q^3 + q'^3)</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 (q^4 + q'^4)</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{8}{9} f^{\circ 2} p^2 q^2 q'^2,</mrow>
+        </md>
+        <!-- page 69 (PDF 83) -->
+        and multiplying <xref ref="notes-1827-f11-eq8" text="custom">(8)</xref> by <xref ref="notes-1827-f11-eq9" text="custom">(9)</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f11-eq12">\amp 2r \sin \phi \,.\, r' \sin \phi' \tag{12}</mrow>
+            <mrow>\amp = 2qq' - \tfrac{4}{3} f^\circ p^2 qq' - \tfrac{2}{3} f' p^3 qq' - \left(\tfrac{2}{5} f'' - \tfrac{24}{45} f^{\circ 2}\right) p^4 qq' - \text{etc.}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{2} g^\circ p^2 qq' (q + q') - \tfrac{3}{10} g' p^3 qq' (q + q')</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{2}{5} h^\circ + \tfrac{13}{45} f^{\circ 2}\right) p^2 qq' (q^2 + q'^2).</mrow>
+        </md>
+        Hence by adding <xref ref="notes-1827-f11-eq11" text="custom">(11)</xref> and <xref ref="notes-1827-f11-eq12" text="custom">(12)</xref>, we have
+        <md>
+            <mrow xml:id="notes-1827-f11-eq13">\amp 2bc \cos A \tag{13}</mrow>
+            <!-- A speck stands between the 5 and q'^2 in 5q'^2. -->
+            <mrow>\amp = 2p^2 + \tfrac{4}{3} f^\circ p^2 (q^2 + q'^2) + \tfrac{1}{6} f' p^3 (5q^2 - 4qq' + 5q'^2) - \tfrac{8}{45} f^{\circ 2} p^4 (2q^2 + 2q'^2 - 3qq') + \text{etc.}</mrow>
+            <mrow>\amp \quad + 2qq' - \tfrac{4}{3} f^\circ p^2 qq' \qquad + \tfrac{1}{2} g^\circ p^2 (2q^3 + 2q'^3 - q^2 q' - qq'^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \tfrac{1}{45} f^{\circ 2} p^2 (14q^4 + 14q'^4 + 13q^3 q' + 13qq'^3 - 40q^2 q'^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{1}{10} g' p^3 (7q^3 + 7q'^3 - 3q^2 q' - 3qq'^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{1}{5} f'' p^4 (3q^2 + 3q'^2 - 2qq')</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{2}{5} h^\circ p^2 (2q^4 + 2q'^4 - q^3 q' - qq'^3).</mrow>
+        </md>
+        Therefore we have, by subtracting <xref ref="notes-1827-f11-eq13" text="custom">(13)</xref> from <xref ref="notes-1827-f11-eq10" text="custom">(10)</xref>,
+        <md>
+            <mrow>\amp 2bc (\cos A^* - \cos A)</mrow>
+            <mrow>\amp = -\tfrac{2}{3} f^\circ p^2 (q^2 + q'^2 - 2qq') - \tfrac{1}{3} f' p^3 (q^2 + q'^2 - 2qq') + \tfrac{4}{15} f^{\circ 2} p^4 (q^2 + q'^2 - 2qq') - \text{etc.}</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{2} g^\circ p^2 (q^3 + q'^3 - q^2 q' - qq'^2) - \tfrac{1}{5} f'' p^4 (q^2 + q'^2 - 2qq')</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{1}{45} f^{\circ 2} p^2 (7q^4 + 7q'^4 + 13q^3 q' + 13qq'^3 - 40q^2 q'^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \tfrac{2}{5} h^\circ p^2 (q^4 + q'^4 - q^3 q' - qq'^3)</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \tfrac{3}{10} g' p^3 (q^3 + q'^3 - q^2 q' - qq'^2),</mrow>
+        </md>
+        which we can write thus:
+        <md>
+            <mrow xml:id="notes-1827-f11-eq14">2bc (\cos A^* - \cos A) \amp = -2p^2 (q - q')^2 \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{6} f' p + \tfrac{1}{4} g^\circ (q + q') + \tfrac{1}{10} f'' p^2 \tag{14}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{5} h^\circ (q^2 + qq' + q'^2) + \tfrac{3}{20} g' p (q + q')</mrow>
+            <mrow>\amp \qquad - \tfrac{2}{15} f^{\circ 2} p^2 - \tfrac{1}{90} f^{\circ 2} (7q^2 + 7q'^2 + 27qq')\bigr),</mrow>
+        </md>
+        correct to terms of the seventh degree.
+    </p>
+    <p>
+        If we multiply <xref ref="notes-1827-f11-eq7" text="custom">(7)</xref> by <xref ref="paper-1827-formula-5" text="custom">[5] on page 37</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f11-eq15">\amp r \sin \phi \,.\, r' \cos \phi' \tag{15}</mrow>
+            <mrow>\amp = pq + \tfrac{2}{3} f^\circ p q q'^2 + \tfrac{5}{12} f' p^2 q q'^2 + \left(\tfrac{3}{10} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^3 q q'^2 - \text{etc.}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{3} f^\circ p^3 q + \tfrac{1}{2} g^\circ p q q'^3 + \tfrac{7}{20} g' p^2 q q'^3</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{6} f' p^4 q + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p q q'^4</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{4} g^\circ p^3 q^2 - \tfrac{2}{9} f^{\circ 2} p^3 q q'^2</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \left(\tfrac{1}{10} f'' - \tfrac{7}{90} f^{\circ 2}\right) p^5 q</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \tfrac{3}{20} g' p^4 q^2</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \left(\tfrac{1}{5} h^\circ + \tfrac{13}{90} f^{\circ 2}\right) p^3 q^3.</mrow>
+        </md>
+        <!-- page 70 (PDF 84) -->
+        And multiplying <xref ref="notes-1827-f11-eq9" text="custom">(9)</xref> by formula <xref ref="paper-1827-formula-4" text="custom">[4] on page 37</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f11-eq16">\amp r \cos \phi \,.\, r' \sin \phi' \tag{16}</mrow>
+            <mrow>\amp = pq' - \tfrac{1}{3} f^\circ p^3 q' - \tfrac{1}{6} f' p^4 q' - \left(\tfrac{1}{10} f'' - \tfrac{7}{90} f^{\circ 2}\right) p^5 q' + \text{etc.}</mrow>
+            <mrow>\amp \qquad + \tfrac{2}{3} f^\circ p q^2 q' - \tfrac{1}{4} g^\circ p^3 q'^2 - \tfrac{3}{20} g' p^4 q'^2</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{5}{12} f' p^2 q^2 q' - \left(\tfrac{1}{5} h^\circ + \tfrac{13}{90} f^{\circ 2}\right) p^3 q'^3</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{1}{2} g^\circ p q^3 q' - \tfrac{2}{9} f^{\circ 2} p^3 q^2 q'</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \left(\tfrac{3}{10} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 q'</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{7}{20} g' p^2 q^3 q'</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p q^4 q'.</mrow>
+        </md>
+        Therefore we have, by subtracting <xref ref="notes-1827-f11-eq16" text="custom">(16)</xref> from <xref ref="notes-1827-f11-eq15" text="custom">(15)</xref>,
+        <md>
+            <mrow xml:id="notes-1827-f11-eq17">\amp bc \sin A \tag{17}</mrow>
+            <mrow>\amp = p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ p^2 - \tfrac{5}{12} f' p q q' - \left(\tfrac{3}{10} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^2 q q'</mrow>
+            <mrow>\amp \qquad - \tfrac{2}{3} f^\circ q q' - \tfrac{1}{6} f' p^3 - \left(\tfrac{1}{10} f'' - \tfrac{7}{90} f^{\circ 2}\right) p^4</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{2} g^\circ q q' (q + q') - \tfrac{7}{20} g' p q q' (q + q')</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{4} g^\circ p^2 (q + q') - \tfrac{3}{20} g' p^3 (q + q')</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \left(\tfrac{1}{5} h^\circ + \tfrac{13}{90} f^{\circ 2}\right) p^2 (q^2 + qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad - \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) q q' (q^2 + qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{2}{9} f^{\circ 2} p^2 q q'\bigr),</mrow>
+        </md>
+        correct to terms of the seventh degree.
+    </p>
+    <p>
+        Let <m>A^* - A = \zeta</m>, whence <m>A^* = A + \zeta</m>, <m>\zeta</m> being a magnitude of the second order.
+        Hence we have, expanding <m>\sin \zeta</m> and <m>\cos \zeta</m>, and rejecting powers of <m>\zeta</m> above the second,
+        <md>
+            <mrow>\cos A^* = \cos A \,.\, \left(1 - \frac{\zeta^2}{2}\right) - \sin A \,.\, \zeta,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>\cos A^* - \cos A = -\frac{\cos A}{2} \cdot \zeta^2 - \sin A \,.\, \zeta;</mrow>
+        </md>
+        or, multiplying both members of this equation by <m>2bc</m>,
+        <md>
+            <mrow xml:id="notes-1827-f11-eq18">2bc (\cos A^* - \cos A) = -bc \cos A \,.\, \zeta^2 - 2bc \sin A \,.\, \zeta. \tag{18}</mrow>
+        </md>
+        Further, let <m>\zeta = R_2 + R_3 + R_4 + \text{etc.}</m>, where the <m>R</m>'s have the same meaning as before.
+        If now we substitute in <xref ref="notes-1827-f11-eq18" text="custom">(18)</xref> for its various terms the series derived above, we shall
+        have, on rejecting terms above the sixth degree,
+        <md>
+            <mrow>\amp (p^2 + qq') R_2^2 + 2p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ (p^2 + 2qq')\bigr) (R_2 + R_3 + R_4)</mrow>
+            <mrow>\amp \quad = 2p^2 (q - q')^2 \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{6} f' p + \tfrac{1}{4} g^\circ (q + q') + \tfrac{1}{10} f'' p^2 + \tfrac{3}{20} g' p (q + q')</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{5} h^\circ (q^2 + qq' + q'^2) - \tfrac{1}{90} f^{\circ 2} (12p^2 + 7q^2 + 7q'^2 + 27qq')\bigr).</mrow>
+        </md>
+        <!-- page 71 (PDF 85) -->
+        Equating terms of like powers, and solving for <m>R_2</m>, <m>R_3</m>, <m>R_4</m>, we find
+        <md>
+            <mrow>\amp R_2 = p (q - q') \cdot \tfrac{1}{3} f^\circ, \quad R_3 = p (q - q') \bigl(\tfrac{1}{6} f' p + \tfrac{1}{4} g^\circ (q + q')\bigr),</mrow>
+            <mrow>\amp R_4 = p (q - q') \bigl(\tfrac{1}{10} f'' p^2 + \tfrac{3}{20} g' p (q + q') + \tfrac{1}{5} h^\circ (q^2 + qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{90} f^{\circ 2} (7p^2 + 7q^2 + 7q'^2 + 12qq')\bigr).</mrow>
+        </md>
+        Therefore we have
+        <md>
+            <mrow>A^* - A \amp = p (q - q') \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{6} f' p + \tfrac{1}{4} g^\circ (q + q') + \tfrac{1}{10} f'' p^2</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{20} g' p (q + q') + \tfrac{1}{5} h^\circ (q^2 + qq' + q'^2)</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{90} f^{\circ 2} (7p^2 + 7q^2 + 12qq' + 7q'^2)\bigr),</mrow>
+        </md>
+        correct terms of the fifth degree.<!-- As printed: "correct terms", without "to". -->
+    </p>
+    <p>
+        This equation may be written as follows:
+        <md>
+            <mrow>A^* \amp = A + ap \bigl(1 - \tfrac{1}{6} f^\circ (p^2 + q^2 + q'^2 + qq')\bigr) \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{6} f' p + \tfrac{1}{4} g^\circ (q + q')</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{10} f'' p^2 + \tfrac{3}{20} g' p (q + q') + \tfrac{1}{5} h^\circ (q^2 + qq' + q'^2) - \tfrac{1}{90} f^{\circ 2} (2p^2 + 2q^2 + 7qq' + 2q'^2)\bigr).</mrow>
+        </md>
+        But, since
+        <md>
+            <mrow>2\sigma = ap \bigl(1 - \tfrac{1}{6} f^\circ (p^2 + q^2 + qq' + q'^2) + \text{etc.}\bigr),</mrow>
+        </md>
+        the above equation becomes
+        <md>
+            <mrow>A^* \amp = A - \sigma \bigl(-\tfrac{2}{3} f^\circ - \tfrac{1}{3} f' p - \tfrac{1}{2} g^\circ (q + q') - \tfrac{1}{5} f'' p^2 - \tfrac{3}{10} g' p (q + q')</mrow>
+            <mrow>\amp \qquad - \tfrac{2}{5} h^\circ (q^2 + qq' + q'^2) + \tfrac{1}{90} f^{\circ 2} (4p^2 + 4q^2 + 14qq' + 4q'^2)\bigr),</mrow>
+        </md>
+        or
+        <md>
+            <mrow>A^* \amp = A - \sigma \bigl(-\tfrac{2}{6} f^\circ - \tfrac{2}{12} f^\circ - \tfrac{2}{12} f^\circ</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{12} f' p - \tfrac{2}{12} f' p</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{12} g^\circ q - \tfrac{6}{12} g^\circ q'</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{12} f'' p^2 - \tfrac{2}{12} f'' p^2 + \tfrac{2}{15} f'' p^2</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{12} g' p q - \tfrac{6}{12} g' p q' + \tfrac{1}{5} g' p (q + q')</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{12}{12} h^\circ q^2 - \tfrac{12}{12} h^\circ q'^2 + \tfrac{1}{5} h^\circ (3q^2 - 2qq' + 3q'^2)</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{2}{12} f^{\circ 2} q^2 + \tfrac{2}{12} f^{\circ 2} q'^2 + \tfrac{1}{90} f^{\circ 2} (4p^2 - 11q^2 + 14qq' - 11q'^2)\bigr).</mrow>
+        </md>
+        Therefore, if we substitute in this equation <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> for the series which they represent,
+        we shall have
+        <md>
+            <!-- Original: [11] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-11">A^* \amp = A - \sigma \bigl(\tfrac{1}{6} \alpha + \tfrac{1}{12} \beta + \tfrac{1}{12} \gamma + \tfrac{2}{15} f'' p^2 + \tfrac{1}{5} g' p (q + q') \tag{[11]}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{5} h^\circ (3q^2 - 2qq' + 3q'^2) + \tfrac{1}{90} f^{\circ 2} (4p^2 - 11q^2 + 14qq' - 11q'^2)\bigr).</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-f12">
+        <xref ref="paper-1827-art-26" text="custom">Art. 26</xref>, p. 41<!-- XREF: paper-1827, Art. 26, page 41 (PDF 55) -->. Derivation of formula <xref ref="paper-1827-formula-12" text="custom">[12]</xref>.
+    </p>
+    <p>
+        We form the expressions <m>(q - q')^2 + r^2 - r'^2 - 2 (q - q') r \cos \psi</m> and <m>(q - q') r \sin \psi</m>.
+        Then, since
+        <md>
+            <mrow>(q - q')^2 + r^2 - r'^2 \amp = a^2 + c^2 - b^2 = 2ac \cos B^*,</mrow>
+            <mrow>2 (q - q') r \cos \psi \amp = 2ac \cos B,</mrow>
+        </md>
+        <!-- page 72 (PDF 86) -->
+        we have
+        <md>
+            <mrow>(q - q')^2 + r^2 - r'^2 - 2 (q - q') r \cos \psi = 2ac (\cos B^* - \cos B).</mrow>
+        </md>
+        We have also
+        <md>
+            <mrow>(q - q') r \sin \psi = ac \sin B.</mrow>
+        </md>
+    </p>
+    <p>
+        Subtracting <xref ref="notes-1827-f11-eq4" text="custom">(4) on page 68</xref> from <xref ref="paper-1827-formula-1" text="custom">[1] on page 36</xref>, and adding this difference to
+        <m>(q - q')^2</m>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f12-eq1">\amp (q - q')^2 + r^2 - r'^2, \text{ or } 2ac \cos B^* \tag{1}</mrow>
+            <mrow>\amp = 2q (q - q') + \tfrac{2}{3} f^\circ p^2 (q^2 - q'^2) + \tfrac{1}{2} f' p^3 (q^2 - q'^2) + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 (q^2 - q'^2) + \text{etc.}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{2} g^\circ p^2 (q^3 - q'^3) + \tfrac{2}{5} g' p^3 (q^3 - q'^3)</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 (q^4 - q'^4).</mrow>
+        </md>
+        If we multiply <xref ref="paper-1827-formula-3" text="custom">[3] on page 37</xref> by <m>2(q - q')</m>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f12-eq2">\amp 2 (q - q') r \cos \psi, \text{ or } 2ac \cos B \tag{2}</mrow>
+            <mrow>\amp = 2q (q - q') + \tfrac{4}{3} f^\circ p^2 q (q - q') + f' p^3 q (q - q') + \left(\tfrac{4}{5} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^4 q (q - q') + \text{etc.}</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{2} g^\circ p^2 q^2 (q - q') + \tfrac{6}{5} g' p^3 q^2 (q - q')</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{8}{5} h^\circ - \tfrac{28}{45} f^{\circ 2}\right) p^2 q^3 (q - q').</mrow>
+        </md>
+        Subtracting <xref ref="notes-1827-f12-eq2" text="custom">(2)</xref> from <xref ref="notes-1827-f12-eq1" text="custom">(1)</xref>, we have
+        <md>
+            <mrow xml:id="notes-1827-f12-eq3">\amp 2ac (\cos B^* - \cos B) \tag{3}</mrow>
+            <mrow>\amp = -2p^2 (q - q')^2 \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{4} f' p + \left(\tfrac{1}{5} f'' - \tfrac{2}{45} f^{\circ 2}\right) p^2 + \text{etc.}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{4} g^\circ (2q + q') + \tfrac{1}{5} g' p (2q + q')</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{1}{5} h^\circ - \tfrac{7}{90} f^{\circ 2}\right) (3q^2 + 2qq' + q'^2)\bigr).</mrow>
+        </md>
+    </p>
+    <p>
+        Multiplying <xref ref="paper-1827-formula-2" text="custom">[2] on page 36</xref> by <m>(q - q')</m>, we obtain at once
+        <md>
+            <mrow xml:id="notes-1827-f12-eq4">\amp (q - q') r \sin \psi, \text{ or } ac \sin B \tag{4}</mrow>
+            <mrow>\amp = p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ q^2 - \tfrac{1}{4} f' p q^2 - \left(\tfrac{1}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^2 q^2 + \text{etc.}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{2} g^\circ q^3 - \tfrac{2}{5} g' p q^3</mrow>
+            <!-- As printed: 2/5 h°, read at 600 dpi (its numerator is shaped like the 2s, not the 3s, of this page); formula [2] and the corresponding display (4) on page 74 have 3/5 h°. -->
+            <mrow>\amp \qquad\qquad - \left(\tfrac{2}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) q^4\bigr).</mrow>
+        </md>
+    </p>
+    <p>
+        We now set <m>B^* - B = \zeta</m>, whence <m>B^* = B + \zeta</m>, and therefore
+        <md>
+            <mrow>\cos B^* = \cos B \cos \zeta - \sin B \sin \zeta.</mrow>
+        </md>
+        This becomes, after expanding <m>\cos \zeta</m> and <m>\sin \zeta</m> and neglecting powers of <m>\zeta</m> above the
+        second,
+        <md>
+            <mrow>\cos B^* - \cos B = -\frac{\cos B}{2} \cdot \zeta^2 - \sin B \,.\, \zeta.</mrow>
+        </md>
+        Multiplying both members of this equation by <m>2ac</m>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f12-eq5">2ac (\cos B^* - \cos B) = -ac \cos B \,.\, \zeta^2 - 2ac \sin B \,.\, \zeta. \tag{5}</mrow>
+        </md>
+        <!-- page 73 (PDF 87) -->
+        Again, let <m>\zeta = R_2 + R_3 + R_4 + \text{etc.}</m>, where the <m>R</m>'s have the same meaning as before.
+        Hence, replacing the terms in <xref ref="notes-1827-f12-eq5" text="custom">(5)</xref> by the proper series and neglecting terms above the
+        sixth degree, we have
+        <md>
+            <mrow xml:id="notes-1827-f12-eq6">\amp q (q - q') R_2^2 + 2p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ q^2\bigr) (R_2 + R_3 + R_4) \tag{6}</mrow>
+            <mrow>\amp = 2p^2 (q - q')^2 \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{4} f' p + \left(\tfrac{1}{5} f'' - \tfrac{2}{45} f^{\circ 2}\right) p^2</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{4} g^\circ (2q + q') + \tfrac{1}{5} g' p (2q + q')</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{1}{5} h^\circ - \tfrac{7}{90} f^{\circ 2}\right) (3q^2 + 2qq' + q'^2)\bigr).</mrow>
+        </md>
+        From this equation we find
+        <md>
+            <mrow>\amp R_2 = p (q - q') \cdot \tfrac{1}{3} f^\circ, \quad R_3 = p (q - q') \bigl(\tfrac{1}{4} f' p + \tfrac{1}{4} g^\circ (2q + q')\bigr),</mrow>
+            <mrow>\amp R_4 = p (q - q') \bigl(\tfrac{1}{5} f'' p^2 + \tfrac{1}{5} g' p (2q + q') + \tfrac{1}{5} h^\circ (3q^2 + 2qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{90} f^{\circ 2} (4p^2 + 16q^2 + 9qq' + 7q'^2)\bigr).</mrow>
+        </md>
+        Therefore we have, correct to terms of the fifth degree,
+        <md>
+            <mrow>B^* - B \amp = p (q - q') \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{4} f' p + \tfrac{1}{5} f'' p^2 + \tfrac{1}{5} g' p (2q + q')</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{4} g^\circ (2q + q') + \tfrac{1}{5} h^\circ (3q^2 + 2qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{90} f^{\circ 2} (4p^2 + 16q^2 + 9qq' + 7q'^2)\bigr),</mrow>
+        </md>
+        or, after factoring the last factor on the right,
+        <md>
+            <mrow xml:id="notes-1827-f12-eq7">B^* \amp = B - \tfrac{1}{2} p (q - q') \bigl(1 - \tfrac{1}{6} f^\circ (p^2 + q^2 + qq' + q'^2)\bigr) \bigl(-\tfrac{2}{3} f^\circ - \tfrac{1}{2} f' p - \tfrac{1}{2} g^\circ (2q + q') \tag{7}</mrow>
+            <mrow>\amp \qquad - \tfrac{2}{5} f'' p^2 - \tfrac{2}{5} g' p (2q + q') - \tfrac{2}{5} h^\circ (3q^2 + 2qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{1}{90} f^{\circ 2} (-2p^2 + 22q^2 + 8qq' + 4q'^2)\bigr).</mrow>
+        </md>
+        The last factor on the right in <xref ref="notes-1827-f12-eq7" text="custom">(7)</xref> may be put in the form:
+        <md>
+            <mrow>\amp \bigl(-\tfrac{2}{12} f^\circ - \tfrac{2}{6} f^\circ - \tfrac{2}{12} f^\circ</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{6} f' p - \tfrac{2}{12} f' p</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{6} g^\circ q - \tfrac{6}{12} g^\circ q'</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{6} f'' p^2 - \tfrac{2}{12} f'' p^2 + \tfrac{1}{10} f'' p^2</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{6} g' p q - \tfrac{6}{12} g' p q' + \tfrac{1}{10} g' p (2q + q')</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{12}{6} h^\circ q^2 - \tfrac{12}{12} h^\circ q'^2 + \tfrac{1}{5} h^\circ (4q^2 + 3q'^2 - 4qq')</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{2}{6} f^{\circ 2} q^2 + \tfrac{2}{12} f^{\circ 2} q'^2 - \tfrac{1}{90} f^{\circ 2} (2p^2 + 8q^2 + 11q'^2 - 8qq')\bigr).</mrow>
+        </md>
+        Finally, substituting in <xref ref="notes-1827-f12-eq7" text="custom">(7)</xref> <m>\sigma</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> for the expressions which they represent, we
+        obtain, still correct to terms of the fifth degree,
+        <md>
+            <!-- Original: [12] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-12">B^* \amp = B - \sigma \bigl(\tfrac{1}{12} \alpha + \tfrac{1}{6} \beta + \tfrac{1}{12} \gamma + \tfrac{1}{10} f'' p^2 \tag{[12]}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{10} g' p (2q + q') + \tfrac{1}{5} h^\circ (4q^2 - 4qq' + 3q'^2)</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{90} f^{\circ 2} (2p^2 + 8q^2 - 8qq' + 11q'^2)\bigr).</mrow>
+        </md>
+    </p>
+    <!-- page 74 (PDF 88) -->
+    <p xml:id="notes-1827-f13">
+        <xref ref="paper-1827-art-26" text="custom">Art. 26</xref>, p. 41<!-- XREF: paper-1827, Art. 26, page 41 (PDF 55) -->. Derivation of formula <xref ref="paper-1827-formula-13" text="custom">[13]</xref>.
+    </p>
+    <p>
+        Here we form the expressions <m>(q - q')^2 + r'^2 - r^2 - 2 (q - q') r' \cos (\pi - \psi')</m> and
+        <m>(q - q') r' \sin (\pi - \psi')</m> and expand them into series. Since
+        <md>
+            <mrow>(q - q')^2 + r'^2 - r^2 \amp = a^2 + b^2 - c^2 = 2ab \cos C^*,</mrow>
+            <mrow>2 (q - q') r' \cos (\pi - \psi') \amp = 2ab \cos C,</mrow>
+        </md>
+        we have
+        <md>
+            <mrow>(q - q')^2 + r'^2 - r^2 - 2 (q - q') r' \cos (\pi - \psi') = 2ab (\cos C^* - \cos C).</mrow>
+        </md>
+        We have also
+        <md>
+            <mrow>(q - q') r' \sin (\pi - \psi') = ab \sin C.</mrow>
+        </md>
+    </p>
+    <p>
+        Subtracting <xref ref="notes-1827-f11-eq3" text="custom">(3) on page 68</xref> from <xref ref="notes-1827-f11-eq4" text="custom">(4) on the same page</xref>, and adding the result to
+        <m>(q - q')^2</m>, we find
+        <md>
+            <mrow xml:id="notes-1827-f13-eq1">\amp (q - q')^2 + r'^2 - r^2, \text{ or } 2ab \cos C^* \tag{1}</mrow>
+            <mrow>\amp = -2q' (q - q') - \tfrac{2}{3} f^\circ p^2 (q^2 - q'^2) - \tfrac{1}{2} f' p^3 (q^2 - q'^2) - \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 (q^2 - q'^2) - \text{etc.}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{2} g^\circ p^2 (q^3 - q'^3) - \tfrac{2}{5} g' p^3 (q^3 - q'^3)</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 (q^4 - q'^4).</mrow>
+        </md>
+        By priming the <m>q</m>'s in formula <xref ref="paper-1827-formula-3" text="custom">[3] on page 37</xref>, we get a series for <m>r' \cos \psi'</m>, or for
+        <m>-r' \cos (\pi - \psi')</m>. If we multiply this series for <m>-r' \cos (\pi - \psi')</m> by <m>2 (q - q')</m>, we find
+        <md>
+            <mrow xml:id="notes-1827-f13-eq2">\amp -2 (q - q') r' \cos (\pi - \psi'), \text{ or } -2ab \cos C \tag{2}</mrow>
+            <mrow>\amp = 2 (q - q') \bigl(q' + \tfrac{2}{3} f^\circ p^2 q' + \tfrac{1}{2} f' p^3 q' + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q' + \text{etc.}</mrow>
+            <mrow>\amp \qquad + \tfrac{3}{4} g^\circ p^2 q'^2 + \tfrac{3}{5} g' p^3 q'^2</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q'^3\bigr).</mrow>
+        </md>
+        And therefore, by adding <xref ref="notes-1827-f13-eq1" text="custom">(1)</xref> and <xref ref="notes-1827-f13-eq2" text="custom">(2)</xref>, we obtain
+        <md>
+            <mrow xml:id="notes-1827-f13-eq3">\amp 2ab (\cos C^* - \cos C) \tag{3}</mrow>
+            <mrow>\amp = -2p^2 (q - q')^2 \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{4} f' p + \left(\tfrac{1}{5} f'' - \tfrac{2}{45} f^{\circ 2}\right) p^2 + \text{etc.}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{4} g^\circ (q + 2q') + \tfrac{1}{5} g' p (q + 2q')</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{1}{5} h^\circ - \tfrac{7}{90} f^{\circ 2}\right) (q^2 + 2qq' + 3q'^2)\bigr).</mrow>
+        </md>
+    </p>
+    <p>
+        By priming the <m>q</m>'s in <xref ref="paper-1827-formula-2" text="custom">[2] on page 36</xref>, we obtain a series for <m>r' \sin \psi'</m>, or for
+        <m>r' \sin (\pi - \psi')</m>. Then, multiplying this series for <m>r' \sin (\pi - \psi')</m> by <m>(q - q')</m>, we find
+        <md>
+            <mrow xml:id="notes-1827-f13-eq4">\amp (q - q') r' \sin (\pi - \psi'), \text{ or } ab \sin C \tag{4}</mrow>
+            <mrow>\amp = p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ q'^2 - \tfrac{1}{4} f' p q'^2 - \left(\tfrac{1}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^2 q'^2 - \text{etc.}</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{2} g^\circ q'^3 - \tfrac{2}{5} g' p q'^3</mrow>
+            <mrow>\amp \qquad\qquad - \left(\tfrac{3}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) q'^4\bigr).</mrow>
+        </md>
+    </p>
+    <p>
+        As before, let <m>C^* - C = \zeta</m>, whence <m>C^* = C + \zeta</m>, and therefore
+        <md>
+            <mrow>\cos C^* = \cos C \cos \zeta - \sin C \sin \zeta.</mrow>
+        </md>
+        <!-- page 75 (PDF 89) -->
+        Expanding <m>\cos \zeta</m> and <m>\sin \zeta</m> and neglecting powers of <m>\zeta</m> above the second, this equation
+        becomes
+        <md>
+            <mrow>\cos C^* - \cos C = -\frac{\cos C}{2} \cdot \zeta^2 - \sin C \,.\, \zeta,</mrow>
+        </md>
+        or, after multiplying both members by <m>2ab</m>,
+        <md>
+            <mrow xml:id="notes-1827-f13-eq5">2ab (\cos C^* - \cos C) = -ab \cos C \,.\, \zeta^2 - 2ab \sin C \,.\, \zeta. \tag{5}</mrow>
+        </md>
+        Again we put <m>\zeta = R_2 + R_3 + R_4 + \text{etc.}</m>, the <m>R</m>'s having the same meaning as before.
+        Now, by substituting <xref ref="notes-1827-f13-eq2" text="custom">(2)</xref>, <xref ref="notes-1827-f13-eq3" text="custom">(3)</xref>, <xref ref="notes-1827-f13-eq4" text="custom">(4)</xref> in <xref ref="notes-1827-f13-eq5" text="custom">(5)</xref>, and omitting terms above the sixth degree,
+        we obtain
+        <md>
+            <mrow>\amp q' (q - q') R_2^2 - 2p (q - q') \bigl(1 - \tfrac{1}{3} f^\circ q'^2\bigr) (R_2 + R_3 + R_4)</mrow>
+            <mrow>\amp = -2p^2 (q - q')^2 \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{4} f' p + \left(\tfrac{1}{5} f'' - \tfrac{2}{45} f^{\circ 2}\right) p^2</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{4} g^\circ (q + 2q') + \tfrac{1}{5} g' p (q + 2q')</mrow>
+            <mrow>\amp \qquad\qquad + \left(\tfrac{1}{5} h^\circ - \tfrac{7}{90} f^{\circ 2}\right) (q^2 + 2qq' + 3q'^2)\bigr),</mrow>
+        </md>
+        from which we find
+        <md>
+            <mrow>\amp R_2 = p (q - q') \cdot \tfrac{1}{3} f^\circ, \quad R_3 = p (q - q') \bigl(\tfrac{1}{4} f' p + \tfrac{1}{4} g^\circ (q + 2q')\bigr),</mrow>
+            <mrow>\amp R_4 = p (q - q') \bigl(\tfrac{1}{5} f'' p^2 + \tfrac{1}{5} g' p (q + 2q') + \tfrac{1}{5} h^\circ (q^2 + 2qq' + 3q'^2)</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{90} f^{\circ 2} (4p^2 + 7q^2 + 9qq' + 16q'^2)\bigr).</mrow>
+        </md>
+        Therefore we have, correct to terms of the fifth degree,
+        <md>
+            <mrow xml:id="notes-1827-f13-eq6">C^* - C \amp = p (q - q') \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{4} f' p + \tfrac{1}{5} f'' p^2 + \tfrac{1}{5} g' p (q + 2q') \tag{6}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{4} g^\circ (q + 2q') + \tfrac{1}{5} h^\circ (q^2 + 2qq' + 3q'^2)</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{90} f^{\circ 2} (4p^2 + 7q^2 + 9qq' + 16q'^2)\bigr).</mrow>
+        </md>
+        The last factor on the right in <xref ref="notes-1827-f13-eq6" text="custom">(6)</xref> may be written as the product of two factors, one
+        of which is <m>\frac{1}{2} \bigl(1 - \frac{1}{6} f^\circ (p^2 + q^2 + qq' + q'^2)\bigr)</m>, and the other,
+        <md>
+            <mrow>\amp 2 \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{4} f' p + \tfrac{1}{4} g^\circ (q + 2q') + \tfrac{1}{5} f'' p^2 + \tfrac{1}{5} g' p (q + 2q')</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{5} h^\circ (q^2 + 3q'^2 + 2qq') - \tfrac{1}{90} f^{\circ 2} (-p^2 + 2q^2 + 4qq' + 11q'^2)\bigr),</mrow>
+        </md>
+        or, in another form,
+        <md>
+            <mrow>\amp -\bigl(-\tfrac{2}{12} f^\circ - \tfrac{2}{12} f^\circ - \tfrac{2}{6} f^\circ</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{12} f' p - \tfrac{2}{6} f' p</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{12} g^\circ q - \tfrac{6}{6} g^\circ q'</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{12} f'' p^2 - \tfrac{2}{6} f'' p^2 + \tfrac{1}{10} f'' p^2</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{12} g' p q - \tfrac{6}{6} g' p q' + \tfrac{1}{10} g' p (q + 2q')</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{12}{12} h^\circ q^2 - \tfrac{12}{6} h^\circ q'^2 + \tfrac{1}{5} h^\circ (3q^2 - 4qq' + 4q'^2)</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{2}{12} f^{\circ 2} q^2 + \tfrac{2}{6} f^{\circ 2} q'^2 - \tfrac{1}{90} f^{\circ 2} (2p^2 + 11q^2 - 8qq' + 8q'^2)\bigr).</mrow>
+        </md>
+        <!-- page 76 (PDF 90) -->
+        Hence <xref ref="notes-1827-f13-eq6" text="custom">(6)</xref> becomes, on substituting <m>\sigma</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> for the expressions which they represent,
+        <md>
+            <!-- Original: [13] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-13">C^* \amp = C - \sigma \bigl(\tfrac{1}{12} \alpha + \tfrac{1}{12} \beta + \tfrac{1}{6} \gamma + \tfrac{1}{10} f'' p^2 \tag{[13]}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{10} g' p (q + 2q') + \tfrac{1}{5} h^\circ (3q^2 - 4qq' + 4q'^2)</mrow>
+            <mrow>\amp \qquad - \tfrac{1}{90} f^{\circ 2} (2p^2 + 11q^2 - 8qq' + 8q'^2)\bigr).</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-f14">
+        <xref ref="paper-1827-art-26" text="custom">Art. 26</xref>, p. 41<!-- XREF: paper-1827, Art. 26, page 41 (PDF 55) -->. Derivation of formula <xref ref="paper-1827-formula-14" text="custom">[14]</xref>.
+    </p>
+    <p>
+        This formula is derived at once by adding formulæ <xref ref="notes-1827-formula-11" text="custom">[11]</xref>, <xref ref="notes-1827-formula-12" text="custom">[12]</xref>, <xref ref="notes-1827-formula-13" text="custom">[13]</xref>. But, as
+        Gauss suggests, it may also be derived from <xref ref="paper-1827-formula-6" text="custom">[6], p. 38</xref>. By priming the <m>q</m>'s in <xref ref="paper-1827-formula-6" text="custom">[6]</xref>
+        we obtain a series for <m>(\psi' + \phi')</m>. Subtracting this series from <xref ref="paper-1827-formula-6" text="custom">[6]</xref>, and noting that
+        <m>\phi - \phi' + \psi + \pi - \psi' = A + B + C</m>, we have, correct terms of the fifth degree,<!-- As printed: "correct terms", without "to". -->
+        <md>
+            <mrow xml:id="notes-1827-f14-eq1">A + B + C \amp = \pi - p (q - q') \bigl(f^\circ + \tfrac{2}{3} f' p + \tfrac{1}{2} f'' p^2 + \tfrac{3}{4} g' p (q + q') \tag{1}</mrow>
+            <mrow>\amp \qquad + g^\circ (q + q') + h^\circ (q^2 + qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{1}{6} f^{\circ 2} (p^2 + 2q^2 + 2qq' + 2q'^2)\bigr).</mrow>
+        </md>
+        The second term on the right in <xref ref="notes-1827-f14-eq1" text="custom">(1)</xref> may be written
+        <md>
+            <mrow>\amp + \tfrac{1}{2} ap \bigl(1 - \tfrac{1}{6} f^\circ (p^2 + q^2 + qq' + q'^2)\bigr) \cdot 2 \bigl(-f^\circ - \tfrac{2}{3} f' p - \tfrac{1}{2} f'' p^2 - \tfrac{3}{4} g' p (q + q')</mrow>
+            <mrow>\amp \qquad\qquad - g^\circ (q + q') - h^\circ (q^2 + qq' + q'^2)</mrow>
+            <mrow>\amp \qquad\qquad\qquad + \tfrac{1}{6} f^{\circ 2} (+ q^2 + qq' + q'^2)\bigr),</mrow>
+        </md>
+        of which the last factor may be thrown into the form:
+        <md>
+            <mrow>\amp \bigl(-\tfrac{2}{3} f^\circ - \tfrac{2}{3} f^\circ - \tfrac{2}{3} f^\circ</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{3} f' p - \tfrac{2}{3} f' p</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{3} g^\circ q - \tfrac{6}{3} g^\circ q'</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{2}{3} f'' p^2 - \tfrac{2}{3} f'' p^2 + \tfrac{1}{3} f'' p^2</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{6}{3} g' p q - \tfrac{6}{3} g' p q' + \tfrac{1}{2} g' p (q + q')</mrow>
+            <mrow>\amp \qquad\qquad - \tfrac{12}{3} h^\circ q^2 - \tfrac{12}{3} h^\circ q'^2 + 2 h^\circ (q^2 + q'^2 - qq')</mrow>
+            <mrow>\amp \qquad\qquad + \tfrac{2}{3} f^{\circ 2} q^2 + \tfrac{2}{3} f^{\circ 2} q'^2 - \tfrac{1}{3} f^{\circ 2} (q^2 + q'^2 - qq')\bigr).</mrow>
+        </md>
+        Hence, by substituting <m>\sigma</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> for the expressions they represent, <xref ref="notes-1827-f14-eq1" text="custom">(1)</xref> becomes
+        <md>
+            <!-- Original: [14] (printed at the left) -->
+            <mrow xml:id="notes-1827-formula-14">A + B + C \amp = \pi + \sigma \bigl(\tfrac{1}{3} \alpha + \tfrac{1}{3} \beta + \tfrac{1}{3} \gamma + \tfrac{1}{3} f'' p^2 \tag{[14]}</mrow>
+            <mrow>\amp \qquad + \tfrac{1}{2} g' p (q + q') + (2 h^\circ - \tfrac{1}{3} f^{\circ 2}) (q^2 - qq' + q'^2)\bigr).</mrow>
+        </md>
+    </p>
+    <p xml:id="notes-1827-art27-p42-a">
+        <xref ref="paper-1827-art-27" text="custom">Art. 27</xref>, p. 42<!-- XREF: paper-1827, Art. 27, page 42 (PDF 56) -->. Omitting terms above the second degree, we have
+        <md>
+            <mrow>a^2 = q^2 - 2qq' + q'^2, \quad b^2 = p^2 + q'^2, \quad c^2 = p^2 + q^2.</mrow>
+        </md>
+    </p>
+    <p>
+        The expressions in the parentheses of the first set of formulæ for <m>A^*</m>, <m>B^*</m>, <m>C^*</m>
+        in <xref ref="paper-1827-art-27" text="custom">Art. 27</xref> may be arranged in the following manner:
+        <md>
+            <mrow>(2p^2 - q^2 + 4qq' - q'^2) \amp = \bigl(\phantom{-}(p^2 + q'^2) + (p^2 + q^2) - 2 (q^2 - 2qq' + q'^2)\bigr),</mrow>
+            <mrow>(p^2 - 2q^2 + 2qq' + q'^2) \amp = \bigl(\phantom{-}2 (p^2 + q'^2) - (p^2 + q^2) - (q^2 - 2qq' + q'^2)\bigr),</mrow>
+            <mrow>(p^2 + q^2 + 2qq' - 2q'^2) \amp = \bigl(-(p^2 + q'^2) + 2 (p^2 + q^2) - (q^2 - 2qq' + q'^2)\bigr).</mrow>
+        </md>
+        <!-- page 77 (PDF 91) -->
+        Now substituting <m>a^2</m>, <m>b^2</m>, <m>c^2</m> for <m>(q^2 - 2qq' + q'^2)</m>, <m>(p^2 + q'^2)</m>, <m>(p^2 + q^2)</m> respectively, and
+        changing the signs of both members of the last two of these equations, we have
+        <md>
+            <mrow>(2p^2 - q^2 + 4qq' - q'^2) \amp = (b^2 + c^2 - 2a^2),</mrow>
+            <mrow>-(p^2 - 2q^2 + 2qq' + q'^2) \amp = (a^2 + c^2 - 2b^2),</mrow>
+            <mrow>-(p^2 + q^2 + 2qq' - 2q'^2) \amp = (a^2 + b^2 - 2c^2).</mrow>
+        </md>
+        And replacing the expressions in the parentheses in the first set of formulæ for
+        <m>A^*</m>, <m>B^*</m>, <m>C^*</m> by their equivalents, we get the second set.
+    </p>
+    <p xml:id="notes-1827-art27-p42-b">
+        <xref ref="paper-1827-art-27" text="custom">Art. 27</xref>, p. 42<!-- XREF: paper-1827, Art. 27, page 42 (PDF 56), the values of f°, f'' for the sphere -->. <m>f^\circ = -\frac{1}{2R^2}</m>, <m>f'' = 0</m>, etc., may be obtained directly, without the
+        use of the general considerations of Arts. <xref ref="paper-1827-art-25" text="custom">25</xref> and <xref ref="paper-1827-art-26" text="custom">26</xref>, in the following way. In the
+        case of the sphere
+        <md>
+            <mrow>ds^2 = \cos^2 \left(\frac{q}{R}\right) \cdot dp^2 + dq^2,</mrow>
+        </md>
+        hence
+        <md>
+            <mrow>n = \cos \left(\frac{q}{R}\right) = 1 - \frac{q^2}{2R^2} + \frac{q^4}{24R^4} - \text{etc.},</mrow>
+        </md>
+        <em>i. e.</em>,
+        <md>
+            <!-- The f of f'' is broken in the print (it looks like a j). -->
+            <mrow>f^\circ = -\frac{1}{2R^2}, \quad h^\circ = \frac{1}{24R^4}, \quad f' = g^\circ = f'' = g' = 0.</mrow>
+        </md>
+        [Wangerin.]
+    </p>
+    <p xml:id="notes-1827-art27-p42-l16">
+        <xref ref="paper-1827-art-27" text="custom">Art. 27</xref>, p. 42, l. 16<!-- XREF: paper-1827, Art. 27, page 42 (PDF 56), line 16 -->. This theorem of Legendre is found in the <pubtitle>Mémoires (Histoire)
+        de l'Academie Royale de Paris</pubtitle>, 1787, p. 358, and also in his <pubtitle>Trigonometry</pubtitle>,
+        Appendix, § V. He states it as follows in his <pubtitle>Trigonometry</pubtitle>:<mdash/>
+    </p>
+    <p>
+        <em>The very slightly curved spherical triangle, whose angles are <m>A</m>, <m>B</m>, <m>C</m> and whose sides
+        are <m>a</m>, <m>b</m>, <m>c</m>, always corresponds to a rectilinear triangle, whose sides <m>a</m>, <m>b</m>, <m>c</m> are of the same
+        lengths, and whose opposite angles are <m>A - \frac{1}{3} e</m>, <m>B - \frac{1}{3} e</m>, <m>C - \frac{1}{3} e</m>, <m>e</m> being the excess of the
+        sum of the angles in the given spherical triangle over two right angles.</em>
+    </p>
+    <p xml:id="notes-1827-art28-p43">
+        <xref ref="paper-1827-art-28" text="custom">Art. 28</xref>, p. 43, l. 7<!-- XREF: paper-1827, Art. 28, page 43 (PDF 57), line 7 -->. The sides of this triangle are Hohehagen-Brocken, Inselberg-Hohehagen,
+        Brocken-Inselberg, and their lengths are about 107, 85, 69 kilometers
+        respectively, according to Wangerin.
+    </p>
+    <p xml:id="notes-1827-art29-p43">
+        <xref ref="paper-1827-art-29" text="custom">Art. 29</xref>, p. 43<!-- XREF: paper-1827, Art. 29, page 43 (PDF 57) -->. Derivation of the relation between <m>\sigma</m> and <m>\sigma^*</m>.
+    </p>
+    <p>
+        In <xref ref="paper-1827-art-28" text="custom">Art. 28</xref> we found the relation
+        <md>
+            <mrow>A^* = A - \tfrac{1}{12} \sigma (2\alpha + \beta + \gamma).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>\sin A^* = \sin A \cos \bigl(\tfrac{1}{12} \sigma (2\alpha + \beta + \gamma)\bigr) - \cos A \sin \bigl(\tfrac{1}{12} \sigma (2\alpha + \beta + \gamma)\bigr),</mrow>
+        </md>
+        which, after expanding <m>\cos \bigl(\frac{1}{12} \sigma (2\alpha + \beta + \gamma)\bigr)</m> and <m>\sin \bigl(\frac{1}{12} \sigma (2\alpha + \beta + \gamma)\bigr)</m> and rejecting
+        powers of <m>\bigl(\frac{1}{12} \sigma (2\alpha + \beta + \gamma)\bigr)</m> above the first, becomes
+        <!-- page 78 (PDF 92) -->
+        <md>
+            <mrow xml:id="notes-1827-s-eq1">\sin A^* = \sin A - \cos A \,.\, \bigl(\tfrac{1}{12} \sigma (2\alpha + \beta + \gamma)\bigr), \tag{1}</mrow>
+        </md>
+        correct to terms of the fourth degree.
+    </p>
+    <p>
+        But, since <m>\sigma</m> and <m>\sigma^*</m> differ only by terms above the second degree, we may replace
+        in <xref ref="notes-1827-s-eq1" text="custom">(1)</xref> <m>\sigma</m> by the value of <m>\sigma^*</m>, <m>\frac{1}{2} bc \sin A^*</m>. We thus obtain, with equal exactness,
+        <md>
+            <mrow xml:id="notes-1827-s-eq2">\sin A = \sin A^* \bigl(1 + \tfrac{1}{24} bc \cos A \,.\, (2\alpha + \beta + \gamma)\bigr). \tag{2}</mrow>
+        </md>
+        Substituting this value for <m>\sin A</m> in <xref ref="paper-1827-formula-9" text="custom">[9], p. 40</xref>, we have, correct to terms of the sixth
+        degree, the first formula for <m>\sigma</m> given in <xref ref="paper-1827-art-29" text="custom">Art. 29</xref>. Since <m>2bc \cos A^*</m>, or <m>b^2 + c^2 - a^2</m>,
+        differs from <m>2bc \cos A</m> only by terms above the second degree, we may replace <m>2bc \cos A</m>
+        in this formula for <m>\sigma</m> by <m>b^2 + c^2 - a^2</m>. Also <m>\sigma^* = \frac{1}{2} bc \sin A^*</m>. Hence, if we make
+        these substitutions in the first formula for <m>\sigma</m>, we obtain the second formula for <m>\sigma</m>
+        with the same exactness. In the case of a sphere, where <m>\alpha = \beta = \gamma</m>, the second
+        formula for <m>\sigma</m> reduces to the third.
+    </p>
+    <p>
+        When the surface is spherical, <xref ref="notes-1827-s-eq2" text="custom">(2)</xref> becomes
+        <md>
+            <mrow>\sin A = \sin A^* \left(1 + \frac{\alpha}{6} bc \cos A\right).</mrow>
+        </md>
+        And replacing <m>2bc \cos A</m> in this equation by <m>(b^2 + c^2 - a^2)</m>, we have
+        <md>
+            <mrow>\sin A = \sin A^* \left(1 + \frac{\alpha}{12} (b^2 + c^2 - a^2)\right),</mrow>
+        </md>
+        or
+        <md>
+            <mrow>\frac{\sin A}{\sin A^*} = \left(1 + \frac{\alpha}{12} (b^2 + c^2 - a^2)\right).</mrow>
+        </md>
+        And likewise we can find
+        <md>
+            <mrow>\frac{\sin B}{\sin B^*} = \left(1 + \frac{\alpha}{12} (a^2 + c^2 - b^2)\right), \qquad \frac{\sin C}{\sin C^*} = \left(1 + \frac{\alpha}{12} (a^2 + b^2 - c^2)\right).</mrow>
+        </md>
+        Multiplying together the last three equations and rejecting the terms containing <m>\alpha^2</m>
+        and <m>\alpha^3</m>, we have
+        <md>
+            <mrow>1 + \frac{\alpha}{12} (a^2 + b^2 + c^2) = \frac{\sin A \,.\, \sin B \,.\, \sin C}{\sin A^* \,.\, \sin B^* \,.\, \sin C^*}.</mrow>
+        </md>
+        Finally, taking the square root of both members of this equation, we have, with the
+        same exactness,
+        <md>
+            <!-- As printed: the left side is sigma alone; sigma/sigma* is meant (Art. 29 has sigma = sigma*(1 + alpha/24 (a^2 + b^2 + c^2))). -->
+            <mrow>\sigma = 1 + \frac{\alpha}{24} (a^2 + b^2 + c^2) = \sqrt{\left(\frac{\sin A \,.\, \sin B \,.\, \sin C}{\sin A^* \,.\, \sin B^* \,.\, \sin C^*}\right)}.</mrow>
+        </md>
+    </p>
+    <p>
+        The method here used to derive the last formula from the next to the last
+        formula of <xref ref="paper-1827-art-29" text="custom">Art. 29</xref> is taken from Wangerin.
     </p>
 </chapter>
