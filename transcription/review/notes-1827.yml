@@ -1,0 +1,122 @@
+entry: notes-1827
+decisions:
+  - pdf_page: 68
+    where: "Note on Art. 21, p. 33, l. 12, the displayed formula"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zoom p68-numerator-photo) settles what is printed: the numerator reads EG − F′², with a prime as distinct as, and spaced like, the prime in the denominator's F′². The plain F² in the sin ω and dσ displays on the same page (zooms p68-F2-sinomega-photo, p68-F2-dsigma-photo) has no prime. The entry is kept as printed, with its comment. What the photograph cannot settle is the actual question. This display quotes a formula that the note says is faulty in the original and other editions, so the prime may be this book's slip or copied from the original. Only the mathematics suggests F² (the formula of Art. 21), and that is not evidence of what the quoted editions print. A person who can check the 1828 text (or Liouville's reprint) must decide whether the prime is this book's misprint."
+  - pdf_page: 69
+    where: "Derivation of formula [1], second display (the q-equation), left side"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: errata
+    printed: '\left(\frac{\partial (r^2)}{\partial p}\right)^2 \amp = 4q^2'
+    corrected: '\left(\frac{\partial (r^2)}{\partial q}\right)^2 \amp = 4q^2'
+    prints: '$\left(\frac{\partial (r^2)}{\partial p}\right)^2$'
+    means: '$\left(\frac{\partial (r^2)}{\partial q}\right)^2$'
+    reason: 'The right side is the square of the derivative with respect to $q$, and the Corrigenda (Note on Art. 23, p. 55, l. 2 fr. bot.) reads $q$ for $p$.'
+    note: "The page prints ∂p. The Corrigenda on PDF 141 ('Note on Art. 23, p. 55, l. 2 fr. bot. For p read q') points to this line, the first line of the second display, which is 2nd from the bottom. The right side is entirely in q, and the next page adds the p and q squares. Removed the old 'As printed' comment."
+  - pdf_page: 72
+    where: "Derivation of formula [4], display (5), first term of the fourth line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\amp \qquad \tfrac{3}{2} g^\circ p q^3 \qquad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} - \text{etc.}'
+    corrected: '\amp \qquad - \tfrac{3}{2} g^\circ p q^3 \qquad - \tfrac{3}{2} g^\circ p q^3 \frac{\partial R_2}{\partial p} - \text{etc.}'
+    prints: '$\tfrac{3}{2} g^\circ p q^3$ with no sign'
+    means: '$-\tfrac{3}{2} g^\circ p q^3$'
+    reason: 'The term is $1$ times the term $-\tfrac{3}{2} g^\circ p q^3$ of [[notes-1827-f4-eq4]]. The sum on the next page carries it with a minus sign.'
+    note: "The page shows no sign before the first column term (the transcriber checked it at 600 dpi). The product (2)·(4) forces a minus. Removed the old 'As printed' comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 75
+    where: "Derivation of formula [6], display (1), start of the second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\amp \qquad 3 g^\circ q^2 + 3 g'' p q^2 + \text{etc.}'
+    corrected: '\amp \qquad + 3 g^\circ q^2 + 3 g'' p q^2 + \text{etc.}'
+    prints: '$3 g^\circ q^2$ with no sign'
+    means: '$+ 3 g^\circ q^2$'
+    reason: 'It is the derivative of the term $g^\circ q^3$ of $n$ with respect to $q$. The next line also begins with a plus.'
+    note: "The page shows no sign at the start of the second line. Differentiating n gives +3g°q². Removed the old 'As printed' comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 76
+    where: "Derivation of formula [6], sum display '0 = ...', start of the second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\amp \quad q \frac{\partial R_1}{\partial q} + p \frac{\partial R_2}{\partial p}'
+    corrected: '\amp \quad + q \frac{\partial R_1}{\partial q} + p \frac{\partial R_2}{\partial p}'
+    prints: '$q \frac{\partial R_1}{\partial q}$ with no sign'
+    means: '$+ q \frac{\partial R_1}{\partial q}$'
+    reason: 'The term comes with a plus sign from [[notes-1827-f6-eq6]].'
+    note: "The page shows no sign before q ∂R₁/∂q at the start of the line, where every other continuation line opens with a sign. Display (6) has the term with a plus. Removed the old 'As printed' comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 76
+    where: "Derivation of formula [6], sum display '0 = ...', last line, second term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '- \tfrac{5}{4} f^\circ p^2 q^2 \frac{\partial R_1}{\partial p}'
+    corrected: '- \tfrac{5}{4} f'' p^2 q^2 \frac{\partial R_1}{\partial p}'
+    prints: '$\tfrac{5}{4} f^\circ p^2 q^2 \frac{\partial R_1}{\partial p}$'
+    means: '$\tfrac{5}{4} f'' p^2 q^2 \frac{\partial R_1}{\partial p}$'
+    reason: 'The only source of this term is $-\tfrac{5}{4} f'' p^2 q^2 \frac{\partial R_1}{\partial p}$ in [[notes-1827-f6-eq5]].'
+    note: "The transcriber read f° at 600 dpi. The 150 dpi page agrees, and I could not zoom it myself because Bash was unavailable. In (5) the term has f' (which comes from -5/4 f' p² q² in (4) on p. 58). Removed the old 'As printed' comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 86
+    where: "Derivation of formula [12], display (4) (ac sin B), last line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '- \left(\tfrac{2}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) q^4\bigr)'
+    corrected: '- \left(\tfrac{3}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) q^4\bigr)'
+    prints: '$\tfrac{2}{5} h^\circ$'
+    means: '$\tfrac{3}{5} h^\circ$'
+    reason: 'The display is formula [[notes-1827-formula-2]] multiplied by $(q - q'')$, and that formula has $\tfrac{3}{5} h^\circ$. So does the matching display [[notes-1827-f13-eq4]].'
+    note: "The transcriber (600 dpi) and the reviewer (zoomed) both read 2/5, and the 150 dpi page is consistent with that. The text says (4) is obtained 'at once' from [2] times (q - q'), which forces 3/5. Nothing later uses this coefficient: (6) takes only 1 - 1/3 f° q² from (4). Removed the old 'As printed' comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 91
+    where: "Note on Art. 27, p. 42, l. 16, end of the paragraph before Legendre's theorem"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints 'Trigonometry :' with a colon only. Removed the added <mdash/>."
+  - pdf_page: 91
+    where: "Note on Art. 27, p. 42, l. 16, the quoted theorem of Legendre"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The italic statement is set as an ordinary paragraph, with the same first-line indent and the same margins as the text around it. Nothing on the page sets it off as a block quotation, so a p in <em> matches the page."
+  - pdf_page: 92
+    where: "Note on Art. 29, last display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The full-size photograph (zoom p92-lastdisplay-left-photo) shows a single σ on the left, followed directly by '= 1 +'. There is no asterisk, fraction bar or denominator, and no trace of an erased or broken sign. The σ has the same shape as the σ in 'since σ and σ* differ' on the same page (zoom p92-sigma-sigmastar-photo). So the print is certain: 'σ = 1 + α/24 (a² + b² + c²) = √(...)'. Whether to correct it rests on the mathematics alone, not on the photograph. Taking the square root of the preceding equation gives 1 + α/24(...) = √(...), so 'σ =' is wrong. But two corrections work: read σ/σ* (which matches Art. 29's σ = σ*(1 + α/24 ...)), or drop 'σ =' altogether. So this is not certain enough to correct. A person must decide whether to correct it, and to which; until then the text is kept as printed, with its comment."
+    reading: 1
+    reader_note: 'The last display prints $\sigma = 1 + \frac{\alpha}{24}(a^2+b^2+c^2) = \sqrt{\cdots}$. The square root of the preceding equation has no $\sigma$, and Art. 29 gives $\sigma = \sigma^*(1 + \frac{\alpha}{24}(a^2+b^2+c^2))$, so the left side is probably meant to be $\sigma/\sigma^*$.'
+  - pdf_page: 81
+    pdf_pages: [68, 81, 85, 87, 90, 91, 92]
+    where: "a / α throughout"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photographs settle the shapes themselves, without relying on context. On PDF 81, 'By writing for B, α, β, a' sets both letters in one line (zoom p81-B-alpha-beta-a-photo), as does 'c sin B, α, β, γ ... and a for q − q′' (p81-alpha-and-a-photo). α is a bold, upright, round letter of the same weight as β and γ beside it. Italic a is light and slanted, with a hooked top stroke. Further examples: 'α = −2f°' (p81-gamma-alpha-lines-photo); cos α, cos α′ beside cos β, cos γ on PDF 68 (p68-cos-alpha-photo); and on PDF 92 the bold α over 12 beside the light a² in the same display (p92-alpha12-a2-photo) and the bold α² in 'terms containing α²' (p92-alpha2-alpha3-photo). Every reading on PDF 68, 81 and 92 matches its shape. On PDF 85, 87, 90 and 91 (no photograph) the same difference in weight shows at 150 dpi: on PDF 85, 'α, β, γ' and the α of [11] are bold and the a of 'ap' is light. So each occurrence is read from the page and needs no flag. No change to the entry. conventions.md is not changed. Its 'Not settled' mark is a book-wide matter, but the weight test seen here could settle it."
+summary: "Settled all 11 findings against the page images. One real transcription fault was fixed: an added dash after 'Trigonometry:' on PDF 91. Six slips of the original were marked for correction: the ∂p/∂q slip on PDF 69 (from the author's Corrigenda), missing signs on PDF 72, 75 and 76, f° for f' on PDF 76, and 2/5 for 3/5 on PDF 86. The full-size photographs of PDF 68, 81 and 92 settled the a/α finding: the two letters differ clearly in weight and slant, and every reading matches (rejected). They also confirmed what is printed at the two remaining questions. Those stay open because the doubt is not about the print: whether the F′² in the quoted faulty formula on PDF 68 is this book's slip, and which correction is meant for the σ on the left of the last display on PDF 92 (with a reader note)."
