@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Karl Friedrich Gauss, General Investigations of Curved Surfaces, 1902. -->
+<!-- Catalog record: books/gauss-general-investigations-curved-1902.yml.  Scan: internet-archive generalinvestiga00gausuoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-gauss-general-investigations-curved-1902">
+        <title>General Investigations of Curved Surfaces</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Introduction, printed pages iii-v -->
+            <xi:include href="entries/introduction.ptx"/>
+        </frontmatter>
+
+        <!-- Original: General Investigations of Curved Surfaces, printed pages 1-44 -->
+        <xi:include href="entries/paper-1827.ptx"/>
+        <!-- Original: Gauss's Abstract of the Disquisitiones generales circa superficies curvas, presented to the Royal Society of Göttingen, printed pages 45-49 -->
+        <xi:include href="entries/abstract-1827.ptx"/>
+        <!-- Original: Notes, printed pages 51-78 -->
+        <xi:include href="entries/notes-1827.ptx"/>
+        <!-- Original: New General Investigations of Curved Surfaces [1825], printed pages 79-110 -->
+        <xi:include href="entries/paper-1825.ptx"/>
+        <!-- Original: Notes, printed pages 111-114 -->
+        <xi:include href="entries/notes-1825.ptx"/>
+
+        <backmatter>
+            <!-- Original: Bibliography, printed pages 115-126 -->
+            <xi:include href="entries/bibliography.ptx"/>
+            <!-- Original: Corrigenda et addenda, printed pages [127] -->
+            <xi:include href="entries/corrigenda.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
