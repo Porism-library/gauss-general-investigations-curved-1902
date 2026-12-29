@@ -123,14 +123,13 @@
     <p xml:id="notes-1825-art15-p102-l13">
         Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), line 13 -->, l. 13 and the following.
         Transforming to polar coordinates,
-        <m>r, \theta, \psi</m>, by the substitutions (since on the auxiliary sphere <m>r = 1</m>)
+        <m>r, \theta, \psi</m>, by the substitutions (since on the auxiliary sphere <m>r = 1</m>)<fn xml:id="notes-1825-corrected-1">The original prints <m>= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX)</m>, an apparent misprint. With the substitutions above, <m>X\, dY - Y\, dX = -\sin^2\theta\, d\psi</m> and <m>1 - Z^2 = \sin^2\theta</m>, so the expression becomes <m>\cos\theta\, d\psi</m> only with a minus sign, as in its restatement after <xref ref="notes-1825-eq-2" text="custom">(2)</xref>.</fn>
         <md>
             <mrow>X = \sin\theta\sin\psi, \qquad Y = \sin\theta\cos\psi, \qquad Z = \cos\theta,</mrow>
             <mrow>dX = \sin\theta\cos\psi\, d\psi + \cos\theta\sin\psi\, d\theta, \qquad dY = -\sin\theta\sin\psi\, d\psi + \cos\theta\cos\psi\, d\theta,</mrow>
         </md>
-        <!-- As printed: the display begins with "=" (nothing to its left); its restatement on page 113 (PDF 127) begins with a minus sign, "- Z/(1-Z^2)(X dY - Y dX)". -->
         <md>
-            <mrow xml:id="notes-1825-eq-1">= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX) \qquad \text{becomes} \qquad \cos\theta\, d\psi. \tag{1}</mrow>
+            <mrow xml:id="notes-1825-eq-1">-\frac{Z}{1 - Z^2}(X\, dY - Y\, dX) \qquad \text{becomes} \qquad \cos\theta\, d\psi. \tag{1}</mrow>
         </md>
         <!-- page 113 (PDF 127) -->
         In the figures on page 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), the figures -->, <m>PL</m> and <m>P'L'</m> are arcs of great circles intersecting in

@@ -1,0 +1,24 @@
+entry: notes-1825
+decisions:
+  - pdf_page: 126
+    where: "note Art. 15, p. 102, l. 13, display (1)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX) \qquad \text{becomes}'
+    corrected: '-\frac{Z}{1 - Z^2}(X\, dY - Y\, dX) \qquad \text{becomes}'
+    prints: '$= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX)$'
+    means: '$-\frac{Z}{1 - Z^2}(X\, dY - Y\, dX)$'
+    reason: 'With the substitutions above, $X\, dY - Y\, dX = -\sin^2\theta\, d\psi$ and $1 - Z^2 = \sin^2\theta$, so the expression becomes $\cos\theta\, d\psi$ only with a minus sign, as in its restatement after [[notes-1825-eq-2]].'
+    note: "the 300 dpi zoom clearly shows '=' with nothing to its left; the substitutions give -sin²θ dψ for X dY − Y dX, so only a leading minus yields cos θ dψ, and the restatement on PDF 127 begins with '−'. The old 'As printed' comment was removed and <!-- CORRECTED 1 --> placed after the words just before the display. The corrigenda (PDF 141) has no item for pp. 111-114."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 126
+    where: "notes Art. 11, p. 93, l. 8 fr. bot. and p. 94, l. 17"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "zoomed: every letter is the upright, heavier α and stands in the family with β, γ (conventions: context decides reliably); Greek α as transcribed is right."
+summary: "One real issue: display (1) on PDF 126 prints '=' where the mathematics needs a minus sign. It is left as printed and marked CORRECTED 1 for correction. The a/α readings in the Art. 11 notes are Greek α, as transcribed. The corrigenda list has nothing for this entry."
