@@ -1,7 +1,2097 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="paper-1827" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>General Investigations of Curved Surfaces</title>
-    <p>
-        Not yet transcribed (printed pages 1-44).
-    </p>
+    <author>Karl Friedrich Gauss</author>
+
+    <introduction>
+        <!-- page 1 (PDF 15) -->
+        <!-- A facsimile of the Latin title page of 1828, all in capitals (set here in ordinary case). -->
+        <blockquote xml:lang="la">
+            <p>Disquisitiones generales circa superficies curvas</p>
+            <p>auctore Carolo Friderico Gauss</p>
+            <p>Societati regiae oblatae d. 8. Octob. 1827</p>
+            <p>Commentationes Societatis Regiae Scientiarum Gottingensis recentiores. Vol. VI. Gottingae MDCCCXXVIII</p>
+            <p>Gottingae typis Dieterichianis MDCCCXXVIII</p>
+        </blockquote>
+        <!-- page 2 (PDF 16) is blank -->
+        <!-- page 3 (PDF 17) -->
+        <!-- The heading on page 3: "General Investigations of Curved Surfaces by Karl Friedrich Gauss" (title and author above), then the line below, in small capitals. -->
+        <p>
+            Presented to the Royal Society, October 8, 1827
+        </p>
+    </introduction>
+
+    <!-- Original: Art. 1 -->
+    <section xml:id="paper-1827-art-1">
+        <title/>
+        <p>
+            Investigations, in which the directions of various straight lines in space are to be
+            considered, attain a high degree of clearness and simplicity if we employ, as an auxiliary,
+            a sphere of unit radius described about an arbitrary centre, and suppose the
+            different points of the sphere to represent the directions of straight lines parallel to
+            the radii ending at these points. As the position of every point in space is determined
+            by three coordinates, that is to say, the distances of the point from three mutually
+            perpendicular fixed planes, it is necessary to consider, first of all, the directions of the
+            axes perpendicular to these planes. The points on the sphere, which represent these
+            directions, we shall denote by (1), (2), (3). The distance of any one of these points
+            from either of the other two will be a quadrant; and we shall suppose that the directions
+            of the axes are those in which the corresponding coordinates increase.
+        </p>
+    </section>
+
+    <!-- Original: Art. 2 -->
+    <section xml:id="paper-1827-art-2">
+        <title/>
+        <p>
+            It will be advantageous to bring together here some propositions which are frequently
+            used in questions of this kind.
+        </p>
+        <p xml:id="paper-1827-art-2-i">
+            I. The angle between two intersecting straight lines is measured by the arc
+            between the points on the sphere which correspond to the directions of the lines.
+        </p>
+        <p xml:id="paper-1827-art-2-ii">
+            II. The orientation of any plane whatever can be represented by the great circle
+            on the sphere, the plane of which is parallel to the given plane.
+        </p>
+        <!-- page 4 (PDF 18) -->
+        <p xml:id="paper-1827-art-2-iii">
+            III. The angle between two planes is equal to the spherical angle between the
+            great circles representing them, and, consequently, is also measured by the arc intercepted
+            between the poles of these great circles. And, in like manner, the angle of inclination
+            of a straight line to a plane is measured by the arc drawn from the point which
+            corresponds to the direction of the line, perpendicular to the great circle which represents
+            the orientation of the plane.
+        </p>
+        <p xml:id="paper-1827-art-2-iv">
+            IV. Letting <m>x, y, z;\ x', y', z'</m> denote the coordinates of two points, <m>r</m> the distance
+            between them, and <m>L</m> the point on the sphere which represents the direction of the line
+            drawn from the first point to the second, we shall have
+            <md>
+                <mrow>x' \amp = x + r \cos (1)L</mrow>
+                <mrow>y' \amp = y + r \cos (2)L</mrow>
+                <mrow>z' \amp = z + r \cos (3)L</mrow>
+            </md>
+        </p>
+        <p xml:id="paper-1827-art-2-v">
+            V. From this it follows at once that, generally,
+            <md>
+                <mrow>\cos^2 (1)L + \cos^2 (2)L + \cos^2 (3)L = 1</mrow>
+            </md>
+            and also, if <m>L'</m> denote any other point on the sphere,
+            <md>
+                <mrow>\cos (1)L \cdot \cos (1)L' + \cos (2)L \cdot \cos (2)L' + \cos (3)L \cdot \cos (3)L' = \cos LL'.</mrow>
+            </md>
+        </p>
+        <!-- Original: VI. Theorem, Art. 2 -->
+        <theorem xml:id="paper-1827-art-2-vi">
+            <title>VI</title>
+            <statement>
+                <p>
+                    If <m>L, L', L'', L'''</m> denote four points on the sphere, and <m>A</m> the angle
+                    which the arcs <m>LL'</m>, <m>L''L'''</m> make at their point of intersection, then we shall have
+                    <md>
+                        <mrow>\cos LL'' \cdot \cos L'L''' - \cos LL''' \cdot \cos L'L'' = \sin LL' \cdot \sin L''L''' \cdot \cos A</mrow>
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <title>Demonstration</title>
+                <p>
+                    Let <m>A</m> denote also the point of intersection itself, and set
+                    <md>
+                        <mrow>AL = t,\quad AL' = t',\quad AL'' = t'',\quad AL''' = t'''</mrow>
+                    </md>
+                    Then we shall have
+                    <md>
+                        <mrow>\cos LL'' \amp = \cos t \cdot \cos t'' + \sin t\, \sin t''\, \cos A</mrow>
+                        <mrow>\cos L'L''' \amp = \cos t'\, \cos t''' + \sin t'\, \sin t'''\, \cos A</mrow>
+                        <mrow>\cos LL''' \amp = \cos t\, \cos t''' + \sin t\, \sin t'''\, \cos A</mrow>
+                        <mrow>\cos L'L'' \amp = \cos t'\, \cos t'' + \sin t'\, \sin t''\, \cos A</mrow>
+                    </md>
+                    and consequently,
+                    <md>
+                        <mrow>\cos LL'' \cdot \cos L'L''' - \cos LL''' \cdot \cos L'L''</mrow>
+                        <mrow>\amp = \cos A\, (\cos t\, \cos t''\, \sin t'\, \sin t''' + \cos t'\, \cos t'''\, \sin t\, \sin t''</mrow>
+                        <mrow>\amp \qquad - \cos t\, \cos t'''\, \sin t'\, \sin t'' - \cos t'\, \cos t''\, \sin t\, \sin t''')</mrow>
+                        <mrow>\amp = \cos A\, (\cos t\, \sin t' - \sin t\, \cos t')\, (\cos t''\, \sin t''' - \sin t''\, \cos t''')</mrow>
+                        <mrow>\amp = \cos A \cdot \sin (t' - t) \cdot \sin (t''' - t'')</mrow>
+                        <mrow>\amp = \cos A \cdot \sin LL' \cdot \sin L''L'''</mrow>
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+        <!-- page 5 (PDF 19) -->
+        <p>
+            But as there are for each great circle two branches going out from the point <m>A</m>,
+            these two branches form at this point two angles whose sum is <m>180^\circ</m>. But our analysis
+            shows that those branches are to be taken whose directions are in the sense from the
+            point <m>L</m> to <m>L'</m>, and from the point <m>L''</m> to <m>L'''</m>; and since great circles intersect in two
+            points, it is clear that either of the two points can be chosen arbitrarily. Also, instead
+            of the angle <m>A</m>, we can take the arc between the poles of the great circles of which the
+            arcs <m>L L'</m>, <m>L'' L'''</m> are parts. But it is evident that those poles are to be chosen which
+            are similarly placed with respect to these arcs; that is to say, when we go from <m>L</m> to <m>L'</m>
+            and from <m>L''</m> to <m>L'''</m>, both of the two poles are to be on the right, or both on the left.
+        </p>
+        <p xml:id="paper-1827-art-2-vii">
+            VII. Let <m>L, L', L''</m> be the three points on the sphere and set, for brevity,
+            <md>
+                <mrow>\cos (1)L \amp = x, \amp \cos (2)L \amp = y, \amp \cos (3)L \amp = z</mrow>
+                <mrow>\cos (1)L' \amp = x', \amp \cos (2)L' \amp = y', \amp \cos (3)L' \amp = z'</mrow>
+                <mrow>\cos (1)L'' \amp = x'', \amp \cos (2)L'' \amp = y'', \amp \cos (3)L'' \amp = z''</mrow>
+            </md>
+            and also
+            <md>
+                <mrow>x y' z'' + x' y'' z + x'' y z' - x y'' z' - x' y z'' - x'' y' z = \Delta</mrow>
+            </md>
+            Let <m>\lambda</m> denote the pole of the great circle of which <m>LL'</m> is a part, this pole being the one
+            that is placed in the same position with respect to this arc as the point (1) is with
+            respect to the arc (2)(3). Then we shall have, by the preceding theorem,
+            <md>
+                <mrow>y z' - y' z = \cos (1)\lambda \cdot \sin (2)(3) \cdot \sin LL',</mrow>
+            </md>
+            or, because <m>(2)(3) = 90^\circ</m>,
+            <md>
+                <mrow>y z' - y' z = \cos (1)\lambda \cdot \sin LL',</mrow>
+            </md>
+            and similarly,
+            <md>
+                <mrow>z x' - z' x \amp = \cos (2)\lambda \cdot \sin LL'</mrow>
+                <mrow>x y' - x' y \amp = \cos (3)\lambda \cdot \sin LL'</mrow>
+            </md>
+            Multiplying these equations by <m>x'', y'', z''</m> respectively, and adding, we obtain, by means
+            of the second of the theorems deduced in <xref ref="paper-1827-art-2-v" text="custom">V</xref>,
+            <md>
+                <mrow>\Delta = \cos \lambda L'' \cdot \sin LL'</mrow>
+            </md>
+            Now there are three cases to be distinguished. <em>First</em>, when <m>L''</m> lies on the great circle
+            of which the arc <m>LL'</m> is a part, we shall have <m>\lambda L'' = 90^\circ</m>, and consequently, <m>\Delta = 0</m>.
+            If <m>L''</m> does not lie on that great circle, the <em>second</em> case will be when <m>L''</m> is on the same
+            side as <m>\lambda</m>; the <em>third</em> case when they are on opposite sides. In the last two cases the
+            points <m>L, L', L''</m> will form a spherical triangle, and in the second case these points will lie
+            in the same order as the points (1), (2), (3), and in the opposite order in the third case.
+            <!-- page 6 (PDF 20) -->
+            Denoting the angles of this triangle simply by <m>L, L', L''</m> and the perpendicular drawn on
+            the sphere from the point <m>L''</m> to the side <m>LL'</m> by <m>p</m>, we shall have
+            <md>
+                <mrow>\sin p = \sin L \cdot \sin L L'' = \sin L' \cdot \sin L' L'',</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\lambda L'' = 90^\circ \mp p,</mrow>
+            </md>
+            the upper sign being taken for the second case, the lower for the third. From this
+            it follows that
+            <md>
+                <mrow>\pm \Delta \amp = \sin L \cdot \sin LL' \cdot \sin L L'' = \sin L' \cdot \sin L L' \cdot \sin L' L''</mrow>
+                <mrow>\amp = \sin L'' \cdot \sin L L'' \cdot \sin L' L''</mrow>
+            </md>
+            Moreover, it is evident that the first case can be regarded as contained in the second or
+            third, and it is easily seen that the expression <m>\pm \Delta</m> represents six times the volume of
+            the pyramid formed by the points <m>L, L', L''</m> and the centre of the sphere. Whence,
+            finally, it is clear that the expression <m>\pm \frac{1}{6} \Delta</m> expresses generally the volume of any
+            pyramid contained between the origin of coordinates and the three points whose coordinates
+            are <m>z, y, z;\ x', y', z';\ x'', y'', z''</m><!-- As printed: "z, y, z" (the first letter is a clear italic z on PDF 20); x, y, z is meant. -->.
+        </p>
+    </section>
+
+    <!-- Original: Art. 3 -->
+    <section xml:id="paper-1827-art-3">
+        <title/>
+        <p>
+            A curved surface is said to possess continuous curvature at one of its points <m>A</m>, if the
+            directions of all the straight lines drawn from <m>A</m> to points of the surface at an infinitely
+            small distance from <m>A</m> are deflected infinitely little from one and the same plane passing
+            through <m>A</m>. This plane is said to <em>touch</em> the surface at the point <m>A</m>. If this condition is
+            not satisfied for any point, the continuity of the curvature is here interrupted, as happens,
+            for example, at the vertex of a cone. The following investigations will be restricted to
+            such surfaces, or to such parts of surfaces, as have the continuity of their curvature
+            nowhere interrupted. We shall only observe now that the methods used to determine
+            the position of the tangent plane lose their meaning at singular points, in which the
+            continuity of the curvature is interrupted, and must lead to indeterminate solutions.
+        </p>
+    </section>
+
+    <!-- Original: Art. 4 -->
+    <section xml:id="paper-1827-art-4">
+        <title/>
+        <p>
+            The orientation of the tangent plane is most conveniently studied by means of the
+            direction of the straight line normal to the plane at the point <m>A</m>, which is also called the
+            normal to the curved surface at the point <m>A</m>. We shall represent the direction of this
+            normal by the point <m>L</m> on the auxiliary sphere, and we shall set
+            <md>
+                <mrow>\cos (1)L = X, \quad \cos (2)L = Y, \quad \cos (3)L = Z;</mrow>
+            </md>
+            and denote the coordinates of the point <m>A</m> by <m>x, y, z</m>. Also let <m>x + dx, y + dy, z + dz</m>
+            be the coordinates of another point <m>A'</m> on the curved surface; <m>ds</m> its distance from <m>A</m>,
+            <!-- page 7 (PDF 21) -->
+            which is infinitely small; and finally, let <m>\lambda</m> be the point on the sphere representing the
+            direction of the element <m>A A'</m>. Then we shall have
+            <md>
+                <mrow>dx = ds \cdot \cos (1)\lambda, \qquad dy = ds \cdot \cos (2)\lambda, \qquad dz = ds \cdot \cos (3)\lambda</mrow>
+            </md>
+            and, since <m>\lambda L</m> must be equal to <m>90^\circ</m>,
+            <md>
+                <mrow>X \cos (1)\lambda + Y \cos (2)\lambda + Z \cos (3)\lambda = 0</mrow>
+            </md>
+            By combining these equations we obtain
+            <md>
+                <mrow>X\, dx + Y\, dy + Z\, dz = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            There are two general methods for defining the nature of a curved surface. The
+            <em>first</em> uses the equation between the coordinates <m>x, y, z</m>, which we may suppose reduced to
+            the form <m>W = 0</m>, where <m>W</m> will be a function of the indeterminates <m>x, y, z</m>. Let the complete
+            differential of the function <m>W</m> be
+            <md>
+                <mrow>dW = P\, dx + Q\, dy + R\, dz</mrow>
+            </md>
+            and on the curved surface we shall have
+            <md>
+                <mrow>P\, dx + Q\, dy + R\, dz = 0</mrow>
+            </md>
+            and consequently,
+            <md>
+                <mrow>P \cos (1)\lambda + Q \cos (2)\lambda + R \cos (3)\lambda = 0</mrow>
+            </md>
+            Since this equation, as well as the one we have established above, must be true for the
+            directions of all elements <m>ds</m> on the curved surface, we easily see that <m>X, Y, Z</m> must be
+            proportional to <m>P, Q, R</m> respectively, and consequently, since
+            <md>
+                <mrow>X^2 + Y^2 + Z^2 = 1,</mrow>
+            </md>
+            we shall have either
+            <md>
+                <mrow>X = \frac{P}{\sqrt{P^2 + Q^2 + R^2}}, \qquad Y = \frac{Q}{\sqrt{P^2 + Q^2 + R^2}}, \qquad Z = \frac{R}{\sqrt{P^2 + Q^2 + R^2}}</mrow>
+            </md>
+            or
+            <md>
+                <mrow>X = \frac{-P}{\sqrt{P^2 + Q^2 + R^2}}, \qquad Y = \frac{-Q}{\sqrt{P^2 + Q^2 + R^2}}, \qquad Z = \frac{-R}{\sqrt{P^2 + Q^2 + R^2}}</mrow>
+            </md>
+        </p>
+        <p>
+            The <em>second</em> method expresses the coordinates in the form of functions of two variables,
+            <m>p, q</m>. Suppose that differentiation of these functions gives
+            <md>
+                <mrow>dx \amp = a\, dp + a'\, dq</mrow>
+                <mrow>dy \amp = b\, dp + b'\, dq</mrow>
+                <mrow>dz \amp = c\, dp + c'\, dq</mrow>
+            </md>
+            <!-- page 8 (PDF 22) -->
+            Substituting these values in the formula given above, we obtain
+            <md>
+                <mrow>(a X + b Y + c Z)\, dp + (a' X + b' Y + c' Z)\, dq = 0</mrow>
+            </md>
+            Since this equation must hold independently of the values of the differentials <m>dp, dq</m>,
+            we evidently shall have
+            <md>
+                <mrow>a X + b Y + c Z = 0, \quad a' X + b' Y + c' Z = 0</mrow>
+            </md>
+            From this we see that <m>X, Y, Z</m> will be proportioned to the quantities
+            <md>
+                <mrow>bc' - cb', \quad ca' - ac', \quad ab' - ba'</mrow>
+            </md>
+            Hence, on setting, for brevity,
+            <md>
+                <mrow>\sqrt{(bc' - cb')^2 + (ca' - ac')^2 + (ab' - ba')^2} = \Delta</mrow>
+            </md>
+            we shall have either
+            <md>
+                <mrow>X = \frac{bc' - cb'}{\Delta}, \quad Y = \frac{ca' - ac'}{\Delta}, \quad Z = \frac{ab' - ba'}{\Delta}</mrow>
+            </md>
+            or
+            <md>
+                <mrow>X = \frac{cb' - bc'}{\Delta}, \quad Y = \frac{ac' - ca'}{\Delta}, \quad Z = \frac{ba' - ab'}{\Delta}</mrow>
+            </md>
+        </p>
+        <p>
+            With these two general methods is associated a <em>third,</em> in which one of the coordinates,
+            <m>z</m>, say, is expressed in the form of a function of the other two, <m>x, y</m>. This method is
+            evidently only a particular case either of the first method, or of the second. If we set
+            <md>
+                <mrow>dz = t\, dx + u\, dy</mrow>
+            </md>
+            we shall have either
+            <md>
+                <mrow>X = \frac{-t}{\sqrt{1 + t^2 + u^2}}, \quad Y = \frac{-u}{\sqrt{1 + t^2 + u^2}}, \quad Z = \frac{1}{\sqrt{1 + t^2 + u^2}}</mrow>
+            </md>
+            or
+            <md>
+                <mrow>X = \frac{t}{\sqrt{1 + t^2 + u^2}}, \quad Y = \frac{u}{\sqrt{1 + t^2 + u^2}}, \quad Z = \frac{-1}{\sqrt{1 + t^2 + u^2}}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 5 -->
+    <section xml:id="paper-1827-art-5">
+        <title/>
+        <p>
+            The two solutions found in the preceding article evidently refer to opposite points of
+            the sphere, or to opposite directions, as one would expect, since the normal may be drawn
+            toward either of the two sides of the curved surface. If we wish to distinguish between
+            the two regions bordering upon the surface, and call one the exterior region and the other
+            the interior region, we can then assign to each of the two normals its appropriate solution
+            by aid of the theorem derived in <xref ref="paper-1827-art-2-vii" text="custom">Art. 2 (VII)</xref>, and at the same time establish a criterion
+            for distinguishing the one region from the other.
+        </p>
+        <!-- page 9 (PDF 23) -->
+        <p>
+            In the first method, such a criterion is to be drawn from the sign of the quantity <m>W</m>.
+            Indeed, generally speaking, the curved surface divides those regions of space in which <m>W</m>
+            keeps a positive value from those in which the value of <m>W</m> becomes negative. In fact, it
+            is easily seen from this theorem that, if <m>W</m> takes a positive value toward the exterior
+            region, and if the normal is supposed to be drawn outwardly, the first solution is to be
+            taken. Moreover, it will be easy to decide in any case whether the same rule for the
+            sign of <m>W</m> is to hold throughout the entire surface, or whether for different parts there
+            will be different rules. As long as the coefficients <m>P, Q, R</m> have finite values and do not
+            all vanish at the same time, the law of continuity will prevent any change.
+        </p>
+        <p>
+            If we follow the second method, we can imagine two systems of curved lines on the
+            curved surface, one system for which <m>p</m> is variable, <m>q</m> constant; the other for which <m>q</m> is
+            variable, <m>p</m> constant. The respective positions of these lines with reference to the exterior
+            region will decide which of the two solutions must be taken. In fact, whenever
+            the three lines, namely, the branch of the line of the former system going out from the
+            point <m>A</m> as <m>p</m> increases, the branch of the line of the latter system going out from the point
+            <m>A</m> as <m>q</m> increases, and the normal drawn toward the exterior region, are <em>similarly</em> placed as
+            the <m>x, y, z</m> axes respectively from the origin of abscissas (<em>e. g.</em>, if, both for the former
+            three lines and for the latter three, we can conceive the first directed to the left, the
+            second to the right, and the third upward), the first solution is to be taken. But whenever
+            the relative position of the three lines is opposite to the relative position of the
+            <m>x, y, z</m> axes, the second solution will hold.
+        </p>
+        <p>
+            In the third method, it is to be seen whether, when <m>z</m> receives a positive increment, <m>x</m>
+            and <m>y</m> remaining constant, the point crosses toward the exterior or the interior region.
+            In the former case, for the normal drawn outward, the first solution holds; in the latter
+            case, the second.
+        </p>
+    </section>
+
+    <!-- Original: Art. 6 -->
+    <section xml:id="paper-1827-art-6">
+        <title/>
+        <p>
+            Just as each definite point on the curved surface is made to correspond to a definite
+            point on the sphere, by the direction of the normal to the curved surface which is transferred
+            to the surface of the sphere, so also any line whatever, or any figure whatever, on
+            the latter will be represented by a corresponding line or figure on the former. In the
+            comparison of two figures corresponding to one another in this way, one of which will be
+            as the map of the other, two important points are to be considered, one when quantity
+            alone is considered, the other when, disregarding quantitative relations, position alone
+            is considered.
+        </p>
+        <p>
+            The first of these important points will be the basis of some ideas which it seems
+            judicious to introduce into the theory of curved surfaces. Thus, to each part of a curved
+            <!-- page 10 (PDF 24) -->
+            surface inclosed within definite limits we assign a <em>total</em> or <em>integral curvature,</em> which is
+            represented by the area of the figure on the sphere corresponding to it. From this
+            integral curvature must be distinguished the somewhat more specific curvature which we
+            shall call the <em>measure of curvature.</em> The latter refers to a <em>point</em> of the surface, and shall
+            denote the quotient obtained when the integral curvature of the surface element about
+            a point is divided by the area of the element itself; and hence it denotes the ratio of the
+            infinitely small areas which correspond to one another on the curved surface and on the
+            sphere. The use of these innovations will be abundantly justified, as we hope, by what
+            we shall explain below. As for the terminology, we have thought it especially desirable
+            that all ambiguity be avoided. For this reason we have not thought it advantageous to
+            follow strictly the analogy of the terminology commonly adopted (though not approved by
+            all) in the theory of plane curves, according to which the measure of curvature should be
+            called simply curvature, but the total curvature, the amplitude. But why not be free in
+            the choice of words, provided they are not meaningless and not liable to a misleading
+            interpretation?
+        </p>
+        <p>
+            The position of a figure on the sphere can be either similar to the position of the
+            corresponding figure on the curved surface, or opposite (inverse). The former is the case
+            when two lines going out on the curved surface from the same point in different, but not
+            opposite directions, are represented on the sphere by lines similarly placed, that is, when
+            the map of the line to the right is also to the right; the latter is the case when the contrary
+            holds. We shall distinguish these two cases by the positive or negative <em>sign</em> of the
+            measure of curvature. But evidently this distinction can hold only when on each surface
+            we choose a definite face on which we suppose the figure to lie. On the auxiliary sphere
+            we shall use always the exterior face, that is, that turned away from the centre; on the
+            curved surface also there may be taken for the exterior face the one already considered,
+            or rather that face from which the normal is supposed to be drawn. For, evidently, there
+            is no change in regard to the similitude of the figures, if on the curved surface both the
+            figure and the normal be transferred to the opposite side, so long as the image itself
+            is represented on the same side of the sphere.
+        </p>
+        <p>
+            The positive or negative sign, which we assign to the <em>measure</em> of curvature according
+            to the position of the infinitely small figure, we extend also to the integral curvature
+            of a finite figure on the curved surface. However, if we wish to discuss the general case,
+            some explanations will be necessary, which we can only touch here briefly. So long
+            as the figure on the curved surface is such that to <em>distinct</em> points on itself there correspond
+            distinct points on the sphere, the definition needs no further explanation. But
+            whenever this condition is not satisfied, it will be necessary to take into account twice
+            or several times certain parts of the figure on the sphere. Whence for a similar, or
+            <!-- page 11 (PDF 25) -->
+            inverse position, may arise an accumulation of areas, or the areas may partially or
+            wholly destroy each other. In such a case, the simplest way is to suppose the curved
+            surface divided into parts, such that each part, considered separately, satisfies the above
+            condition; to assign to each of the parts its integral curvature, determining this magnitude
+            by the area of the corresponding figure on the sphere, and the sign by the position
+            of this figure; and, finally, to assign to the total figure the integral curvature
+            arising from the addition of the integral curvatures which correspond to the single parts.
+            So, generally, the integral curvature of a figure is equal to <m>\int k\, d\sigma</m>, <m>d\sigma</m> denoting the
+            element of area of the figure, and <m>k</m> the measure of curvature at any point. The principal
+            points concerning the geometric representation of this integral reduce to the following.
+            To the perimeter of the figure on the curved surface (under the restriction
+            of <xref ref="paper-1827-art-3" text="custom">Art. 3</xref>) will correspond always a closed line on the sphere. If the latter nowhere
+            intersect itself, it will divide the whole surface of the sphere into two parts, one of
+            which will correspond to the figure on the curved surface; and its area (taken as
+            positive or negative according as, with respect to its perimeter, its position is similar,
+            or inverse, to the position of the figure on the curved surface) will represent the integral
+            curvature of the figure on the curved surface. But whenever this line intersects
+            itself once or several times, it will give a complicated figure, to which, however, it is
+            possible to assign a definite area as legitimately as in the case of a figure without
+            nodes; and this area, properly interpreted, will give always an exact value for the
+            integral curvature. However, we must reserve for another occasion the more extended
+            exposition of the theory of these figures viewed from this very general standpoint.
+        </p>
+    </section>
+
+    <!-- Original: Art. 7 -->
+    <section xml:id="paper-1827-art-7">
+        <title/>
+        <p>
+            We shall now find a formula which will express the measure of curvature for
+            any point of a curved surface. Let <m>d\sigma</m> denote the area of an element of this surface;
+            then <m>Z\, d\sigma</m> will be the area of the projection of this element on the plane of the coordinates
+            <m>x, y</m>; and consequently, if <m>d\Sigma</m> is the area of the corresponding element on the
+            sphere, <m>Z\, d\Sigma</m> will be the area of its projection on the same plane. The positive or
+            negative sign of <m>Z</m> will, in fact, indicate that the position of the projection is similar or
+            inverse to that of the projected element. Evidently these projections have the same
+            ratio as to quantity and the same relation as to position as the elements themselves.
+            Let us consider now a triangular element on the curved surface, and let us suppose
+            that the coordinates of the three points which form its projection are
+            <md>
+                <mrow>\amp x, \amp \amp y</mrow>
+                <mrow>\amp x + dx, \amp \amp y + dy</mrow>
+                <mrow>\amp x + \delta x, \amp \amp y + \delta y</mrow>
+            </md>
+            <!-- page 12 (PDF 26) -->
+            The double area of this triangle will be expressed by the formula
+            <md>
+                <mrow>dx \cdot \delta y - dy \cdot \delta x</mrow>
+            </md>
+            and this will be in a positive or negative form according as the position of the side
+            from the first point to the third, with respect to the side from the first point to the
+            second, is similar or opposite to the position of the <m>y</m>-axis of coordinates with respect
+            to the <m>x</m>-axis of coordinates.
+        </p>
+        <p>
+            In like manner, if the coordinates of the three points which form the projection of
+            the corresponding element on the sphere, from the centre of the sphere as origin, are
+            <md>
+                <mrow>\amp X, \amp \amp Y</mrow>
+                <mrow>\amp X + dX, \amp \amp Y + dY</mrow>
+                <mrow>\amp X + \delta X, \amp \amp Y + \delta Y</mrow>
+            </md>
+            the double area of this projection will be expressed by
+            <md>
+                <mrow>dX \cdot \delta Y - dY \cdot \delta X</mrow>
+            </md>
+            and the sign of this expression is determined in the same manner as above. Wherefore
+            the measure of curvature at this point of the curved surface will be
+            <md>
+                <mrow>k = \frac{dX \cdot \delta Y - dY \cdot \delta X}{dx \cdot \delta y - dy \cdot \delta x}</mrow>
+            </md>
+            If now we suppose the nature of the curved surface to be defined according to the third
+            method considered in <xref ref="paper-1827-art-4" text="custom">Art. 4</xref>, <m>X</m> and <m>Y</m> will be in the form of functions of the quantities
+            <m>x, y</m>. We shall have, therefore,
+            <md>
+                <mrow>dX \amp = \frac{\partial X}{\partial x}\, dx + \frac{\partial X}{\partial y}\, dy</mrow>
+                <mrow>\delta X \amp = \frac{\partial X}{\partial x}\, \delta x + \frac{\partial X}{\partial y}\, \delta y</mrow>
+                <mrow>dY \amp = \frac{\partial Y}{\partial x}\, dx + \frac{\partial Y}{\partial y}\, dy</mrow>
+                <mrow>\delta Y \amp = \frac{\partial Y}{\partial x}\, \delta x + \frac{\partial Y}{\partial y}\, \delta y</mrow>
+            </md>
+            When these values have been substituted, the above expression becomes
+            <md>
+                <mrow>k = \frac{\partial X}{\partial x} \cdot \frac{\partial Y}{\partial y} - \frac{\partial X}{\partial y} \cdot \frac{\partial Y}{\partial x}</mrow>
+            </md>
+            <!-- page 13 (PDF 27) -->
+            Setting, as above,
+            <md>
+                <mrow>\frac{\partial z}{\partial x} = t, \quad \frac{\partial z}{\partial y} = u</mrow>
+            </md>
+            and also
+            <md>
+                <mrow>\frac{\partial^2 z}{\partial x^2} = T, \quad \frac{\partial^2 z}{\partial x \cdot \partial y} = U, \quad \frac{\partial^2 z}{\partial y^2} = V</mrow>
+            </md>
+            or
+            <md>
+                <mrow>dt = T\, dx + U\, dy, \quad du = U\, dx + V\, dy</mrow>
+            </md>
+            we have from the formulæ given above
+            <md>
+                <mrow>X = -tZ, \quad Y = -uZ, \quad (1 + t^2 + u^2)\, Z^2 = 1</mrow>
+            </md>
+            and hence
+            <md>
+                <mrow>dX = -Z\, dt - t\, dZ</mrow>
+                <mrow>dY = -Z\, du - u\, dZ</mrow>
+                <mrow>(1 + t^2 + u^2)\, dZ + Z\, (t\, dt + u\, du) = 0</mrow>
+            </md>
+            or
+            <md>
+                <mrow>dZ \amp = -Z^3 (t\, dt + u\, du)</mrow>
+                <mrow>dX \amp = -Z^3 (1 + u^2)\, dt + Z^3 tu\, du</mrow>
+                <mrow>dY \amp = +Z^3 tu\, dt - Z^3 (1 + t^2)\, du</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\frac{\partial X}{\partial x} \amp = Z^3 \bigl(-(1 + u^2)\, T + tu\, U\bigr)</mrow>
+                <mrow>\frac{\partial X}{\partial y} \amp = Z^3 \bigl(-(1 + u^2)\, U + tu\, V\bigr)</mrow>
+                <mrow>\frac{\partial Y}{\partial x} \amp = Z^3 \bigl(tu\, T - (1 + t^2)\, U\bigr)</mrow>
+                <mrow>\frac{\partial Y}{\partial y} \amp = Z^3 \bigl(tu\, U - (1 + t^2)\, V\bigr)</mrow>
+            </md>
+            Substituting these values in the above expression, it becomes
+            <md>
+                <mrow>k \amp = Z^6 (TV - U^2)(1 + t^2 + u^2) = Z^4 (TV - U^2)</mrow>
+                <mrow>\amp = \frac{TV - U^2}{(1 + t^2 + u^2)^2}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 8 -->
+    <section xml:id="paper-1827-art-8">
+        <title/>
+        <p>
+            By a suitable choice of origin and axes of coordinates, we can easily make the
+            values of the quantities <m>t, u, U</m> vanish for a definite point <m>A</m>. Indeed, the first two
+            <!-- page 14 (PDF 28) -->
+            conditions will be fulfilled at once if the tangent plane at this point be taken for the
+            <m>xy</m>-plane. If, further, the origin is placed at the point <m>A</m> itself, the expression for
+            the coordinate <m>z</m> evidently takes the form
+            <md>
+                <mrow>z = \tfrac{1}{2} T^\circ x^2 + U^\circ xy + \tfrac{1}{2} V^\circ y^2 + \Omega</mrow>
+            </md>
+            where <m>\Omega</m> will be of higher degree than the second. Turning now the axes of <m>x</m> and <m>y</m>
+            through an angle <m>M</m> such that
+            <md>
+                <mrow>\tan 2M = \frac{2U^\circ}{T^\circ - V^\circ}</mrow>
+            </md>
+            it is easily seen that there must result an equation of the form
+            <md>
+                <mrow>z = \tfrac{1}{2} T x^2 + \tfrac{1}{2} V y^2 + \Omega</mrow>
+            </md>
+            In this way the third condition is also satisfied. When this has been done, it is evident
+            that
+        </p>
+        <p xml:id="paper-1827-art-8-i">
+            I. If the curved surface be cut by a plane passing through the normal itself and
+            through the <m>x</m>-axis, a plane curve will be obtained, the radius of curvature of which
+            at the point <m>A</m> will be equal to <m>\frac{1}{T}</m>, the positive or negative sign indicating that the
+            curve is concave or convex toward that region toward which the coordinates <m>z</m> are
+            positive.
+        </p>
+        <p xml:id="paper-1827-art-8-ii">
+            II. In like manner <m>\frac{1}{V}</m> will be the radius of curvature at the point <m>A</m> of the plane
+            curve which is the intersection of the surface and the plane through the <m>y</m>-axis and
+            the <m>z</m>-axis.
+        </p>
+        <p xml:id="paper-1827-art-8-iii">
+            III. Setting <m>x = r \cos \phi</m>, <m>y = r \sin \phi</m>, the equation becomes
+            <md>
+                <mrow>z = \tfrac{1}{2} (T \cos^2 \phi + V \sin^2 \phi)\, r^2 + \Omega</mrow>
+            </md>
+            from which we see that if the section is made by a plane through the normal at <m>A</m>
+            and making an angle <m>\phi</m> with the <m>x</m>-axis, we shall have a plane curve whose radius of
+            curvature at the point <m>A</m> will be
+            <md>
+                <mrow>\frac{1}{T \cos^2 \phi + V \sin^2 \phi}</mrow>
+            </md>
+        </p>
+        <p xml:id="paper-1827-art-8-iv">
+            IV. Therefore, whenever we have <m>T = V</m>, the radii of curvature in <em>all</em> the normal
+            planes will be equal. But if <m>T</m> and <m>V</m> are not equal, it is evident that, since for any
+            value whatever of the angle <m>\phi</m>, <m>T \cos^2 \phi + V \sin^2 \phi</m> falls between <m>T</m> and <m>V</m>, the radii of
+            curvature in the principal sections considered in <xref ref="paper-1827-art-8-i" text="custom">I.</xref> and <xref ref="paper-1827-art-8-ii" text="custom">II.</xref> refer to the extreme curvatures;
+            that is to say, the one to the maximum curvature, the other to the minimum,
+            <!-- page 15 (PDF 29) -->
+            if <m>T</m> and <m>V</m> have the same sign. On the other hand, one has the greatest convex
+            curvature, the other the greatest concave curvature, if <m>T</m> and <m>V</m> have opposite signs.
+            These conclusions contain almost all that the illustrious Euler was the first to prove
+            on the curvature of curved surfaces.
+        </p>
+        <p xml:id="paper-1827-art-8-v">
+            V. The measure of curvature at the point <m>A</m> on the curved surface takes the
+            very simple form
+            <md>
+                <mrow>k = TV,</mrow>
+            </md>
+            whence we have the
+        </p>
+        <!-- Original: unnumbered Theorem, Art. 8, page 15 -->
+        <theorem xml:id="paper-1827-theorem-art-8">
+            <statement>
+                <p>
+                    The measure of curvature at any point whatever of the surface is equal to a
+                    fraction whose numerator is unity, and whose denominator is the product of the two extreme
+                    radii of curvature of the sections by normal planes.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            At the same time it is clear that the measure of curvature is positive for concavo-concave
+            or convexo-convex surfaces (which distinction is not essential), but negative
+            for concavo-convex surfaces. If the surface consists of parts of each kind, then
+            on the lines separating the two kinds the measure of curvature ought to vanish. Later
+            we shall make a detailed study of the nature of curved surfaces for which the measure
+            of curvature everywhere vanishes.
+        </p>
+    </section>
+
+    <!-- Original: Art. 9 -->
+    <section xml:id="paper-1827-art-9">
+        <title/>
+        <p>
+            The general formula for the measure of curvature given at the end of <xref ref="paper-1827-art-7" text="custom">Art. 7</xref> is
+            the most simple of all, since it involves only five elements. We shall arrive at a
+            more complicated formula, indeed, one involving nine elements, if we wish to use the
+            first method of representing a curved surface. Keeping the notation of <xref ref="paper-1827-art-4" text="custom">Art. 4</xref>, let us
+            set also
+            <md>
+                <mrow>\frac{\partial^2 W}{\partial x^2} \amp = P', \amp \frac{\partial^2 W}{\partial y^2} \amp = Q', \amp \frac{\partial^2 W}{\partial z^2} \amp = R'</mrow>
+                <mrow>\frac{\partial^2 W}{\partial y \cdot \partial z} \amp = P'', \amp \frac{\partial^2 W}{\partial x \cdot \partial z} \amp = Q'', \amp \frac{\partial^2 W}{\partial x \cdot \partial y} \amp = R''</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>dP \amp = P'\, dx + R''\, dy + Q''\, dz</mrow>
+                <mrow>dQ \amp = R''\, dx + Q'\, dy + P''\, dz</mrow>
+                <mrow>dR \amp = Q''\, dx + P''\, dy + R'\, dz</mrow>
+            </md>
+            Now since <m>t = -\frac{P}{R}</m>, we find through differentiation
+            <md>
+                <mrow>R^2\, dt = -R\, dP + P\, dR = (PQ'' - RP')\, dx + (PP'' - RR'')\, dy + (PR' - RQ'')\, dz</mrow>
+            </md>
+            <!-- page 16 (PDF 30) -->
+            or, eliminating <m>dz</m> by means of the equation
+            <md>
+                <mrow>P\, dx + Q\, dy + R\, dz = 0,</mrow>
+                <mrow>R^3\, dt = (-R^2 P' + 2PRQ'' - P^2 R')\, dx + (PRP'' + QRQ'' - PQR' - R^2 R'')\, dy.</mrow>
+            </md>
+            In like manner we obtain
+            <md>
+                <mrow>R^3\, du = (PRP'' + QRQ'' - PQR' - R^2 R'')\, dx + (-R^2 Q' + 2QRP'' - Q^2 R')\, dy</mrow>
+            </md>
+            From this we conclude that
+            <md>
+                <mrow>R^3 T \amp = -R^2 P' + 2PRQ'' - P^2 R'</mrow>
+                <mrow>R^3 U \amp = PRP'' + QRQ'' - PQR' - R^2 R''</mrow>
+                <mrow>R^3 V \amp = -R^2 Q' + 2QRP'' - Q^2 R'</mrow>
+            </md>
+            Substituting these values in the formula of <xref ref="paper-1827-art-7" text="custom">Art. 7</xref>, we obtain for the measure of curvature
+            <m>k</m> the following symmetric expression:
+            <md>
+                <mrow>(P^2 + Q^2 + R^2)^2 k \amp = P^2 (Q'R' - P''^2) + Q^2 (P'R' - Q''^2) + R^2 (P'Q' - R''^2)</mrow>
+                <mrow>\amp \quad + 2QR (Q''R'' - P'P'') + 2PR (P''R'' - Q'Q'') + 2PQ (P''Q'' - R'R'')</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 10 -->
+    <section xml:id="paper-1827-art-10">
+        <title/>
+        <p>
+            We obtain a still more complicated formula, indeed, one involving fifteen elements,
+            if we follow the second general method of defining the nature of a curved surface. It
+            is, however, very important that we develop this formula also. Retaining the notations
+            of <xref ref="paper-1827-art-4" text="custom">Art. 4</xref>, let us put also
+            <md>
+                <mrow>\frac{\partial^2 x}{\partial p^2} \amp = \alpha, \amp \frac{\partial^2 x}{\partial p \cdot \partial q} \amp = \alpha', \amp \frac{\partial^2 x}{\partial q^2} \amp = \alpha''</mrow>
+                <mrow>\frac{\partial^2 y}{\partial p^2} \amp = \beta, \amp \frac{\partial^2 y}{\partial p \cdot \partial q} \amp = \beta', \amp \frac{\partial^2 y}{\partial q^2} \amp = \beta''</mrow>
+                <mrow>\frac{\partial^2 z}{\partial p^2} \amp = \gamma, \amp \frac{\partial^2 z}{\partial p \cdot \partial q} \amp = \gamma', \amp \frac{\partial^2 z}{\partial q^2} \amp = \gamma''</mrow>
+            </md>
+            and let us put, for brevity,
+            <md>
+                <mrow>bc' - cb' \amp = A</mrow>
+                <mrow>ca' - ac' \amp = B</mrow>
+                <mrow>ab' - ba' \amp = C</mrow>
+            </md>
+            First we see that
+            <md>
+                <mrow>A\, dx + B\, dy + C\, dz = 0,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>dz = -\frac{A}{C}\, dx - \frac{B}{C}\, dy.</mrow>
+            </md>
+            <!-- page 17 (PDF 31) -->
+            Thus, inasmuch as <m>z</m> may be regarded as a function of <m>x, y</m>, we have
+            <md>
+                <mrow>\frac{\partial z}{\partial x} \amp = t = -\frac{A}{C}</mrow>
+                <mrow>\frac{\partial z}{\partial y} \amp = u = -\frac{B}{C}</mrow>
+            </md>
+            Then from the formulæ
+            <md>
+                <mrow>dx = a\, dp + a'\, dq, \quad dy = b\, dp + b'\, dq,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>C\, dp \amp = b'\, dx - a'\, dy</mrow>
+                <mrow>C\, dq \amp = -b\, dx + a\, dy</mrow>
+            </md>
+            Thence we obtain for the total differentials of <m>t, u</m>
+            <md>
+                <mrow>C^3\, dt \amp = \left(A \frac{\partial C}{\partial p} - C \frac{\partial A}{\partial p}\right) (b'\, dx - a'\, dy) + \left(C \frac{\partial A}{\partial q} - A \frac{\partial C}{\partial q}\right) (b\, dx - a\, dy)</mrow>
+                <mrow>C^3\, du \amp = \left(B \frac{\partial C}{\partial p} - C \frac{\partial B}{\partial p}\right) (b'\, dx - a'\, dy) + \left(C \frac{\partial B}{\partial q} - B \frac{\partial C}{\partial q}\right) (b\, dx - a\, dy)</mrow>
+            </md>
+            If now we substitute in these formulæ
+            <md>
+                <mrow>\frac{\partial A}{\partial p} \amp = c' \beta + b \gamma' - c \beta' - b' \gamma</mrow>
+                <mrow>\frac{\partial A}{\partial q} \amp = c' \beta' + b \gamma'' - c \beta'' - b' \gamma'</mrow>
+                <mrow>\frac{\partial B}{\partial p} \amp = a' \gamma + c \alpha' - a \gamma' - c' \alpha</mrow>
+                <mrow>\frac{\partial B}{\partial q} \amp = a' \gamma' + c \alpha'' - a \gamma'' - c' \alpha'</mrow>
+                <mrow>\frac{\partial C}{\partial p} \amp = b' \alpha + a \beta' - b \alpha' - a' \beta</mrow>
+                <mrow>\frac{\partial C}{\partial q} \amp = b' \alpha' + a \beta'' - b \alpha'' - a' \beta'</mrow>
+            </md>
+            and if we note that the values of the differentials <m>dt, du</m> thus obtained must be equal,
+            independently of the differentials <m>dx, dy</m>, to the quantities <m>T\, dx + U\, dy</m>, <m>U\, dx + V\, dy</m>
+            respectively, we shall find, after some sufficiently obvious transformations,
+            <md>
+                <mrow>C^3 T \amp = \alpha A b'^2 + \beta B b'^2 + \gamma C b'^2</mrow>
+                <mrow>\amp \quad - 2\alpha' A b b' - 2\beta' B b b' - 2\gamma' C b b'</mrow>
+                <mrow>\amp \quad + \alpha'' A b^2 + \beta'' B b^2 + \gamma'' C b^2</mrow>
+            </md>
+            <!-- page 18 (PDF 32) -->
+            <md>
+                <mrow>C^3 U \amp = -\alpha A a' b' - \beta B a' b' - \gamma C a' b'</mrow>
+                <mrow>\amp \quad + \alpha' A (ab' + ba') + \beta' B (ab' + ba') + \gamma' C (ab' + ba')</mrow>
+                <mrow>\amp \quad - \alpha'' A ab - \beta'' B ab - \gamma'' C ab</mrow>
+                <mrow>C^3 V \amp = \alpha A a'^2 + \beta B a'^2 + \gamma C a'^2</mrow>
+                <mrow>\amp \quad - 2\alpha' A a a' - 2\beta' B a a' - 2\gamma' C a a'</mrow>
+                <mrow>\amp \quad + \alpha'' A a^2 + \beta'' B a^2 + \gamma'' C a^2</mrow>
+            </md>
+            Hence, if we put, for the sake of brevity,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="paper-1827-eq-1" number="yes">A \alpha + B \beta + C \gamma \amp = D</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="paper-1827-eq-2" number="yes">A \alpha' + B \beta' + C \gamma' \amp = D'</mrow>
+                <!-- Original: (3) -->
+                <mrow xml:id="paper-1827-eq-3" number="yes">A \alpha'' + B \beta'' + C \gamma'' \amp = D''</mrow>
+            </md>
+            we shall have
+            <md>
+                <mrow>C^3 T \amp = D b'^2 - 2D' b b' + D'' b^2</mrow>
+                <mrow>C^3 U \amp = -D a' b' + D' (ab' + ba') - D'' ab</mrow>
+                <mrow>C^3 V \amp = D a'^2 - 2D' a a' + D'' a^2</mrow>
+            </md>
+            From this we find, after the reckoning has been carried out,
+            <md>
+                <mrow>C^6 (TV - U^2) = (DD'' - D'^2)(ab' - ba')^2 = (DD'' - D'^2)\, C^2</mrow>
+            </md>
+            and therefore the formula for the measure of curvature
+            <md>
+                <mrow>k = \frac{DD'' - D'^2}{(A^2 + B^2 + C^2)^2}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 11 -->
+    <section xml:id="paper-1827-art-11">
+        <title/>
+        <p>
+            By means of the formula just found we are going to establish another, which may
+            be counted among the most productive theorems in the theory of curved surfaces.
+            Let us introduce the following notation:
+            <md>
+                <mrow>a^2 + b^2 + c^2 \amp = E</mrow>
+                <mrow>aa' + bb' + cc' \amp = F</mrow>
+                <mrow>a'^2 + b'^2 + c'^2 \amp = G</mrow>
+                <!-- Original: (4) -->
+                <mrow xml:id="paper-1827-eq-4" number="yes">a \alpha + b \beta + c \gamma \amp = m</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="paper-1827-eq-5" number="yes">a \alpha' + b \beta' + c \gamma' \amp = m'</mrow>
+                <!-- Original: (6) -->
+                <mrow xml:id="paper-1827-eq-6" number="yes">a \alpha'' + b \beta'' + c \gamma'' \amp = m''</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="paper-1827-eq-7" number="yes">a' \alpha + b' \beta + c' \gamma \amp = n</mrow>
+                <!-- Original: (8) -->
+                <mrow xml:id="paper-1827-eq-8" number="yes">a' \alpha' + b' \beta' + c' \gamma' \amp = n'</mrow>
+                <!-- Original: (9) -->
+                <mrow xml:id="paper-1827-eq-9" number="yes">a' \alpha'' + b' \beta'' + c' \gamma'' \amp = n''</mrow>
+                <mrow>A^2 + B^2 + C^2 \amp = EG - F^2 = \Delta</mrow>
+            </md>
+            <!-- page 19 (PDF 33) -->
+            Let us eliminate from the equations <xref ref="paper-1827-eq-1" text="global"/>, <xref ref="paper-1827-eq-4" text="global"/>, <xref ref="paper-1827-eq-7" text="global"/><!-- printed "1, 4, 7" --> the quantities <m>\beta, \gamma</m>, which is done by
+            multiplying them by <m>bc' - cb'</m>, <m>b'C - c'B</m>, <m>cB - bC</m> respectively and adding. In this
+            way we obtain
+            <md>
+                <mrow>\bigl(A (bc' - cb') + a (b'C - c'B) + a' (cB - bC)\bigr)\, \alpha</mrow>
+                <mrow>= D (bc' - cb') + m (b'C - c'B) + n (cB - bC)</mrow>
+            </md>
+            an equation which is easily transformed into
+            <md>
+                <mrow>AD = \alpha \Delta + a (nF - mG) + a' (mF - nE)</mrow>
+            </md>
+            Likewise the elimination of <m>\alpha, \gamma</m> or <m>\alpha, \beta</m> from the same equations gives
+            <md>
+                <mrow>BD \amp = \beta \Delta + b (nF - mG) + b' (mF - nE)</mrow>
+                <mrow>CD \amp = \gamma \Delta + c (nF - mG) + c' (mF - nE)</mrow>
+            </md>
+            Multiplying these three equations by <m>\alpha'', \beta'', \gamma''</m> respectively and adding, we obtain
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="paper-1827-eq-10" number="yes">DD'' = (\alpha \alpha'' + \beta \beta'' + \gamma \gamma'') \Delta + m'' (nF - mG) + n'' (mF - nE)</mrow>
+            </md>
+            If we treat the equations <xref ref="paper-1827-eq-2" text="global"/>, <xref ref="paper-1827-eq-5" text="global"/>, <xref ref="paper-1827-eq-8" text="global"/><!-- printed "2, 5, 8" --> in the same way, we obtain
+            <md>
+                <mrow>AD' \amp = \alpha' \Delta + a (n'F - m'G) + a' (m'F - n'E)</mrow>
+                <mrow>BD' \amp = \beta' \Delta + b (n'F - m'G) + b' (m'F - n'E)</mrow>
+                <mrow>CD' \amp = \gamma' \Delta + c (n'F - m'G) + c' (m'F - n'E)</mrow>
+            </md>
+            and after these equations are multiplied by <m>\alpha', \beta', \gamma'</m> respectively, addition gives
+            <md>
+                <mrow>D'^2 = (\alpha'^2 + \beta'^2 + \gamma'^2) \Delta + m' (n'F - m'G) + n' (m'F - n'E)</mrow>
+            </md>
+            A combination of this equation with equation <xref ref="paper-1827-eq-10" text="global"/><!-- printed "(10)" --> gives
+            <md>
+                <mrow>DD'' - D'^2 \amp = (\alpha \alpha'' + \beta \beta'' + \gamma \gamma'' - \alpha'^2 - \beta'^2 - \gamma'^2) \Delta</mrow>
+                <mrow>\amp \quad + E (n'^2 - nn'') + F (nm'' - 2m'n' + mn'') + G (m'^2 - mm'')</mrow>
+            </md>
+            It is clear that we have
+            <md>
+                <mrow>\frac{\partial E}{\partial p} = 2m, \quad \frac{\partial E}{\partial q} = 2m', \quad \frac{\partial F}{\partial p} = m' + n, \quad \frac{\partial F}{\partial q} = m'' + n', \quad \frac{\partial G}{\partial p} = 2n', \quad \frac{\partial G}{\partial q} = 2n'',</mrow>
+            </md>
+            or
+            <md>
+                <mrow>m \amp = \tfrac{1}{2} \frac{\partial E}{\partial p}, \amp m' \amp = \tfrac{1}{2} \frac{\partial E}{\partial q}, \amp m'' \amp = \frac{\partial F}{\partial q} - \tfrac{1}{2} \frac{\partial G}{\partial p}</mrow>
+                <mrow>n \amp = \frac{\partial F}{\partial p} - \tfrac{1}{2} \frac{\partial E}{\partial q}, \amp n' \amp = \tfrac{1}{2} \frac{\partial G}{\partial p}, \amp n'' \amp = \tfrac{1}{2} \frac{\partial G}{\partial q}</mrow>
+            </md>
+            Moreover, it is easily shown that we shall have
+            <md>
+                <mrow>\alpha \alpha'' + \beta \beta'' + \gamma \gamma'' - \alpha'^2 - \beta'^2 - \gamma'^2 \amp = \frac{\partial n}{\partial q} - \frac{\partial n'}{\partial p} = \frac{\partial m''}{\partial p} - \frac{\partial m'}{\partial q}</mrow>
+                <mrow>\amp = -\tfrac{1}{2} \cdot \frac{\partial^2 E}{\partial q^2} + \frac{\partial^2 F}{\partial p \cdot \partial q} - \tfrac{1}{2} \cdot \frac{\partial^2 G}{\partial p^2}</mrow>
+            </md>
+            <!-- page 20 (PDF 34) -->
+            If we substitute these different expressions in the formula for the measure of curvature
+            derived at the end of the preceding article, we obtain the following formula, which
+            involves only the quantities <m>E</m>, <m>F</m>, <m>G</m> and their differential quotients of the first and
+            second orders:
+            <!-- A reader's pencil line crosses this display on PDF 34; it is not part of the print. -->
+            <md>
+                <mrow>4 (EG - F^2)^2 k \amp = E \left(\frac{\partial E}{\partial q} \cdot \frac{\partial G}{\partial q} - 2 \frac{\partial F}{\partial p} \cdot \frac{\partial G}{\partial q} + \left(\frac{\partial G}{\partial p}\right)^2\right)</mrow>
+                <mrow>\amp \quad + F \left(\frac{\partial E}{\partial p} \cdot \frac{\partial G}{\partial q} - \frac{\partial E}{\partial q} \cdot \frac{\partial G}{\partial p} - 2 \frac{\partial E}{\partial q} \cdot \frac{\partial F}{\partial q} + 4 \frac{\partial E}{\partial p} \cdot \frac{\partial F}{\partial q} - 2 \frac{\partial F}{\partial p} \cdot \frac{\partial G}{\partial p}\right)</mrow>
+                <mrow>\amp \quad + G \left(\frac{\partial E}{\partial p} \cdot \frac{\partial G}{\partial p} - 2 \frac{\partial E}{\partial p} \cdot \frac{\partial F}{\partial q} + \left(\frac{\partial E}{\partial q}\right)^2\right) - 2 (EG - F^2) \left(\frac{\partial^2 E}{\partial q^2} - 2 \frac{\partial^2 F}{\partial p \cdot \partial q} + \frac{\partial^2 G}{\partial p^2}\right)</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 12 -->
+    <section xml:id="paper-1827-art-12">
+        <title/>
+        <p>
+            Since we always have
+            <md>
+                <mrow>dx^2 + dy^2 + dz^2 = E\, dp^2 + 2F\, dp \cdot dq + G\, dq^2,</mrow>
+            </md>
+            it is clear that
+            <md>
+                <mrow>\sqrt{E\, dp^2 + 2F\, dp \cdot dq + G\, dq^2}</mrow>
+            </md>
+            is the general expression for the linear element on the curved surface. The analysis
+            developed in the preceding article thus shows us that for finding the measure of curvature
+            there is no need of finite formulæ, which express the coordinates <m>x, y, z</m> as
+            functions of the indeterminates <m>p, q</m>; but that the general expression for the magnitude
+            of any linear element is sufficient. Let us proceed to some applications of this very
+            important theorem.
+        </p>
+        <p>
+            Suppose that our surface can be developed upon another surface, curved or plane,
+            so that to each point of the former surface, determined by the coordinates <m>x, y, z</m>, will
+            correspond a definite point of the latter surface, whose coordinates are <m>x', y', z'</m>. Evidently
+            <m>x', y', z'</m> can also be regarded as functions of the indeterminates <m>p, q</m>, and therefore
+            for the element <m>\sqrt{dx'^2 + dy'^2 + dz'^2}</m> we shall have an expression of the form
+            <md>
+                <mrow>\sqrt{E'\, dp^2 + 2F'\, dp \cdot dq + G'\, dq^2}</mrow>
+            </md>
+            where <m>E', F', G'</m> also denote functions of <m>p, q</m>. But from the very notion of the <em>development</em>
+            of one surface upon another it is clear that the elements corresponding to one
+            another on the two surfaces are necessarily equal. Therefore we shall have identically
+            <md>
+                <mrow>E = E', \quad F = F', \quad G = G'.</mrow>
+            </md>
+            Thus the formula of the preceding article leads of itself to the remarkable
+        </p>
+        <!-- Original: unnumbered Theorem, Art. 12, page 20 -->
+        <theorem xml:id="paper-1827-theorem-art-12">
+            <statement>
+                <p>
+                    If a curved surface is developed upon any other surface whatever, the
+                    measure of curvature in each point remains unchanged.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 21 (PDF 35) -->
+        <p>
+            Also it is evident that <em>any finite part whatever of the curved surface will retain the
+            same integral curvature after development upon another surface.</em>
+        </p>
+        <p>
+            Surfaces developable upon a plane constitute the particular case to which geometers
+            have heretofore restricted their attention. Our theory shows at once that the
+            measure of curvature at every point of such surfaces is equal to zero. Consequently,
+            if the nature of these surfaces is defined according to the third method, we shall have
+            at every point
+            <md>
+                <mrow>\frac{\partial^2 z}{\partial x^2} \cdot \frac{\partial^2 z}{\partial y^2} - \left(\frac{\partial^2 z}{\partial x \cdot \partial y}\right)^2 = 0</mrow>
+            </md>
+            a criterion which, though indeed known a short time ago, has not, at least to our
+            knowledge, commonly been demonstrated with as much rigor as is desirable.
+        </p>
+    </section>
+
+    <!-- Original: Art. 13 -->
+    <section xml:id="paper-1827-art-13">
+        <title/>
+        <p>
+            What we have explained in the preceding article is connected with a particular
+            method of studying surfaces, a very worthy method which may be thoroughly developed
+            by geometers. When a surface is regarded, not as the boundary of a solid, but
+            as a flexible, though not extensible solid, one dimension of which is supposed to
+            vanish, then the properties of the surface depend in part upon the form to which we
+            can suppose it reduced, and in part are absolute and remain invariable, whatever may
+            be the form into which the surface is bent. To these latter properties, the study of
+            which opens to geometry a new and fertile field, belong the measure of curvature and
+            the integral curvature, in the sense which we have given to these expressions. To
+            these belong also the theory of shortest lines, and a great part of what we reserve to
+            be treated later. From this point of view, a plane surface and a surface developable
+            on a plane, <em>e. g.</em>, cylindrical surfaces, conical surfaces, etc., are to be regarded as essentially
+            identical; and the generic method of defining in a general manner the nature of
+            the surfaces thus considered is always based upon the formula
+            <md>
+                <mrow>\sqrt{E\, dp^2 + 2F\, dp \cdot dq + G\, dq^2},</mrow>
+            </md>
+            which connects the linear element with the two indeterminates <m>p, q</m>. But before following
+            this study further, we must introduce the principles of the theory of shortest
+            lines on a given curved surface.
+        </p>
+    </section>
+
+    <!-- Original: Art. 14 -->
+    <section xml:id="paper-1827-art-14">
+        <title/>
+        <p>
+            The nature of a curved line in space is generally given in such a way that the
+            coordinates <m>x, y, z</m> corresponding to the different points of it are given in the form of
+            functions of a single variable, which we shall call <m>w</m>. The length of such a line from
+            <!-- page 22 (PDF 36) -->
+            an arbitrary initial point to the point whose coordinates are <m>x, y, z</m>, is expressed by
+            the integral
+            <md>
+                <mrow>\int dw \cdot \sqrt{\left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2}</mrow>
+            </md>
+            If we suppose that the position of the line undergoes an infinitely small variation, so
+            that the coordinates of the different points receive the variations <m>\delta x, \delta y, \delta z</m>, the variation
+            of the whole length becomes
+            <md>
+                <mrow>\int \frac{dx \cdot d\delta x + dy \cdot d\delta y + dz \cdot d\delta z}{\sqrt{dx^2 + dy^2 + dz^2}}</mrow>
+            </md>
+            which expression we can change into the form
+            <md>
+                <mrow>\frac{dx \cdot \delta x + dy \cdot \delta y + dz \cdot \delta z}{\sqrt{dx^2 + dy^2 + dz^2}}</mrow>
+                <mrow>- \int \left(\delta x \cdot d \frac{dx}{\sqrt{dx^2 + dy^2 + dz^2}} + \delta y \cdot d \frac{dy}{\sqrt{dx^2 + dy^2 + dz^2}} + \delta z \cdot d \frac{dz}{\sqrt{dx^2 + dy^2 + dz^2}}\right)</mrow>
+            </md>
+            We know that, in case the line is to be the shortest between its end points, all that
+            stands under the integral sign must vanish. Since the line must lie on the given
+            surface, whose nature is defined by the equation
+            <md>
+                <mrow>P\, dx + Q\, dy + R\, dz = 0,</mrow>
+            </md>
+            the variations <m>\delta x, \delta y, \delta z</m> also must satisfy the equation
+            <md>
+                <mrow>P\, \delta x + Q\, \delta y + R\, \delta z = 0,</mrow>
+            </md>
+            and from this it follows at once, according to well-known rules, that the differentials
+            <md>
+                <mrow>d \frac{dx}{\sqrt{dx^2 + dy^2 + dz^2}}, \quad d \frac{dy}{\sqrt{dx^2 + dy^2 + dz^2}}, \quad d \frac{dz}{\sqrt{dx^2 + dy^2 + dz^2}}</mrow>
+            </md>
+            must be proportional to the quantities <m>P, Q, R</m> respectively. Let <m>dr</m> be the element
+            of the curved line; <m>\lambda</m> the point on the sphere representing the direction of this element;
+            <m>L</m> the point on the sphere representing the direction of the normal to the curved
+            surface; finally, let <m>\xi, \eta, \zeta</m> be the coordinates of the point <m>\lambda</m>, and <m>X, Y, Z</m> be those of
+            the point <m>L</m> with reference to the centre of the sphere. We shall then have
+            <md>
+                <mrow>dx = \xi\, dr, \quad dy = \eta\, dr, \quad dz = \zeta\, dr</mrow>
+            </md>
+            from which we see that the above differentials become <m>d\xi, d\eta, d\zeta</m>. And since the
+            quantities <m>P, Q, R</m> are proportional to <m>X, Y, Z</m>, the character of shortest lines is
+            expressed by the equations
+            <md>
+                <mrow>\frac{d\xi}{X} = \frac{d\eta}{Y} = \frac{d\zeta}{Z}</mrow>
+            </md>
+            <!-- page 23 (PDF 37) -->
+            Moreover, it is easily seen that
+            <md>
+                <mrow>\sqrt{d\xi^2 + d\eta^2 + d\zeta^2}</mrow>
+            </md>
+            is equal to the small arc on the sphere which measures the angle between the directions
+            of the tangents at the beginning and at the end of the element <m>dr</m>, and is thus
+            equal to <m>\frac{dr}{\rho}</m>, if <m>\rho</m> denotes the radius of curvature of the shortest line at this point.
+            Thus we shall have
+            <md>
+                <mrow>\rho\, d\xi = X\, dr, \quad \rho\, d\eta = Y\, dr, \quad \rho\, d\zeta = Z\, dr</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 15 -->
+    <section xml:id="paper-1827-art-15">
+        <title/>
+        <p>
+            Suppose that an infinite number of shortest lines go out from a given point <m>A</m>
+            on the curved surface, and suppose that we distinguish these lines from one another
+            by the angle that the first element of each of them makes with the first element of
+            one of them which we take for the first. Let <m>\phi</m> be that angle, or, more generally, a
+            function of that angle, and <m>r</m> the length of such a shortest line from the point <m>A</m> to
+            the point whose coordinates are <m>x, y, z</m>. Since to definite values of the variables <m>r, \phi</m>
+            there correspond definite points of the surface, the coordinates <m>x, y, z</m> can be regarded
+            as functions of <m>r, \phi</m>. We shall retain for the notation <m>\lambda, L, \xi, \eta, \zeta, X, Y, Z</m> the same
+            meaning as in the preceding article, this notation referring to any point whatever on
+            any one of the shortest lines.
+        </p>
+        <p>
+            All the shortest lines that are of the same length <m>r</m> will end on another line
+            whose length, measured from an arbitrary initial point, we shall denote by <m>v</m>. Thus <m>v</m>
+            can be regarded as a function of the indeterminates <m>r, \phi</m>, and if <m>\lambda'</m> denotes the point
+            on the sphere corresponding to the direction of the element <m>dv</m>, and also <m>\xi', \eta', \zeta'</m><!-- The page prints the prime of eta after its comma ("η,'"); read as eta prime. -->
+            denote the coordinates of this point with reference to the centre of the sphere, we
+            shall have
+            <md>
+                <mrow>\frac{\partial x}{\partial \phi} = \xi' \cdot \frac{\partial v}{\partial \phi}, \quad \frac{\partial y}{\partial \phi} = \eta' \cdot \frac{\partial v}{\partial \phi}, \quad \frac{\partial z}{\partial \phi} = \zeta' \cdot \frac{\partial v}{\partial \phi}</mrow>
+            </md>
+            From these equations and from the equations
+            <md>
+                <mrow>\frac{\partial x}{\partial r} = \xi, \quad \frac{\partial y}{\partial r} = \eta, \quad \frac{\partial z}{\partial r} = \zeta</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\frac{\partial x}{\partial r} \cdot \frac{\partial x}{\partial \phi} + \frac{\partial y}{\partial r} \cdot \frac{\partial y}{\partial \phi} + \frac{\partial z}{\partial r} \cdot \frac{\partial z}{\partial \phi} = (\xi \xi' + \eta \eta' + \zeta \zeta') \cdot \frac{\partial v}{\partial \phi} = \cos \lambda \lambda' \cdot \frac{\partial v}{\partial \phi}</mrow>
+            </md>
+            <!-- page 24 (PDF 38) -->
+            Let <m>S</m> denote the first member of this equation, which will also be a function of <m>r, \phi</m>.
+            Differentiation of <m>S</m> with respect to <m>r</m> gives
+            <md>
+                <mrow>\frac{\partial S}{\partial r} \amp = \frac{\partial^2 x}{\partial r^2} \cdot \frac{\partial x}{\partial \phi} + \frac{\partial^2 y}{\partial r^2} \cdot \frac{\partial y}{\partial \phi} + \frac{\partial^2 z}{\partial r^2} \cdot \frac{\partial z}{\partial \phi} + \tfrac{1}{2} \cdot \frac{\partial \left(\left(\frac{\partial x}{\partial r}\right)^2 + \left(\frac{\partial y}{\partial r}\right)^2 + \left(\frac{\partial z}{\partial r}\right)^2\right)}{\partial \phi}</mrow>
+                <mrow>\amp = \frac{\partial \xi}{\partial r} \cdot \frac{\partial x}{\partial \phi} + \frac{\partial \eta}{\partial r} \cdot \frac{\partial y}{\partial \phi} + \frac{\partial \zeta}{\partial r} \cdot \frac{\partial z}{\partial \phi} + \tfrac{1}{2} \cdot \frac{\partial (\xi^2 + \eta^2 + \zeta^2)}{\partial \phi}</mrow>
+            </md>
+            But
+            <md>
+                <mrow>\xi^2 + \eta^2 + \zeta^2 = 1,</mrow>
+            </md>
+            and therefore its differential is equal to zero; and by the preceding article we have,
+            if <m>\rho</m> denotes the radius of curvature of the line <m>r</m>,
+            <md>
+                <mrow>\frac{\partial \xi}{\partial r} = \frac{X}{\rho}, \quad \frac{\partial \eta}{\partial r} = \frac{Y}{\rho}, \quad \frac{\partial \zeta}{\partial r} = \frac{Z}{\rho}</mrow>
+            </md>
+            Thus we have
+            <md>
+                <mrow>\frac{\partial S}{\partial r} = \frac{1}{\rho} \cdot (X \xi' + Y \eta' + Z \zeta') \cdot \frac{\partial v}{\partial \phi} = \frac{1}{\rho} \cdot \cos L \lambda' \cdot \frac{\partial v}{\partial \phi} = 0</mrow>
+            </md>
+            since <m>\lambda'</m> evidently lies on the great circle whose pole is <m>L</m>. From this we see that
+            <m>S</m> is independent of <m>r</m>, and is, therefore, a function of <m>\phi</m> alone. But for <m>r = 0</m> we evidently
+            have <m>v = 0</m>, consequently <m>\frac{\partial v}{\partial \phi} = 0</m>, and <m>S = 0</m> independently of <m>\phi</m>. Thus, in general,
+            we have necessarily <m>S = 0</m>, and so <m>\cos \lambda \lambda' = 0</m>, <em>i. e.</em>, <m>\lambda \lambda' = 90^\circ</m>. From this follows the
+        </p>
+        <!-- Original: unnumbered Theorem, Art. 15, page 24 -->
+        <theorem xml:id="paper-1827-theorem-art-15">
+            <statement>
+                <p>
+                    If on a curved surface an infinite number of shortest lines of equal length
+                    be drawn from the same initial point, the lines joining their extremities will be normal to
+                    each of the lines.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We have thought it worth while to deduce this theorem from the fundamental
+            property of shortest lines; but the truth of the theorem can be made apparent without
+            any calculation by means of the following reasoning. Let <m>AB</m>, <m>AB'</m> be two
+            shortest lines of the same length including at <m>A</m> an infinitely small angle, and let us
+            suppose that one of the angles made by the element <m>BB'</m> with the lines <m>BA</m>, <m>B'A</m>
+            differs from a right angle by a finite quantity. Then, by the law of continuity, one
+            will be greater and the other less than a right angle. Suppose the angle at <m>B</m> is
+            equal to <m>90^\circ - \omega</m>, and take on the line <m>AB</m> a point <m>C</m>, such that
+            <md>
+                <mrow>BC = BB' \cdot \operatorname{cosec} \omega.</mrow>
+            </md>
+            Then, since the infinitely small triangle <m>BB'C</m> may be regarded as plane, we shall have
+            <md>
+                <mrow>CB' = BC \cdot \cos \omega,</mrow>
+            </md>
+            <!-- page 25 (PDF 39) -->
+            and consequently
+            <md>
+                <mrow>AC + CB' = AC + BC \cdot \cos \omega = AB - BC \cdot (1 - \cos \omega) = AB' - BC \cdot (1 - \cos \omega),</mrow>
+            </md>
+            <em>i. e.</em>, the path from <m>A</m> to <m>B'</m> through the point <m>C</m> is shorter than the shortest line,
+            <em>Q. E. A.</em>
+        </p>
+    </section>
+
+    <!-- Original: Art. 16 -->
+    <section xml:id="paper-1827-art-16">
+        <title/>
+        <p>
+            With the theorem of the preceding article we associate another, which we state
+            as follows:
+        </p>
+        <!-- Original: unnumbered Theorem, Art. 16, page 25 (an italic statement run into the paragraph, with no heading) -->
+        <theorem xml:id="paper-1827-theorem-art-16">
+            <statement>
+                <p>
+                    If on a curved surface we imagine any line whatever, from the different points
+                    of which are drawn at right angles and toward the same side an infinite number of shortest
+                    lines of the same length, the curve which joins their other extremities will cut each of the
+                    lines at right angles.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For the demonstration of this theorem no change need be made
+            in the preceding analysis, except that <m>\phi</m> must denote the length of the <em>given</em> curve
+            measured from an arbitrary point; or rather, a function of this length. Thus all of
+            the reasoning will hold here also, with this modification, that <m>S = 0</m> for <m>r = 0</m> is
+            now implied in the hypothesis itself. Moreover, this theorem is more general than
+            the preceding one, for we can regard it as including the first one if we take for the
+            given line the infinitely small circle described about the centre <m>A</m>. Finally, we may
+            say that here also geometric considerations may take the place of the analysis, which,
+            however, we shall not take the time to consider here, since they are sufficiently
+            obvious.
+        </p>
+    </section>
+
+    <!-- Original: Art. 17 -->
+    <section xml:id="paper-1827-art-17">
+        <title/>
+        <p>
+            We return to the formula
+            <md>
+                <mrow>\sqrt{E\, dp^2 + 2F\, dp \cdot dq + G\, dq^2},</mrow>
+            </md>
+            which expresses generally the magnitude of a linear element on the curved surface,
+            and investigate, first of all, the geometric meaning of the coefficients <m>E, F, G</m>. We
+            have already said in <xref ref="paper-1827-art-5" text="custom">Art. 5</xref> that two systems of lines may be supposed to lie on the
+            curved surface, <m>p</m> being variable, <m>q</m> constant along each of the lines of the one system;
+            and <m>q</m> variable, <m>p</m> constant along each of the lines of the other system. Any point
+            whatever on the surface can be regarded as the intersection of a line of the first
+            system with a line of the second; and then the element of the first line adjacent to
+            this point and corresponding to a variation <m>dp</m> will be equal to <m>\sqrt{E} \cdot dp</m>, and the
+            element of the second line corresponding to the variation <m>dq</m> will be equal to <m>\sqrt{G} \cdot dq</m>.
+            Finally, denoting by <m>\omega</m> the angle between these elements, it is easily seen that we
+            shall have
+            <md>
+                <!-- The radical is printed short, "√EG"; read as covering the product EG. -->
+                <mrow>\cos \omega = \frac{F}{\sqrt{EG}}.</mrow>
+            </md>
+            <!-- page 26 (PDF 40) -->
+            Furthermore, the area of the surface element in the form of a parallelogram between
+            the two lines of the first system, to which correspond <m>q, q + dq</m>, and the two lines of
+            the second system, to which correspond <m>p, p + dp</m>, will be
+            <md>
+                <mrow>\sqrt{EG - F^2}\, dp \cdot dq.</mrow>
+            </md>
+        </p>
+        <p>
+            Any line whatever on the curved surface belonging to neither of the two systems
+            is determined when <m>p</m> and <m>q</m> are supposed to be functions of a new variable, or
+            one of them is supposed to be a function of the other. Let <m>s</m> be the length of such
+            a curve, measured from an arbitrary initial point, and in either direction chosen as
+            positive. Let <m>\theta</m> denote the angle which the element
+            <md>
+                <mrow>ds = \sqrt{E\, dp^2 + 2F\, dp \cdot dq + G\, dq^2}</mrow>
+            </md>
+            makes with the line of the first system drawn through the initial point of the element,
+            and, in order that no ambiguity may arise, let us suppose that this angle is
+            measured from that branch of the first line on which the values of <m>p</m> increase, and is
+            taken as positive toward that side toward which the values of <m>q</m> increase. These conventions
+            being made, it is easily seen that
+            <md>
+                <mrow>\cos \theta \cdot ds \amp = \sqrt{E} \cdot dp + \sqrt{G} \cdot \cos \omega \cdot dq = \frac{E\, dp + F\, dq}{\sqrt{E}}</mrow>
+                <mrow>\sin \theta \cdot ds \amp = \sqrt{G} \cdot \sin \omega \cdot dq = \frac{\sqrt{EG - F^2} \cdot dq}{\sqrt{E}}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 18 -->
+    <section xml:id="paper-1827-art-18">
+        <title/>
+        <p>
+            We shall now investigate the condition that this line be a shortest line. Since
+            its length <m>s</m> is expressed by the integral
+            <md>
+                <mrow>s = \int \sqrt{E\, dp^2 + 2F\, dp \cdot dq + G\, dq^2}</mrow>
+            </md>
+            the condition for a minimum requires that the variation of this integral arising from
+            an infinitely small change in the position become equal to zero. The calculation, for
+            our purpose, is more simply made in this case, if we regard <m>p</m> as a function of <m>q</m>.
+            When this is done, if the variation is denoted by the characteristic <m>\delta</m>, we have
+            <md>
+                <mrow>\delta s \amp = \int \frac{\left(\frac{\partial E}{\partial p} \cdot dp^2 + 2 \frac{\partial F}{\partial p} \cdot dp \cdot dq + \frac{\partial G}{\partial p} \cdot dq^2\right) \delta p + (2E\, dp + 2F\, dq)\, d\delta p}{2\, ds}</mrow>
+                <mrow>\amp = \frac{E\, dp + F\, dq}{ds} \cdot \delta p</mrow>
+                <!-- page 27 (PDF 41) -->
+                <mrow>\amp \qquad + \int \delta p \left(\frac{\frac{\partial E}{\partial p} \cdot dp^2 + 2 \frac{\partial F}{\partial p} \cdot dp \cdot dq + \frac{\partial G}{\partial p} \cdot dq^2}{2\, ds} - d \cdot \frac{E\, dp + F\, dq}{ds}\right)</mrow>
+            </md>
+            and we know that what is included under the integral sign must vanish independently
+            of <m>\delta p</m>. Thus we have
+            <md>
+                <mrow>\frac{\partial E}{\partial p} \cdot dp^2 + 2 \frac{\partial F}{\partial p} \cdot dp \cdot dq + \frac{\partial G}{\partial p} \cdot dq^2 \amp = 2\, ds \cdot d \cdot \frac{E\, dp + F\, dq}{ds}</mrow>
+                <mrow>\amp = 2\, ds \cdot d \cdot \sqrt{E} \cdot \cos \theta</mrow>
+                <mrow>\amp = \frac{ds \cdot dE \cdot \cos \theta}{\sqrt{E}} - 2\, ds \cdot d\theta \cdot \sqrt{E} \cdot \sin \theta</mrow>
+                <mrow>\amp = \frac{(E\, dp + F\, dq)\, dE}{E} - \sqrt{EG - F^2} \cdot dp \cdot d\theta<!-- As printed: "- sqrt(EG - F^2) . dp . dtheta"; the line before and the line after give "- 2 sqrt(EG - F^2) . dq . dtheta". --></mrow>
+                <mrow>\amp = \left(\frac{E\, dp + F\, dq}{E}\right) \cdot \left(\frac{\partial E}{\partial p} \cdot dp + \frac{\partial E}{\partial q} \cdot dq\right) - 2 \sqrt{EG - F^2} \cdot dq \cdot d\theta</mrow>
+            </md>
+            This gives the following conditional equation for a shortest line:
+            <md>
+                <mrow>\sqrt{EG - F^2} \cdot d\theta \amp = \frac{1}{2} \cdot \frac{F}{E} \cdot \frac{\partial E}{\partial p} \cdot dp + \frac{1}{2} \cdot \frac{F}{E} \cdot \frac{\partial E}{\partial q} \cdot dq + \frac{1}{2} \cdot \frac{\partial E}{\partial q} \cdot dp</mrow>
+                <mrow>\amp \qquad - \frac{\partial F}{\partial p} \cdot dp - \frac{1}{2} \cdot \frac{\partial G}{\partial p} \cdot dq</mrow>
+            </md>
+            which can also be written
+            <md>
+                <mrow>\sqrt{EG - F^2} \cdot d\theta = \frac{1}{2} \cdot \frac{F}{E} \cdot dE + \frac{1}{2} \cdot \frac{\partial E}{\partial q} \cdot dp - \frac{\partial F}{\partial p} \cdot dp - \frac{1}{2} \cdot \frac{\partial G}{\partial p} \cdot dq</mrow>
+            </md>
+            From this equation, by means of the equation
+            <md>
+                <mrow>\cot \theta = \frac{E}{\sqrt{EG - F^2}} \cdot \frac{dp}{dq} + \frac{F}{\sqrt{EG - F^2}}</mrow>
+            </md>
+            it is also possible to eliminate the angle <m>\theta</m>, and to derive a differential equation of
+            the second order between <m>p</m> and <m>q</m>, which, however, would become more complicated
+            and less useful for applications than the preceding.
+        </p>
+    </section>
+
+    <!-- Original: Art. 19 -->
+    <section xml:id="paper-1827-art-19">
+        <title/>
+        <p>
+            The general formulæ, which we have derived in <xref ref="paper-1827-art-11" text="custom">Arts. 11</xref>, <xref ref="paper-1827-art-18" text="custom">18</xref> for the measure of
+            curvature and the variation in the direction of a shortest line, become much simpler
+            if the quantities <m>p, q</m> are so chosen that the lines of the first system cut everywhere
+            <!-- page 28 (PDF 42) -->
+            orthogonally the lines of the second system; <em>i. e.</em>, in such a way that we have generally
+            <m>\omega = 90^\circ</m>, or <m>F = 0</m>. Then the formula for the measure of curvature becomes
+            <md>
+                <mrow>4E^2 G^2 k = E \cdot \frac{\partial E}{\partial q} \cdot \frac{\partial G}{\partial q} + E \left(\frac{\partial G}{\partial p}\right)^2 + G \cdot \frac{\partial E}{\partial p} \cdot \frac{\partial G}{\partial p} + G \left(\frac{\partial E}{\partial q}\right)^2 - 2EG \left(\frac{\partial^2 E}{\partial q^2} + \frac{\partial^2 G}{\partial p^2}\right),</mrow>
+            </md>
+            and for the variation of the angle <m>\theta</m>
+            <md>
+                <!-- The radical is printed short, "√EG"; read as the root of EG (F = 0 in sqrt(EG - F^2)). -->
+                <mrow>\sqrt{EG} \cdot d\theta = \frac{1}{2} \cdot \frac{\partial E}{\partial q} \cdot dp - \frac{1}{2} \cdot \frac{\partial G}{\partial p} \cdot dq</mrow>
+            </md>
+        </p>
+        <p>
+            Among the various cases in which we have this condition of orthogonality, the
+            most important is that in which all the lines of one of the two systems, <em>e. g.</em>, the
+            first, are shortest lines. Here for a constant value of <m>q</m> the angle <m>\theta</m> becomes equal to
+            zero, and therefore the equation for the variation of <m>\theta</m> just given shows that we must
+            have <m>\frac{\partial E}{\partial q} = 0</m>, or that the coefficient <m>E</m> must be independent of <m>q</m>; <em>i. e.</em>, <m>E</m> must be
+            either a constant or a function of <m>p</m> alone. It will be simplest to take for <m>p</m>
+            the length of each line of the first system, which length, when all the lines of the
+            first system meet in a point, is to be measured from this point, or, if there is no
+            common intersection, from any line whatever of the second system. Having made
+            these conventions, it is evident that <m>p</m> and <m>q</m> denote now the same quantities that
+            were expressed in <xref ref="paper-1827-art-15" text="custom">Arts. 15</xref>, <xref ref="paper-1827-art-16" text="custom">16</xref> by <m>r</m> and <m>\phi</m>, and that <m>E = 1</m>. Thus the two preceding
+            formulæ become:
+            <md>
+                <mrow>4G^2 k \amp = \left(\frac{\partial G}{\partial p}\right)^2 - 2G \frac{\partial^2 G}{\partial p^2}</mrow>
+                <mrow>\sqrt{G} \cdot d\theta \amp = -\frac{1}{2} \cdot \frac{\partial G}{\partial p} \cdot dq</mrow>
+            </md>
+            or, setting <m>\sqrt{G} = m</m>,
+            <md>
+                <mrow>k = -\frac{1}{m} \cdot \frac{\partial^2 m}{\partial p^2}, \quad d\theta = -\frac{\partial m}{\partial p} \cdot dq</mrow>
+            </md>
+            Generally speaking, <m>m</m> will be a function of <m>p, q</m>, and <m>m\, dq</m> the expression for the element
+            of any line whatever of the second system. But in the particular case where
+            all the lines <m>p</m> go out from the same point, evidently we must have <m>m = 0</m> for <m>p = 0</m>.
+            Furthermore, in the case under discussion we will take for <m>q</m> the angle itself which
+            the first element of any line whatever of the first system makes with the element of
+            any one of the lines chosen arbitrarily. Then, since for an infinitely small value of
+            <m>p</m> the element of a line of the second system (which can be regarded as a circle
+            described with radius <m>p</m>) is equal to <m>p\, dq</m>, we shall have for an infinitely small value
+            of <m>p</m>, <m>m = p</m>, and consequently, for <m>p = 0</m>, <m>m = 0</m> at the same time, and <m>\frac{\partial m}{\partial p} = 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: Art. 20 -->
+    <section xml:id="paper-1827-art-20">
+        <title/>
+        <!-- page 29 (PDF 43) -->
+        <p>
+            We pause to investigate the case in which we suppose that <m>p</m> denotes in a general
+            manner the length of the shortest line drawn from a fixed point <m>A</m> to any other
+            point whatever of the surface, and <m>q</m> the angle that the first element of this line
+            makes with the first element of another given shortest line going out from <m>A</m>. Let
+            <m>B</m> be a definite point in the latter line, for which <m>q = 0</m>, and <m>C</m> another definite point
+            of the surface, at which we denote the value of <m>q</m> simply by <m>A</m>. Let us suppose the
+            points <m>B</m>, <m>C</m> joined by a shortest line, the parts of which, measured from <m>B</m>, we denote
+            in a general way, as in <xref ref="paper-1827-art-18" text="custom">Art. 18</xref>, by <m>s</m>; and, as in the same article, let us denote by <m>\theta</m>
+            the angle which any element <m>ds</m> makes with the element <m>dp</m>; finally, let us denote
+            by <m>\theta^\circ, \theta'</m> the values of the angle <m>\theta</m> at the points <m>B, C</m>. We have thus on the curved
+            surface a triangle formed by shortest lines. The angles of this triangle at <m>B</m> and <m>C</m>
+            we shall denote simply by the same letters, and <m>B</m> will be equal to <m>180^\circ - \theta</m><!-- As printed: "180° − θ" (no degree mark on the theta, PDF 43); θ° is meant, as in the display below. -->, <m>C</m> to <m>\theta'</m>
+            itself. But, since it is easily seen from our analysis that all the angles are supposed
+            to be expressed, not in degrees, but by numbers, in such a way that the angle <m>57^\circ 17' 45''</m>,
+            to which corresponds an arc equal to the radius, is taken for the unit, we must set
+            <md>
+                <mrow>\theta^\circ = \pi - B, \quad \theta' = C</mrow>
+            </md>
+            where <m>2\pi</m> denotes the circumference of the sphere. Let us now examine the integral
+            curvature of this triangle, which is equal to
+            <md>
+                <mrow>\int k\, d\sigma,</mrow>
+            </md>
+            <m>d\sigma</m> denoting a surface element of the triangle. Wherefore, since this element is expressed
+            by <m>m\, dp \cdot dq</m>, we must extend the integral
+            <md>
+                <mrow>\iint m\, dp \cdot dq<!-- As printed: the integrand is "m dp . dq"; with k dσ = k m dp . dq, "k m dp . dq" is meant. --></mrow>
+            </md>
+            over the whole surface of the triangle. Let us begin by integration with respect to
+            <m>p</m>, which, because
+            <md>
+                <mrow>k = -\frac{1}{m} \cdot \frac{\partial^2 m}{\partial p^2},</mrow>
+            </md>
+            gives
+            <md>
+                <mrow>dq \cdot \left(\text{const.} - \frac{\partial m}{\partial p}\right),</mrow>
+            </md>
+            for the integral curvature of the area lying between the lines of the first system, to
+            which correspond the values <m>q, q + dq</m> of the second indeterminate. Since this integral
+            <!-- page 30 (PDF 44) -->
+            curvature must vanish for <m>p = 0</m>, the constant introduced by integration must be
+            equal to the value of <m>\frac{\partial m}{\partial q}</m><!-- As printed: "∂m/∂q" (clear on PDF 44); ∂m/∂p is meant (Art. 19). --> for <m>p = 0</m>, <em>i. e.</em>, equal to unity. Thus we have
+            <md>
+                <mrow>dq \left(1 - \frac{\partial m}{\partial p}\right),</mrow>
+            </md>
+            where for <m>\frac{\partial m}{\partial p}</m> must be taken the value corresponding to the end of this area on the
+            line <m>CB</m>. But on this line we have, by the preceding article,
+            <md>
+                <mrow>\frac{\partial m}{\partial q} \cdot dq = -d\theta,<!-- As printed: "∂m/∂q" (clear on PDF 44); Art. 19 gives dθ = −(∂m/∂p) . dq. --></mrow>
+            </md>
+            whence our expression is changed into <m>dq + d\theta</m>. Now by a second integration, taken
+            from <m>q = 0</m> to <m>q = A</m>, we obtain for the integral curvature
+            <md>
+                <mrow>A + \theta' - \theta^\circ,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>A + B + C - \pi.</mrow>
+            </md>
+        </p>
+        <p>
+            The integral curvature is equal to the area of that part of the sphere which corresponds
+            to the triangle, taken with the positive or negative sign according as the
+            curved surface on which the triangle lies is concavo-concave or concavo-convex. For
+            unit area will be taken the square whose side is equal to unity (the radius of the
+            sphere), and then the whole surface of the sphere becomes equal to <m>4\pi</m>. Thus the
+            part of the surface of the sphere corresponding to the triangle is to the whole surface
+            of the sphere as <m>\pm (A + B + C - \pi)</m> is to <m>4\pi</m>. This theorem, which, if we mistake
+            not, ought to be counted among the most elegant in the theory of curved surfaces,
+            may also be stated as follows:
+        </p>
+        <!-- Original: unnumbered Theorem, Art. 20, page 30 (an italic statement with no heading) -->
+        <theorem xml:id="paper-1827-theorem-art-20">
+            <statement>
+                <p>
+                    The excess over <m>180^\circ</m> of the sum of the angles of a triangle formed by shortest lines
+                    on a concavo-concave curved surface, or the deficit from <m>180^\circ</m> of the sum of the angles of
+                    a triangle formed by shortest lines on a concavo-convex curved surface, is measured by the
+                    area of the part of the sphere which corresponds, through the directions of the normals, to
+                    that triangle, if the whole surface of the sphere is set equal to 720 degrees.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            More generally, in any polygon whatever of <m>n</m> sides, each formed by a shortest
+            line, the excess of the sum of the angles over <m>(2n - 4)</m> right angles, or the deficit from
+            <m>(2n - 4)</m> right angles (according to the nature of the curved surface), is equal to the
+            area of the corresponding polygon on the sphere, if the whole surface of the sphere is
+            set equal to 720 degrees. This follows at once from the preceding theorem by dividing
+            the polygon into triangles.
+        </p>
+    </section>
+
+    <!-- Original: Art. 21 -->
+    <section xml:id="paper-1827-art-21">
+        <title/>
+        <!-- page 31 (PDF 45) -->
+        <p>
+            Let us again give to the symbols <m>p, q, E, F, G, \omega</m> the general meanings which
+            were given to them above, and let us further suppose that the nature of the curved
+            surface is defined in a similar way by two other variables, <m>p', q'</m>, in which case the
+            general linear element is expressed by
+            <md>
+                <mrow>\sqrt{E'\, dp'^2 + 2F'\, dp' \cdot dq' + G'\, dq'^2}</mrow>
+            </md>
+            Thus to any point whatever lying on the surface and defined by definite values of
+            the variables <m>p, q</m> will correspond definite values of the variables <m>p', q'</m>, which will
+            therefore be functions of <m>p, q</m>. Let us suppose we obtain by differentiating them
+            <md>
+                <mrow>dp' \amp = \alpha\, dp + \beta\, dq</mrow>
+                <mrow>dq' \amp = \gamma\, dp + \delta\, dq</mrow>
+            </md>
+            We shall now investigate the geometric meaning of the coefficients <m>\alpha, \beta, \gamma, \delta</m>.
+        </p>
+        <p>
+            Now <em>four</em> systems of lines may thus be supposed to lie upon the curved surface,
+            for which <m>p, q, p', q'</m> respectively are constants. If through the definite point to
+            which correspond the values <m>p, q, p', q'</m> of the variables we suppose the four lines
+            belonging to these different systems to be drawn, the elements of these lines, corresponding
+            to the positive increments <m>dp, dq, dp', dq'</m>, will be
+            <md>
+                <mrow>\sqrt{E} \cdot dp, \quad \sqrt{G} \cdot dq, \quad \sqrt{E'} \cdot dp', \quad \sqrt{G'} \cdot dq'.</mrow>
+            </md>
+            The angles which the directions of these elements make with an arbitrary fixed direction
+            we shall denote by <m>M, N, M', N'</m>, measuring them in the sense in which the
+            second is placed with respect to the first, so that <m>\sin (N - M)</m> is positive. Let us
+            suppose (which is permissible) that the fourth is placed in the same sense with respect
+            to the third, so that <m>\sin (N' - M')</m> also is positive. Having made these conventions,
+            if we consider another point at an infinitely small distance from the first point, and
+            to which correspond the values <m>p + dp, q + dq, p' + dp', q' + dq'</m> of the variables, we
+            see without much difficulty that we shall have generally, <em>i. e.</em>, independently of the
+            values of the increments <m>dp, dq, dp', dq'</m>,
+            <md>
+                <mrow>\sqrt{E} \cdot dp \cdot \sin M + \sqrt{G} \cdot dq \cdot \sin N = \sqrt{E'} \cdot dp' \cdot \sin M' + \sqrt{G'} \cdot dq' \cdot \sin N'</mrow>
+            </md>
+            since each of these expressions is merely the distance of the new point from the line
+            from which the angles of the directions begin. But we have, by the notation introduced
+            above,
+            <md>
+                <mrow>N - M = \omega.</mrow>
+            </md>
+            In like manner we set
+            <md>
+                <mrow>N' - M' = \omega',</mrow>
+            </md>
+            <!-- page 32 (PDF 46) -->
+            and also
+            <md>
+                <mrow>N - M' = \psi.</mrow>
+            </md>
+            Then the equation just found can be thrown into the following form:
+            <md>
+                <mrow>\amp \sqrt{E} \cdot dp \cdot \sin (M' - \omega + \psi) + \sqrt{G} \cdot dq \cdot \sin (M' + \psi)</mrow>
+                <mrow>\amp \qquad = \sqrt{E'} \cdot dp' \cdot \sin M' + \sqrt{G'} \cdot dq' \cdot \sin (M' + \omega')</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\amp \sqrt{E} \cdot dp \cdot \sin (N' - \omega - \omega' + \psi) + \sqrt{G} \cdot dq \cdot \sin (N' - \omega' + \psi)</mrow>
+                <mrow>\amp \qquad = \sqrt{E'} \cdot dp' \cdot \sin (N' - \omega') + \sqrt{G'} \cdot dq' \cdot \sin N'</mrow>
+            </md>
+            And since the equation evidently must be independent of the initial direction, this
+            direction can be chosen arbitrarily. Then, setting in the second formula <m>N' = 0</m>, or in
+            the first <m>M' = 0</m>, we obtain the following equations:
+            <md>
+                <mrow>\sqrt{E'} \cdot \sin \omega' \cdot dp' \amp = \sqrt{E} \cdot \sin (\omega + \omega' - \psi) \cdot dp + \sqrt{G} \cdot \sin (\omega' - \psi) \cdot dq</mrow>
+                <mrow>\sqrt{G'} \cdot \sin \omega' \cdot dq' \amp = \sqrt{E} \cdot \sin (\psi - \omega) \cdot dp + \sqrt{G} \cdot \sin \psi \cdot dq</mrow>
+            </md>
+            and these equations, since they must be identical with
+            <md>
+                <mrow>dp' \amp = \alpha\, dp + \beta\, dq</mrow>
+                <mrow>dq' \amp = \gamma\, dp + \delta\, dq</mrow>
+            </md>
+            determine the coefficients <m>\alpha, \beta, \gamma, \delta</m>. We shall have
+            <md>
+                <mrow>\alpha \amp = \sqrt{\frac{E}{E'}} \cdot \frac{\sin (\omega + \omega' - \psi)}{\sin \omega'}, \amp \beta \amp = \sqrt{\frac{G}{E'}} \cdot \frac{\sin (\omega' - \psi)}{\sin \omega'}</mrow>
+                <mrow>\gamma \amp = \sqrt{\frac{E}{G'}} \cdot \frac{\sin (\psi - \omega)}{\sin \omega'}, \amp \delta \amp = \sqrt{\frac{G}{G'}} \cdot \frac{\sin \psi}{\sin \omega'}</mrow>
+            </md>
+            These four equations, taken in connection with the equations
+            <md>
+                <!-- The radicals over EG and E'G' are printed short; read as covering the product. -->
+                <mrow>\cos \omega \amp = \frac{F}{\sqrt{EG}}, \amp \cos \omega' \amp = \frac{F'}{\sqrt{E'G'}},</mrow>
+                <mrow>\sin \omega \amp = \sqrt{\frac{EG - F^2}{EG}}, \amp \sin \omega' \amp = \sqrt{\frac{E'G' - F'^2}{E'G'}},</mrow>
+            </md>
+            may be written
+            <md>
+                <!-- The radicals over EG', GG', EE', GE' are printed short; read as covering the product. -->
+                <mrow>\alpha \sqrt{E'G' - F'^2} \amp = \sqrt{EG'} \cdot \sin (\omega + \omega' - \psi)</mrow>
+                <mrow>\beta \sqrt{E'G' - F'^2} \amp = \sqrt{GG'} \cdot \sin (\omega' - \psi)</mrow>
+                <mrow>\gamma \sqrt{E'G' - F'^2} \amp = \sqrt{EE'} \cdot \sin (\psi - \omega)</mrow>
+                <mrow>\delta \sqrt{E'G' - F'^2} \amp = \sqrt{GE'} \cdot \sin \psi</mrow>
+            </md>
+        </p>
+        <p>
+            Since by the substitutions
+            <md>
+                <mrow>dp' \amp = \alpha\, dp + \beta\, dq,</mrow>
+                <mrow>dq' \amp = \gamma\, dp + \delta\, dq</mrow>
+            </md>
+            <!-- page 33 (PDF 47) -->
+            the trinomial
+            <md>
+                <mrow>E'\, dp'^2 + 2F'\, dp' \cdot dq' + G'\, dq'^2</mrow>
+            </md>
+            is transformed into
+            <md>
+                <mrow>E\, dp^2 + 2F\, dp \cdot dq + G\, dq^2,</mrow>
+            </md>
+            we easily obtain
+            <md>
+                <mrow>EG - F^2 = (E'G' - F'^2)(\alpha \delta - \beta \gamma)^2</mrow>
+            </md>
+            and since, <em>vice versa,</em> the latter trinomial must be transformed into the former by the
+            substitution
+            <md>
+                <mrow>(\alpha \delta - \beta \gamma)\, dp = \delta\, dp' - \beta\, dq', \quad (\alpha \delta - \beta \gamma)\, dq = -\gamma\, dp' + \alpha\, dq',</mrow>
+            </md>
+            we find
+            <md>
+                <mrow>E \delta^2 - 2F \gamma \delta + G \gamma^2 \amp = \frac{EG - F^2}{E'G' - F'^2} \cdot E'</mrow>
+                <mrow>-E \beta \delta + F (\alpha \delta + \beta \gamma) - G \alpha \gamma \amp = \frac{EG - F^2}{E'G' - F'^2} \cdot F'</mrow>
+                <mrow>E \beta^2 - 2F \alpha \beta + G \alpha^2 \amp = \frac{EG - F^2}{E'G' - F'^2} \cdot G'</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 22 -->
+    <section xml:id="paper-1827-art-22">
+        <title/>
+        <p>
+            From the general discussion of the preceding article we proceed to the very
+            extended application in which, while keeping for <m>p, q</m> their most general meaning, we
+            take for <m>p', q'</m> the quantities denoted in <xref ref="paper-1827-art-15" text="custom">Art. 15</xref> by <m>r, \phi</m>. We shall use <m>r, \phi</m> here
+            also in such a way that, for any point whatever on the surface, <m>r</m> will be the shortest
+            distance from a fixed point, and <m>\phi</m> the angle at this point between the first element
+            of <m>r</m> and a fixed direction. We have thus
+            <md>
+                <mrow>E' = 1, \quad F' = 0, \quad \omega' = 90^\circ.</mrow>
+            </md>
+            Let us set also
+            <md>
+                <mrow>\sqrt{G'} = m,</mrow>
+            </md>
+            so that any linear element whatever becomes equal to
+            <md>
+                <mrow>\sqrt{dr^2 + m^2\, d\phi^2}.</mrow>
+            </md>
+            Consequently, the four equations deduced in the preceding article for <m>\alpha, \beta, \gamma, \delta</m> give
+            <md>
+                <!-- Original: (1), Art. 22 (the numbering of displays starts again in this article) -->
+                <mrow xml:id="paper-1827-art22-eq-1" number="yes">\sqrt{E} \cdot \cos (\omega - \psi) \amp = \frac{\partial r}{\partial p}</mrow>
+                <!-- Original: (2), Art. 22 -->
+                <mrow xml:id="paper-1827-art22-eq-2" number="yes">\sqrt{G} \cdot \cos \psi \amp = \frac{\partial r}{\partial q}</mrow>
+                <!-- page 34 (PDF 48) -->
+                <!-- Original: (3), Art. 22 -->
+                <mrow xml:id="paper-1827-art22-eq-3" number="yes">\sqrt{E} \cdot \sin (\psi - \omega) \amp = m \cdot \frac{\partial \phi}{\partial p}</mrow>
+                <!-- Original: (4), Art. 22 -->
+                <mrow xml:id="paper-1827-art22-eq-4" number="yes">\sqrt{G} \cdot \sin \psi \amp = m \cdot \frac{\partial \phi}{\partial q}</mrow>
+            </md>
+            But the last and the next to the last equations of the preceding article give
+            <md>
+                <!-- Original: (5), Art. 22 -->
+                <mrow xml:id="paper-1827-art22-eq-5" number="yes">EG - F^2 \amp = E \left(\frac{\partial r}{\partial q}\right)^2 - 2F \cdot \frac{\partial r}{\partial p} \cdot \frac{\partial r}{\partial q} + G \left(\frac{\partial r}{\partial p}\right)^2</mrow>
+                <!-- Original: (6), Art. 22. The last ∂ of the line is broken in the print (it looks like a c). -->
+                <mrow xml:id="paper-1827-art22-eq-6" number="yes">\left(E \cdot \frac{\partial r}{\partial q} - F \cdot \frac{\partial r}{\partial p}\right) \cdot \frac{\partial \phi}{\partial q} \amp = \left(F \cdot \frac{\partial r}{\partial q} - G \cdot \frac{\partial r}{\partial p}\right) \cdot \frac{\partial \phi}{\partial p}</mrow>
+            </md>
+        </p>
+        <p>
+            From these equations must be determined the quantities <m>r, \phi, \psi</m> and (if need be)
+            <m>m</m>, as functions of <m>p</m> and <m>q</m>. Indeed, integration of equation <xref ref="paper-1827-art22-eq-5" text="global"/><!-- printed "(5)" --> will give <m>r</m>; <m>r</m> being
+            found, integration of equation <xref ref="paper-1827-art22-eq-6" text="global"/><!-- printed "(6)" --> will give <m>\phi</m>; and one or other of equations <xref ref="paper-1827-art22-eq-1" text="global"/>, <xref ref="paper-1827-art22-eq-2" text="global"/><!-- printed "(1), (2)" -->
+            will give <m>\psi</m> itself. Finally, <m>m</m> is obtained from one or other of equations <xref ref="paper-1827-art22-eq-3" text="global"/>, <xref ref="paper-1827-art22-eq-4" text="global"/><!-- printed "(3), (4)" -->.
+        </p>
+        <p>
+            The general integration of equations <xref ref="paper-1827-art22-eq-5" text="global"/>, <xref ref="paper-1827-art22-eq-6" text="global"/><!-- printed "(5), (6)" --> must necessarily introduce two arbitrary
+            functions. We shall easily understand what their meaning is, if we remember
+            that these equations are not limited to the case we are here considering, but are
+            equally valid if <m>r</m> and <m>\phi</m> are taken in the more general sense of <xref ref="paper-1827-art-16" text="custom">Art. 16</xref>, so that <m>r</m> is
+            the length of the shortest line drawn normal to a fixed but arbitrary line, and <m>\phi</m> is
+            an arbitrary function of the length of that part of the fixed line which is intercepted
+            between any shortest line and an arbitrary fixed point. The general solution must
+            embrace all this in a general way, and the arbitrary functions must go over into
+            definite functions only when the arbitrary line and the arbitrary functions of its
+            parts, which <m>\phi</m> must represent, are themselves defined. In our case an infinitely
+            small circle may be taken, having its centre at the point from which the distances <m>r</m>
+            are measured, and <m>\phi</m> will denote the parts themselves of this circle, divided by the
+            radius. Whence it is easily seen that the equations <xref ref="paper-1827-art22-eq-5" text="global"/>, <xref ref="paper-1827-art22-eq-6" text="global"/><!-- printed "(5), (6)" --> are quite sufficient for
+            our case, provided that the functions which they leave undefined satisfy the condition
+            which <m>r</m> and <m>\phi</m> satisfy for the initial point and for points at an infinitely small
+            distance from this point.
+        </p>
+        <p>
+            Moreover, in regard to the integration itself of the equations <xref ref="paper-1827-art22-eq-5" text="global"/>, <xref ref="paper-1827-art22-eq-6" text="global"/><!-- printed "(5), (6)" -->, we know
+            that it can be reduced to the integration of ordinary differential equations, which, however,
+            often happen to be so complicated that there is little to be gained by the reduction.
+            On the contrary, the development in series, which are abundantly sufficient for
+            practical requirements, when only a finite portion of the surface is under consideration,
+            presents no difficulty; and the formulæ thus derived open a fruitful source for
+            <!-- page 35 (PDF 49) -->
+            the solution of many important problems. But here we shall develop only a single
+            example in order to show the nature of the method.
+        </p>
+    </section>
+
+    <!-- Original: Art. 23 -->
+    <section xml:id="paper-1827-art-23">
+        <title/>
+        <p>
+            We shall now consider the case where all the lines for which <m>p</m> is constant are
+            shortest lines cutting orthogonally the line for which <m>\phi = 0</m>, which line we can regard
+            as the axis of abscissas. Let <m>A</m> be the point for which <m>r = 0</m>, <m>D</m> any point whatever
+            on the axis of abscissas, <m>AD = p</m>, <m>B</m> any point whatever on the shortest line normal
+            to <m>AD</m> at <m>D</m>, and <m>BD = q</m>, so that <m>p</m> can be regarded as the abscissa, <m>q</m> the ordinate
+            of the point <m>B</m>. The abscissas we assume positive on the branch of the axis of
+            abscissas to which <m>\phi = 0</m> corresponds, while we always regard <m>r</m> as positive. We take
+            the ordinates positive in the region in which <m>\phi</m> is measured between 0 and <m>180^\circ</m>.
+        </p>
+        <p>
+            By the theorem of <xref ref="paper-1827-art-16" text="custom">Art. 16</xref> we shall have
+            <md>
+                <mrow>\omega = 90^\circ, \quad F = 0, \quad G = 1,</mrow>
+            </md>
+            and we shall set also
+            <md>
+                <mrow>\sqrt{E} = n.</mrow>
+            </md>
+            Thus <m>n</m> will be a function of <m>p, q</m>, such that for <m>q = 0</m> it must become equal to unity.
+            The application of the formula of <xref ref="paper-1827-art-18" text="custom">Art. 18</xref> to our case shows that on any shortest
+            line <em>whatever</em> we must have
+            <md>
+                <mrow>d\theta = \frac{\partial n}{\partial q} \cdot dp,</mrow>
+            </md>
+            where <m>\theta</m> denotes the angle between the element of this line and the element of the
+            line for which <m>q</m> is constant. Now since the axis of abscissas is itself a shortest line,
+            and since, for it, we have everywhere <m>\theta = 0</m>, we see that for <m>q = 0</m> we must have
+            everywhere
+            <md>
+                <mrow>\frac{\partial n}{\partial q} = 0.</mrow>
+            </md>
+            Therefore we conclude that, if <m>n</m> is developed into a series in ascending powers of <m>q</m>,
+            this series must have the following form:
+            <md>
+                <mrow>n = 1 + f q^2 + g q^3 + h q^4 + \text{etc.}</mrow>
+            </md>
+            where <m>f, g, h</m>, etc., will be functions of <m>p</m>, and we set
+            <md>
+                <mrow>f \amp = f^\circ + f' p + f'' p^2 + \text{etc.}</mrow>
+                <mrow>g \amp = g^\circ + g' p + g'' p^2 + \text{etc.}</mrow>
+                <mrow>h \amp = h^\circ + h' p + h'' p^2 + \text{etc.}</mrow>
+            </md>
+            <!-- page 36 (PDF 50) -->
+            or
+            <md>
+                <mrow>n \amp = 1 + f^\circ q^2 + f' p q^2 + f'' p^2 q^2 + \text{etc.}</mrow>
+                <mrow>\amp \qquad\quad + g^\circ q^3 + g' p q^3 + \text{etc.}</mrow>
+                <mrow>\amp \qquad\qquad\quad + h^\circ q^4 + \text{etc. etc.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 24 -->
+    <section xml:id="paper-1827-art-24">
+        <title/>
+        <p>
+            The equations of <xref ref="paper-1827-art-22" text="custom">Art. 22</xref> give, in our case,
+            <md>
+                <mrow>n \sin \psi = \frac{\partial r}{\partial p}, \quad \cos \psi = \frac{\partial r}{\partial q}, \quad -n \cos \psi = m \cdot \frac{\partial \phi}{\partial p}, \quad \sin \psi = m \cdot \frac{\partial \phi}{\partial q},</mrow>
+                <mrow>n^2 = n^2 \left(\frac{\partial r}{\partial q}\right)^2 + \left(\frac{\partial r}{\partial p}\right)^2, \quad n^2 \cdot \frac{\partial r}{\partial q} \cdot \frac{\partial \phi}{\partial q} + \frac{\partial r}{\partial p} \cdot \frac{\partial \phi}{\partial p} = 0</mrow>
+            </md>
+            By the aid of these equations, the fifth and sixth of which are contained in the others,
+            series can be developed for <m>r, \phi, \psi, m</m>, or for any functions whatever of these quantities.
+            We are going to establish here those series that are especially worthy of
+            attention.
+        </p>
+        <p>
+            Since for infinitely small values of <m>p, q</m> we must have
+            <md>
+                <mrow>r^2 = p^2 + q^2,</mrow>
+            </md>
+            the series for <m>r^2</m> will begin with the terms <m>p^2 + q^2</m>. We obtain the terms of higher
+            order by the method of undetermined coefficients,<!-- Original: footnote * --><fn xml:id="paper-1827-fn-1">We have thought it useless to give the calculation here, which can be somewhat abridged by certain artifices.</fn> by means of the equation
+            <md>
+                <mrow>\left(\frac{1}{n} \cdot \frac{\partial (r^2)}{\partial p}\right)^2 + \left(\frac{\partial (r^2)}{\partial q}\right)^2 = 4r^2</mrow>
+            </md>
+            Thus we have
+            <md>
+                <!-- Original: [1] (printed at the left) -->
+                <mrow xml:id="paper-1827-formula-1" number="yes">r^2 \amp = p^2 + \tfrac{2}{3} f^\circ p^2 q^2 + \tfrac{1}{2} f' p^3 q^2 + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q^2 \quad \text{etc.}</mrow>
+                <mrow>\amp \quad + q^2 \qquad\quad + \tfrac{1}{2} g^\circ p^2 q^3 + \tfrac{2}{5} g' p^3 q^3</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p^2 q^4</mrow>
+            </md>
+            Then we have, from the formula
+            <md>
+                <mrow>r \sin \psi = \frac{1}{2n} \cdot \frac{\partial (r^2)}{\partial p},</mrow>
+            </md>
+            <md>
+                <!-- Original: [2] -->
+                <mrow xml:id="paper-1827-formula-2" number="yes">r \sin \psi \amp = p - \tfrac{1}{3} f^\circ p q^2 - \tfrac{1}{4} f' p^2 q^2 - \left(\tfrac{1}{5} f'' + \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 \quad \text{etc.}</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{2} g^\circ p q^3 - \tfrac{2}{5} g' p^2 q^3</mrow>
+                <mrow>\amp \qquad\qquad - \left(\tfrac{3}{5} h^\circ - \tfrac{8}{45} f^{\circ 2}\right) p q^4</mrow>
+            </md>
+            <!-- page 37 (PDF 51) -->
+            and from the formula
+            <md>
+                <mrow>r \cos \psi = \tfrac{1}{2} \frac{\partial (r^2)}{\partial q}</mrow>
+            </md>
+            <md>
+                <!-- Original: [3] -->
+                <mrow xml:id="paper-1827-formula-3" number="yes">r \cos \psi \amp = q + \tfrac{2}{3} f^\circ p^2 q + \tfrac{1}{2} f' p^3 q + \left(\tfrac{2}{5} f'' - \tfrac{4}{45} f^{\circ 2}\right) p^4 q \quad \text{etc.}</mrow>
+                <mrow>\amp \qquad + \tfrac{3}{4} g^\circ p^2 q^2 + \tfrac{3}{5} g' p^3 q^2</mrow>
+                <mrow>\amp \qquad\qquad + \left(\tfrac{4}{5} h^\circ - \tfrac{14}{45} f^{\circ 2}\right) p^2 q^3</mrow>
+            </md>
+            These formulæ give the angle <m>\psi</m>. In like manner, for the calculation of the angle <m>\phi</m>,
+            series for <m>r \cos \phi</m> and <m>r \sin \phi</m> are very elegantly developed by means of the partial
+            differential equations
+            <md>
+                <mrow>\frac{\partial \cdot r \cos \phi}{\partial p} \amp = n \cos \phi \cdot \sin \psi - r \sin \phi \cdot \frac{\partial \phi}{\partial p}</mrow>
+                <mrow>\frac{\partial \cdot r \cos \phi}{\partial q} \amp = \cos \phi \cdot \cos \psi - r \sin \phi \cdot \frac{\partial \phi}{\partial q}</mrow>
+                <mrow>\frac{\partial \cdot r \sin \phi}{\partial p} \amp = n \sin \phi \cdot \sin \psi + r \cos \phi \cdot \frac{\partial \phi}{\partial p}</mrow>
+                <mrow>\frac{\partial \cdot r \sin \phi}{\partial q} \amp = \sin \phi \cdot \cos \psi + r \cos \phi \cdot \frac{\partial \phi}{\partial q}</mrow>
+                <mrow>n \cos \psi \cdot \frac{\partial \phi}{\partial q} + \sin \psi \cdot \frac{\partial \phi}{\partial p} \amp = 0</mrow>
+            </md>
+            A combination of these equations gives
+            <md>
+                <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial \cdot r \cos \phi}{\partial p} + r \cos \psi \cdot \frac{\partial \cdot r \cos \phi}{\partial q} \amp = r \cos \phi</mrow>
+                <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial \cdot r \sin \phi}{\partial p} + r \cos \psi \cdot \frac{\partial \cdot r \sin \phi}{\partial q} \amp = r \sin \phi</mrow>
+            </md>
+            From these two equations series for <m>r \cos \phi</m>, <m>r \sin \phi</m> are easily developed, whose first
+            terms must evidently be <m>p, q</m> respectively. The series are
+            <md>
+                <!-- Original: [4] -->
+                <mrow xml:id="paper-1827-formula-4" number="yes">r \cos \phi \amp = p + \tfrac{2}{3} f^\circ p q^2 + \tfrac{5}{12} f' p^2 q^2 + \left(\tfrac{3}{10} f'' - \tfrac{8}{45} f^{\circ 2}\right) p^3 q^2 \quad \text{etc.}</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{2} g^\circ p q^3 + \tfrac{7}{20} g' p^2 q^3</mrow>
+                <mrow>\amp \qquad\qquad + \left(\tfrac{2}{5} h^\circ - \tfrac{7}{45} f^{\circ 2}\right) p q^4</mrow>
+            </md>
+            <md>
+                <!-- Original: [5] -->
+                <mrow xml:id="paper-1827-formula-5" number="yes">r \sin \phi \amp = q - \tfrac{1}{3} f^\circ p^2 q - \tfrac{1}{6} f' p^3 q - \left(\tfrac{1}{10} f'' - \tfrac{7}{90} f^{\circ 2}\right) p^4 q \quad \text{etc.}</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{4} g^\circ p^2 q^2 - \tfrac{3}{20} g' p^3 q^2</mrow>
+                <mrow>\amp \qquad\qquad - \left(\tfrac{1}{5} h^\circ + \tfrac{13}{90} f^{\circ 2}\right) p^2 q^3</mrow>
+            </md>
+            From a combination of equations <xref ref="paper-1827-formula-2" text="global"/>, <xref ref="paper-1827-formula-3" text="global"/>, <xref ref="paper-1827-formula-4" text="global"/>, <xref ref="paper-1827-formula-5" text="global"/><!-- printed "[2], [3], [4], [5]" --> a series for <m>r^2 \cos (\psi + \phi)</m>, may
+            be derived, and from this, dividing by the series <xref ref="paper-1827-formula-1" text="global"/><!-- printed "[1]" -->, a series for <m>\cos (\psi + \phi)</m>, from
+            <!-- page 38 (PDF 52) -->
+            which may be found a series for the angle <m>\psi + \phi</m> itself. However, the same series
+            can be obtained more elegantly in the following manner. By differentiating the first
+            and second of the equations introduced at the beginning of this article, we obtain
+            <md>
+                <mrow>\sin \psi \cdot \frac{\partial n}{\partial q} + n \cos \psi \cdot \frac{\partial \psi}{\partial q} + \sin \psi \cdot \frac{\partial \psi}{\partial p} = 0</mrow>
+            </md>
+            and this combined with the equation
+            <md>
+                <mrow>n \cos \psi \cdot \frac{\partial \phi}{\partial q} + \sin \psi \cdot \frac{\partial \phi}{\partial p} = 0</mrow>
+            </md>
+            gives
+            <md>
+                <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial n}{\partial q} + \frac{r \sin \psi}{n} \cdot \frac{\partial (\psi + \phi)}{\partial p} + r \cos \psi \cdot \frac{\partial (\psi + \phi)}{\partial q} = 0</mrow>
+            </md>
+            From this equation, by aid of the method of undetermined coefficients, we can easily
+            derive the series for <m>\psi + \phi</m>, if we observe that its first term must be <m>\tfrac{1}{2} \pi</m>, the radius
+            being taken equal to unity and <m>2\pi</m> denoting the circumference of the circle,
+            <md>
+                <!-- Original: [6] -->
+                <mrow xml:id="paper-1827-formula-6" number="yes">\psi + \phi \amp = \tfrac{1}{2} \pi - f^\circ p q - \tfrac{2}{3} f' p^2 q - \left(\tfrac{1}{2} f'' - \tfrac{1}{6} f^{\circ 2}\right) p^3 q \quad \text{etc.}</mrow>
+                <mrow>\amp \qquad - g^\circ p q^2 - \tfrac{3}{4} g' p^2 q^2</mrow>
+                <mrow>\amp \qquad\qquad - \left(h^\circ - \tfrac{1}{3} f^{\circ 2}\right) p q^3</mrow>
+            </md>
+        </p>
+        <p>
+            It seems worth while also to develop the area of the triangle <m>ABD</m> into a series.
+            For this development we may use the following conditional equation, which is easily
+            derived from sufficiently obvious geometric considerations, and in which <m>S</m> denotes the
+            required area:
+            <md>
+                <mrow>\frac{r \sin \psi}{n} \cdot \frac{\partial S}{\partial p} + r \cos \psi \cdot \frac{\partial S}{\partial q} = \frac{r \sin \psi}{n} \cdot \int n\, dq</mrow>
+            </md>
+            the integration beginning with <m>q = 0</m>. From this equation we obtain, by the method
+            of undetermined coefficients,
+            <md>
+                <!-- Original: [7] -->
+                <mrow xml:id="paper-1827-formula-7" number="yes">S \amp = \tfrac{1}{2} p q - \tfrac{1}{12} f^\circ p^3 q - \tfrac{1}{20} f' p^4 q - \left(\tfrac{1}{30} f'' - \tfrac{1}{60} f^{\circ 2}\right) p^5 q \quad \text{etc.}</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{12} f^\circ p q^3 - \tfrac{3}{40} g^\circ p^3 q^2 - \tfrac{1}{20} g' p^4 q^2</mrow>
+                <mrow>\amp \qquad\qquad - \tfrac{7}{120} f' p^2 q^3 - \left(\tfrac{1}{15} h^\circ + \tfrac{2}{45} f'' + \tfrac{1}{60} f^{\circ 2}\right) p^3 q^3</mrow>
+                <mrow>\amp \qquad\qquad - \tfrac{1}{10} g^\circ p q^4 - \tfrac{3}{40} g' p^2 q^4</mrow>
+                <!-- The denominator 30 in the last term is heavily inked on PDF 52 and could be read 80 (the exponent 2 beside it looks like an 8 too); read as 30, the same glyph as in 1/30 f'' above. -->
+                <mrow>\amp \qquad\qquad\qquad - \left(\tfrac{1}{10} h^\circ - \tfrac{1}{30} f^{\circ 2}\right) p q^5</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 25 -->
+    <section xml:id="paper-1827-art-25">
+        <title/>
+        <!-- page 39 (PDF 53) -->
+        <p>
+            From the formulæ of the preceding article, which refer to a right triangle formed
+            by shortest lines, we proceed to the general case. Let <m>C</m> be another point on the
+            same shortest line <m>DB</m>, for which point <m>p</m> remains the same as for the point <m>B</m>, and
+            <m>q', r', \phi', \psi', S'</m> have the same meanings as <m>q, r, \phi, \psi, S</m> have for the point <m>B</m>. There
+            will thus be a triangle between the points <m>A, B, C</m>, whose angles we denote by
+            <m>A, B, C</m>, the sides opposite these angles by <m>a, b, c</m>, and the area by <m>\sigma</m>. We represent
+            the measure of curvature at the points <m>A, B, C</m> by <m>\alpha, \beta, \gamma</m> respectively. And then
+            supposing (which is permissible) that the quantities <m>p, q, q - q'</m> are positive, we shall
+            have
+            <md>
+                <mrow>A \amp = \phi - \phi', \amp B \amp = \psi, \amp C \amp = \pi - \psi',</mrow>
+                <mrow>a \amp = q - q', \amp b \amp = r', \amp c \amp = r, \amp \sigma \amp = S - S'.</mrow>
+            </md>
+        </p>
+        <p>
+            We shall first express the area <m>\sigma</m> by a series. By changing in <xref ref="paper-1827-formula-7" text="global"/><!-- printed "[7]" --> each of the
+            quantities that refer to <m>B</m> into those that refer to <m>C</m>, we obtain a formula for <m>S'</m>.
+            Whence we have, exact to quantities of the sixth order,
+            <md>
+                <mrow>\sigma \amp = \tfrac{1}{2} p (q - q') \bigl(1 - \tfrac{1}{6} f^\circ (p^2 + q^2 + qq' + q'^2)</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{60} f' p (6p^2 + 7q^2 + 7qq' + 7q'^2)</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{20} g^\circ (q + q')(3p^2 + 4q^2 + 4q'^2)\bigr)</mrow>
+            </md>
+            This formula, by aid of series <xref ref="paper-1827-formula-2" text="global"/><!-- printed "[2]" -->, namely,
+            <md>
+                <mrow>c \sin B = p \left(1 - \tfrac{1}{3} f^\circ q^2 - \tfrac{1}{4} f' p q^2 - \tfrac{1}{2} g^\circ q^3 - \text{etc.}\right)</mrow>
+            </md>
+            can be changed into the following:
+            <md>
+                <mrow>\sigma \amp = \tfrac{1}{2} ac \sin B \bigl(1 - \tfrac{1}{6} f^\circ (p^2 - q^2 + qq' + q'^2)</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{60} f' p (6p^2 - 8q^2 + 7qq' + 7q'^2)</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{20} g^\circ (3p^2 q + 3p^2 q' - 6p^3 + 4q^2 q' + 4qq'^2 + 4q'^3)\bigr)<!-- As printed: "- 6 p^3" (a clear p on PDF 53); the expansion of the line before gives "- 6 q^3". --></mrow>
+            </md>
+            The measure of curvature for any point whatever of the surface becomes (by <xref ref="paper-1827-art-19" text="custom">Art. 19</xref>,
+            where <m>m, p, q</m> were what <m>n, q, p</m> are here)
+            <md>
+                <mrow>k \amp = -\frac{1}{n} \cdot \frac{\partial^2 n}{\partial q^2} = -\frac{2f + 6gq + 12hq^2 + \text{etc.}}{1 + fq^2 + \text{etc.}}</mrow>
+                <mrow>\amp = -2f - 6gq - (12h - 2f^2)\, q^2 - \text{etc.}</mrow>
+            </md>
+            Therefore we have, when <m>p, q</m> refer to the point <m>B</m>,
+            <md>
+                <mrow>\beta = -2f^\circ - 2f' p - 6g^\circ q - 2f'' p^2 - 6g' pq - (12h^\circ - 2f^{\circ 2})\, q^2 - \text{etc.}</mrow>
+            </md>
+            <!-- page 40 (PDF 54) -->
+            Also
+            <md>
+                <mrow>\gamma \amp = -2f^\circ - 2f' p - 6g^\circ q' - 2f'' p^2 - 6g' pq' - (12h^\circ - 2f^{\circ 2})\, q'^2 - \text{etc.}</mrow>
+                <!-- The letter on the left of this line looks like an italic a on PDF 54; read as alpha, the measure of curvature at A (see the notes). -->
+                <mrow>\alpha \amp = -2f^\circ</mrow>
+            </md>
+            Introducing these measures of curvature into the expression for <m>\sigma</m>, we obtain the following
+            expression, exact to quantities of the sixth order (exclusive):
+            <md>
+                <mrow>\sigma \amp = \tfrac{1}{2} ac \sin B \bigl(1 + \tfrac{1}{120} \alpha (4p^2 - 2q^2 + 3qq' + 3q'^2)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \beta (3p^2 - 6q^2 + 6qq' + 3q'^2)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \gamma (3p^2 - 2q^2 + qq' + 4q'^2)\bigr)</mrow>
+            </md>
+            The same precision will remain, if for <m>p, q, q'</m> we substitute <m>c \sin B</m>, <m>c \cos B</m>, <m>c \cos B - a</m>.
+            This gives
+            <md>
+                <!-- Original: [8] -->
+                <mrow xml:id="paper-1827-formula-8" number="yes">\sigma \amp = \tfrac{1}{2} ac \sin B \bigl(1 + \tfrac{1}{120} \alpha (3a^2 + 4c^2 - 9ac \cos B)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \beta (3a^2 + 3c^2 - 12ac \cos B)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \gamma (4a^2 + 3c^2 - 9ac \cos B)\bigr)</mrow>
+            </md>
+            Since all expressions which refer to the line <m>AD</m> drawn normal to <m>BC</m> have disappeared
+            from this equation, we may permute among themselves the points <m>A, B, C</m> and
+            the expressions that refer to them. Therefore we shall have, with the same precision,
+            <md>
+                <!-- Original: [9] -->
+                <mrow xml:id="paper-1827-formula-9" number="yes">\sigma \amp = \tfrac{1}{2} bc \sin A \bigl(1 + \tfrac{1}{120} \alpha (3b^2 + 3c^2 - 12bc \cos A)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \beta (3b^2 + 4c^2 - 9bc \cos A)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \gamma (4b^2 + 3c^2 - 9bc \cos A)\bigr)</mrow>
+            </md>
+            <md>
+                <!-- Original: [10] -->
+                <mrow xml:id="paper-1827-formula-10" number="yes">\sigma \amp = \tfrac{1}{2} ab \sin C \bigl(1 + \tfrac{1}{120} \alpha (3a^2 + 4b^2 - 9ab \cos C)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \beta (4a^2 + 3b^2 - 9ab \cos C)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \gamma (3a^2 + 3b^2 - 12ab \cos C)\bigr)</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 26 -->
+    <section xml:id="paper-1827-art-26">
+        <title/>
+        <p>
+            The consideration of the rectilinear triangle whose sides are equal to <m>a, b, c</m> is of
+            great advantage. The angles of this triangle, which we shall denote by <m>A^*, B^*, C^*</m>,
+            differ from the angles of the triangle on the curved surface, namely, from <m>A, B, C</m>,
+            by quantities of the second order; and it will be worth while to develop these differences
+            accurately. However, it will be sufficient to show the first steps in these more
+            tedious than difficult calculations.
+        </p>
+        <p>
+            Replacing in formulæ <xref ref="paper-1827-formula-1" text="global"/>, <xref ref="paper-1827-formula-4" text="global"/>, <xref ref="paper-1827-formula-5" text="global"/><!-- printed "[1], [4], [5]" --> the quantities that refer to <m>B</m> by those that
+            refer to <m>C</m>, we get formulæ for <m>r'^2</m>, <m>r' \cos \phi'</m>, <m>r' \sin \phi'</m>. Then the development of the
+            expression
+            <!-- page 41 (PDF 55) -->
+            <md>
+                <mrow>\amp r^2 + r'^2 - (q - q')^2 - 2r \cos \phi \cdot r' \cos \phi' - 2r \sin \phi \cdot r' \sin \phi'</mrow>
+                <mrow>\amp \qquad = b^2 + c^2 - a^2 - 2bc \cos A</mrow>
+                <mrow>\amp \qquad = 2bc\, (\cos A^* - \cos A),</mrow>
+            </md>
+            combined with the development of the expression
+            <md>
+                <mrow>r \sin \phi \cdot r' \cos \phi' - r \cos \phi \cdot r' \sin \phi' = bc \sin A,</mrow>
+            </md>
+            gives the following formula:
+            <md>
+                <mrow>\cos A^* - \cos A \amp = -(q - q')\, p \sin A \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{6} f' p + \tfrac{1}{4} g^\circ (q + q')</mrow>
+                <mrow>\amp \qquad + \left(\tfrac{1}{10} f'' - \tfrac{1}{45} f^{\circ 2}\right) p^2 + \tfrac{3}{20} g' p (q + q')</mrow>
+                <mrow>\amp \qquad + \left(\tfrac{1}{5} h^\circ - \tfrac{7}{90} f^{\circ 2}\right)(q^2 + qq' + q'^2) + \text{etc.}\bigr)</mrow>
+            </md>
+            From this we have, to quantities of the fifth order,
+            <md>
+                <mrow>A^* - A \amp = +(q - q')\, p \bigl(\tfrac{1}{3} f^\circ + \tfrac{1}{6} f' p + \tfrac{1}{4} g^\circ (q + q') + \tfrac{1}{10} f'' p^2</mrow>
+                <mrow>\amp \qquad + \tfrac{3}{20} g' p (q + q') + \tfrac{1}{5} h^\circ (q^2 + qq' + q'^2)</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{90} f^{\circ 2} (7p^2 + 7q^2 + 12qq' + 7q'^2)\bigr)</mrow>
+            </md>
+            Combining this formula with
+            <md>
+                <mrow>2\sigma = ap \left(1 - \tfrac{1}{6} f^\circ (p^2 + q^2 + qq' + q'^2) - \text{etc.}\right)</mrow>
+            </md>
+            and with the values of the quantities <m>\alpha, \beta, \gamma</m> found in the preceding article, we obtain,
+            to quantities of the fifth order,
+            <md>
+                <!-- Original: [11] -->
+                <mrow xml:id="paper-1827-formula-11" number="yes">A^* \amp = A - \sigma \bigl(\tfrac{1}{6} \alpha + \tfrac{1}{12} \beta + \tfrac{1}{12} \gamma + \tfrac{2}{15} f'' p^2 + \tfrac{1}{5} g' p (q + q')</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{5} h^\circ (3q^2 - 2qq' + 3q'^2)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{90} f^{\circ 2} (4p^2 - 11q^2 + 14qq' - 11q'^2)\bigr)</mrow>
+            </md>
+            By precisely similar operations we derive
+            <md>
+                <!-- Original: [12] -->
+                <mrow xml:id="paper-1827-formula-12" number="yes">B^* \amp = B - \sigma \bigl(\tfrac{1}{12} \alpha + \tfrac{1}{6} \beta + \tfrac{1}{12} \gamma + \tfrac{1}{10} f'' p^2 + \tfrac{1}{10} g' p (2q + q')</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{5} h^\circ (4q^2 - 4qq' + 3q'^2)</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{90} f^{\circ 2} (2p^2 + 8q^2 - 8qq' + 11q'^2)\bigr)</mrow>
+            </md>
+            <md>
+                <!-- Original: [13] -->
+                <mrow xml:id="paper-1827-formula-13" number="yes">C^* \amp = C - \sigma \bigl(\tfrac{1}{12} \alpha + \tfrac{1}{12} \beta + \tfrac{1}{6} \gamma + \tfrac{1}{10} f'' p^2 + \tfrac{1}{10} g' p (q + 2q')</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{5} h^\circ (3q^2 - 4qq' + 4q'^2)</mrow>
+                <mrow>\amp \qquad - \tfrac{1}{90} f^{\circ 2} (2p^2 + 11q^2 - 8qq' + 8q'^2)\bigr)</mrow>
+            </md>
+            From these formulæ we deduce, since the sum <m>A^* + B^* + C^*</m> is equal to two right
+            angles, the excess of the sum <m>A + B + C</m> over two right angles, namely,
+            <md>
+                <!-- Original: [14] -->
+                <mrow xml:id="paper-1827-formula-14" number="yes">A + B + C \amp = \pi + \sigma \bigl(\tfrac{1}{3} \alpha + \tfrac{1}{3} \beta + \tfrac{1}{3} \gamma + \tfrac{1}{3} f'' p^2 + \tfrac{1}{2} g' p (q + q')</mrow>
+                <mrow>\amp \qquad + \left(2h^\circ - \tfrac{1}{3} f^{\circ 2}\right)(q^2 - qq' + q'^2)\bigr)</mrow>
+            </md>
+            This last equation could also have been derived from formula <xref ref="paper-1827-formula-6" text="global"/><!-- printed "[6]" -->.
+        </p>
+    </section>
+
+    <!-- Original: Art. 27 -->
+    <section xml:id="paper-1827-art-27">
+        <title/>
+        <!-- page 42 (PDF 56) -->
+        <p>
+            If the curved surface is a sphere of radius <m>R</m>, we shall have
+            <md>
+                <mrow>\alpha = \beta = \gamma = -2f^\circ = \frac{1}{R^2}; \quad f'' = 0, \quad g' = 0, \quad 6h^\circ - f^{\circ 2} = 0,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>h^\circ = \frac{1}{24 R^4}.</mrow>
+            </md>
+            Consequently, formula <xref ref="paper-1827-formula-14" text="global"/><!-- printed "[14]" --> becomes
+            <md>
+                <mrow>A + B + C = \pi + \frac{\sigma}{R^2},</mrow>
+            </md>
+            which is absolutely exact. But formulæ <xref ref="paper-1827-formula-11" text="global"/>, <xref ref="paper-1827-formula-12" text="global"/>, <xref ref="paper-1827-formula-13" text="global"/><!-- printed "[11], [12], [13]" --> give
+            <md>
+                <mrow>A^* \amp = A - \frac{\sigma}{3R^2} - \frac{\sigma}{180 R^4} (2p^2 - q^2 + 4qq' - q'^2)</mrow>
+                <mrow>B^* \amp = B - \frac{\sigma}{3R^2} + \frac{\sigma}{180 R^4} (p^2 - 2q^2 + 2qq' + q'^2)</mrow>
+                <mrow>C^* \amp = C - \frac{\sigma}{3R^2} + \frac{\sigma}{180 R^4} (p^2 + q^2 + 2qq' - 2q'^2)</mrow>
+            </md>
+            or, with equal exactness,
+            <md>
+                <mrow>A^* \amp = A - \frac{\sigma}{3R^2} - \frac{\sigma}{180 R^4} (b^2 + c^2 - 2a^2)</mrow>
+                <mrow>B^* \amp = B - \frac{\sigma}{3R^2} - \frac{\sigma}{180 R^4} (a^2 + c^2 - 2b^2)</mrow>
+                <mrow>C^* \amp = C - \frac{\sigma}{3R^2} - \frac{\sigma}{180 R^4} (a^2 + b^2 - 2c^2)</mrow>
+            </md>
+            Neglecting quantities of the fourth order, we obtain from the above the well-known
+            theorem first established by the illustrious Legendre.
+        </p>
+    </section>
+
+    <!-- Original: Art. 28 -->
+    <section xml:id="paper-1827-art-28">
+        <title/>
+        <p>
+            Our general formulæ, if we neglect terms of the fourth order, become extremely
+            simple, namely:
+            <md>
+                <mrow>A^* \amp = A - \tfrac{1}{12} \sigma (2\alpha + \beta + \gamma)</mrow>
+                <mrow>B^* \amp = B - \tfrac{1}{12} \sigma (\alpha + 2\beta + \gamma)</mrow>
+                <mrow>C^* \amp = C - \tfrac{1}{12} \sigma (\alpha + \beta + 2\gamma)</mrow>
+            </md>
+        </p>
+        <!-- page 43 (PDF 57) -->
+        <p>
+            Thus to the angles <m>A, B, C</m> on a non-spherical surface, unequal reductions must
+            be applied, so that the sines of the changed angles become proportional to the sides
+            opposite. The inequality, generally speaking, will be of the third order; but if the
+            surface differs little from a sphere, the inequality will be of a higher order. Even in
+            the greatest triangles on the earth's surface, whose angles it is possible to measure,
+            the difference can always be regarded as insensible. Thus, <em>e. g.</em>, in the greatest of
+            the triangles which we have measured in recent years, namely, that between the
+            points Hohehagen, Brocken, Inselberg, where the excess of the sum of the angles was
+            <m>14''.85348</m>, the calculation gave the following reductions to be applied to the angles:
+        </p>
+        <!-- The table is set with dot leaders between name and value; they are left out. -->
+        <tabular>
+            <row>
+                <cell>Hohehagen</cell>
+                <cell halign="right"><m>-4''.95113</m></cell>
+            </row>
+            <row>
+                <cell>Brocken</cell>
+                <cell halign="right"><m>-4''.95104</m></cell>
+            </row>
+            <row>
+                <cell>Inselberg</cell>
+                <cell halign="right"><m>-4''.95131.</m></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- Original: Art. 29 -->
+    <section xml:id="paper-1827-art-29">
+        <title/>
+        <p>
+            We shall conclude this study by comparing the area of a triangle on a curved
+            surface with the area of the rectilinear triangle whose sides are <m>a, b, c</m>. We shall
+            denote the area of the latter by <m>\sigma^*</m>; hence
+            <md>
+                <mrow>\sigma^* = \tfrac{1}{2} bc \sin A^* = \tfrac{1}{2} ac \sin B^* = \tfrac{1}{2} ab \sin C^*</mrow>
+            </md>
+        </p>
+        <p>
+            We have, to quantities of the fourth order,
+            <md>
+                <mrow>\sin A^* = \sin A - \tfrac{1}{12} \sigma \cos A \cdot (2\alpha + \beta + \gamma)</mrow>
+            </md>
+            or, with equal exactness,
+            <md>
+                <mrow>\sin A = \sin A^* \cdot \left(1 + \tfrac{1}{24} bc \cos A \cdot (2\alpha + \beta + \gamma)\right)</mrow>
+            </md>
+            Substituting this value in formula <xref ref="paper-1827-formula-9" text="global"/><!-- printed "[9]" -->, we shall have, to quantities of the sixth order,
+            <md>
+                <mrow>\sigma \amp = \tfrac{1}{2} bc \sin A^* \cdot \bigl(1 + \tfrac{1}{120} \alpha (3b^2 + 3c^2 - 2bc \cos A)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \beta (3b^2 + 4c^2 - 4bc \cos A)</mrow>
+                <mrow>\amp \qquad + \tfrac{1}{120} \gamma (4b^2 + 3c^2 - 4bc \cos A)\bigr),</mrow>
+            </md>
+            or, with equal exactness,
+            <md>
+                <mrow>\sigma = \sigma^* \left(1 + \tfrac{1}{120} \alpha (a^2 + 2b^2 + 2c^2) + \tfrac{1}{120} \beta (2a^2 + b^2 + 2c^2) + \tfrac{1}{120} \gamma (2a^2 + 2b^2 + c^2)\right)</mrow>
+            </md>
+            For the sphere this formula goes over into the following form:
+            <md>
+                <mrow>\sigma = \sigma^* \left(1 + \tfrac{1}{24} \alpha (a^2 + b^2 + c^2)\right).</mrow>
+            </md>
+            <!-- page 44 (PDF 58) -->
+            It is easily verified that, with the same precision, the following formula may be taken
+            instead of the above:
+            <md>
+                <mrow>\sigma = \sigma^* \sqrt{\frac{\sin A \cdot \sin B \cdot \sin C}{\sin A^* \cdot \sin B^* \cdot \sin C^*}}</mrow>
+            </md>
+            If this formula is applied to triangles on non-spherical curved surfaces, the error, generally
+            speaking, will be of the fifth order, but will be insensible in all triangles such
+            as may be measured on the earth's surface.
+        </p>
+    </section>
+
 </chapter>
