@@ -1,7 +1,1586 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="paper-1825" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>New General Investigations of Curved Surfaces [1825]</title>
-    <p>
-        Not yet transcribed (printed pages 79-110).
-    </p>
+    <!-- No byline is printed on page 79 or page 81; the running head of the even pages reads "Karl Friedrich Gauss". The survey lists no authors for this entry, so no author element is given. -->
+
+    <introduction>
+        <!-- page 79 (PDF 93) -->
+        <!-- A German title page, all in capitals (set here in ordinary case). -->
+        <blockquote xml:lang="de">
+            <p>Neue allgemeine Untersuchungen über die krummen Flächen</p>
+            <p>[1825]</p>
+        </blockquote>
+        <p>
+            Published posthumously in <pubtitle>Gauss's Works</pubtitle>, Vol. VIII, 1901. Pages 408<ndash/>443
+        </p>
+        <!-- page 80 (PDF 94) is blank -->
+        <!-- page 81 (PDF 95) -->
+        <!-- The heading on page 81: "New General Investigations of Curved Surfaces [1825]" (the title above), then a rule. -->
+        <p>
+            Although the real purpose of this work is the deduction of new theorems concerning
+            its subject, nevertheless we shall first develop what is already known, partly
+            for the sake of consistency and completeness, and partly because our method of treatment
+            is different from that which has been used heretofore. We shall even begin by
+            advancing certain properties concerning plane curves from the same principles.
+        </p>
+    </introduction>
+
+    <!-- Original: Art. 1 -->
+    <section xml:id="paper-1825-art-1">
+        <title/>
+        <p>
+            In order to compare in a convenient manner the different directions of straight
+            lines in a plane with each other, we imagine a circle with unit radius described
+            in the plane about an arbitrary centre. The position of the radius of this circle,
+            drawn parallel to a straight line given in advance, represents then the position of that
+            line. And the angle which two straight lines make with each other is measured by
+            the angle between the two radii representing them, or by the arc included between
+            their extremities. Of course, where precise definition is necessary, it is specified at
+            the outset, for every straight line, in what sense it is regarded as drawn. Without
+            such a distinction the direction of a straight line would always correspond to two
+            opposite radii.
+        </p>
+    </section>
+
+    <!-- Original: Art. 2 -->
+    <section xml:id="paper-1825-art-2">
+        <title/>
+        <p>
+            In the auxiliary circle we take an arbitrary radius as the first, or its terminal
+            point in the circumference as the origin, and determine the positive sense of measuring
+            the arcs from this point (whether from left to right or the contrary); in the
+            opposite direction the arcs are regarded then as negative. Thus every direction of a
+            straight line is expressed in degrees, etc., or also by a number which expresses them
+            in parts of the radius.
+        </p>
+        <!-- page 82 (PDF 96) -->
+        <p>
+            Such lines as differ in direction by <m>360^\circ</m>, or by a multiple of <m>360^\circ</m>, have, therefore,
+            precisely the same direction, and may, generally speaking, be regarded as the
+            same. However, in such cases where the manner of describing a variable angle is
+            taken into consideration, it may be necessary to distinguish carefully angles differing
+            by <m>360^\circ</m>.
+        </p>
+        <p>
+            If, for example, we have decided to measure the arcs from left to right, and if
+            to two straight lines <m>l, l'</m> correspond the two directions <m>L, L'</m>, then <m>L' - L</m> is the angle
+            between those two straight lines. And it is easily seen that, since <m>L' - L</m> falls
+            between <m>-180^\circ</m> and <m>+180^\circ</m>, the positive or negative value indicates at once that <m>l'</m>
+            lies on the right or the left of <m>l</m>, as seen from the point of intersection. This will
+            be determined generally by the sign of <m>\sin (L' - L)</m>.
+        </p>
+        <p>
+            If <m>aa'</m> is a part of a curved line, and if to the tangents at <m>a, a'</m> correspond
+            respectively the directions <m>\alpha, \alpha'</m>, by which letters shall be denoted also the corresponding
+            points on the auxiliary circles, and if <m>A, A'</m> be their distances along the arc
+            from the origin, then the magnitude of the arc <m>\alpha\alpha'</m> or <m>A' - A</m> is called the <term>amplitude</term>
+            of <m>aa'</m>.
+        </p>
+        <p>
+            The comparison of the amplitude of the arc <m>aa'</m> with its length gives us the
+            notion of curvature. Let <m>l</m> be any point on the arc <m>aa'</m>, and let <m>\lambda</m>, <m>\Lambda</m> be the same
+            with reference to it that <m>\alpha</m>, <m>A</m> and <m>\alpha'</m>, <m>A'</m> are with reference to <m>a</m> and <m>a'</m>. If now
+            <m>\alpha\lambda</m> or <m>\Lambda - A</m> be proportional to the part <m>al</m> of the arc, then we shall say that <m>aa'</m> is
+            <term>uniformly curved</term> throughout its whole length, and we shall call
+            <md>
+                <mrow>\frac{\Lambda - A}{al}</mrow>
+            </md>
+            the <term>measure of curvature</term>, or simply the <term>curvature</term>. We easily see that this happens
+            only when <m>aa'</m> is actually the arc of a circle, and that then, according to our definition,
+            its curvature will be <m>\pm \frac{1}{r}</m>, if <m>r</m> denotes the radius. Since we always regard <m>r</m>
+            as positive, the upper or the lower sign will hold according as the centre lies to the
+            right or to the left of the arc <m>aa'</m> (<m>a</m> being regarded as the initial point, <m>a'</m> as the
+            end point, and the directions on the auxiliary circle being measured from left to
+            right). Changing one of these conditions changes the sign, changing two restores it
+            again.
+        </p>
+        <p>
+            On the contrary, if <m>\Lambda - A</m> be not proportional to <m>al</m>, then we call the arc <term>non-uniformly
+            curved</term> and the quotient
+            <md>
+                <mrow>\frac{\Lambda - A}{al}</mrow>
+            </md>
+            <!-- page 83 (PDF 97) -->
+            may then be called its <term>mean curvature</term>. Curvature, on the contrary, always presupposes
+            that the point is determined, and is defined as the mean curvature of an element
+            at this point; it is therefore equal to
+            <md>
+                <mrow>\frac{d\Lambda}{d\,al}.</mrow>
+            </md>
+            We see, therefore, that arc, amplitude, and curvature sustain a similar relation to each
+            other as time, motion, and velocity, or as volume, mass, and density. The reciprocal
+            of the curvature, namely,
+            <md>
+                <mrow>\frac{d\,al}{d\Lambda},</mrow>
+            </md>
+            is called the <term>radius of curvature</term> at the point <m>l</m>. And, in keeping with the above
+            conventions, the curve at this point is called <term>concave toward the right</term> and <term>convex
+            toward the left</term>, if the value of the curvature or of the radius of curvature happens
+            to be positive; but, if it happens to be negative, the contrary is true.
+        </p>
+    </section>
+
+    <!-- Original: Art. 3 -->
+    <section xml:id="paper-1825-art-3">
+        <title/>
+        <p>
+            If we refer the position of a point in the plane to two perpendicular axes of
+            coordinates to which correspond the directions 0 and <m>90^\circ</m>, in such a manner that the
+            first coordinate represents the distance of the point from the second axis, measured in
+            the direction of the first axis; whereas the second coordinate represents the distance
+            from the first axis, measured in the direction of the second axis; if, further, the indeterminates
+            <m>x, y</m> represent the coordinates of a point on the curved line, <m>s</m> the length
+            of the line measured from an arbitrary origin to this point, <m>\phi</m> the direction of the
+            tangent at this point, and <m>r</m> the radius of curvature; then we shall have
+            <md>
+                <mrow>dx \amp = \cos\phi \cdot ds,</mrow>
+                <mrow>dy \amp = \sin\phi \cdot ds,</mrow>
+                <mrow>r \amp = \frac{ds}{d\phi}.</mrow>
+            </md>
+        </p>
+        <p>
+            If the nature of the curved line is defined by the equation <m>V = 0</m>, where <m>V</m> is a
+            function of <m>x, y</m>, and if we set
+            <md>
+                <mrow>dV = p\, dx + q\, dy,</mrow>
+            </md>
+            then on the curved line
+            <md>
+                <mrow>p\, dx + q\, dy = 0.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>p \cos\phi + q \sin\phi = 0,</mrow>
+            </md>
+            <!-- page 84 (PDF 98) -->
+            and therefore
+            <md>
+                <mrow>\tan\phi = -\frac{p}{q}.</mrow>
+            </md>
+            We have also
+            <md>
+                <mrow>\cos\phi \cdot dp + \sin\phi \cdot dq - (p \sin\phi - q \cos\phi)\, d\phi = 0.</mrow>
+            </md>
+            If, therefore, we set, according to a well known theorem,
+            <md>
+                <mrow>dp \amp = P\, dx + Q\, dy,</mrow>
+                <mrow>dq \amp = Q\, dx + R\, dy,</mrow>
+            </md>
+            then we have
+            <md>
+                <mrow>(P \cos^2\phi + 2\, Q \cos\phi \sin\phi + R \sin^2\phi)\, ds = (p \sin\phi - q \cos\phi)\, d\phi,</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>\frac{1}{r} = \frac{P \cos^2\phi + 2\, Q \cos\phi \sin\phi + R \sin^2\phi}{p \sin\phi - q \cos\phi},</mrow>
+            </md>
+            or, since
+            <!-- The exponent 3/2 is printed as a tiny slashed fraction, here and on pages 85 and 86. -->
+            <md>
+                <mrow>\cos\phi = \frac{\mp q}{\sqrt{(p^2 + q^2)}}, \qquad \sin\phi = \frac{\pm p}{\sqrt{(p^2 + q^2)}};</mrow>
+                <mrow>\pm \frac{1}{r} = \frac{P q^2 - 2\, Q p q + R p^2}{(p^2 + q^2)^{3/2}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 4 -->
+    <section xml:id="paper-1825-art-4">
+        <title/>
+        <p>
+            The ambiguous sign in the last formula might at first seem out of place, but
+            upon closer consideration it is found to be quite in order. In fact, since this expression
+            depends simply upon the partial differentials of <m>V</m>, and since the function <m>V</m> itself
+            merely defines the nature of the curve without at the same time fixing the sense in
+            which it is supposed to be described, the question, whether the curve is convex
+            toward the right or left, must remain undetermined until the sense is determined by
+            some other means. The case is similar in the determination of <m>\phi</m> by means of the
+            tangent, to single values of which correspond two angles differing by <m>180^\circ</m>. The
+            sense in which the curve is described can be specified in the following different ways.
+        </p>
+        <p xml:id="paper-1825-art-4-i">
+            I. By means of the sign of the change in <m>x</m>. If <m>x</m> increases, then <m>\cos\phi</m> must be
+            positive. Hence the upper signs will hold if <m>q</m> has a negative value, and the lower
+            signs if <m>q</m> has a positive value. When <m>x</m> decreases, the contrary is true.
+        </p>
+        <p xml:id="paper-1825-art-4-ii">
+            II. By means of the sign of the change in <m>y</m>. If <m>y</m> increases, the upper signs
+            must be taken when <m>p</m> is positive, the lower when <m>p</m> is negative. The contrary is
+            true when <m>y</m> decreases.
+        </p>
+        <p xml:id="paper-1825-art-4-iii">
+            III. By means of the sign of the value which the function <m>V</m> takes for points
+            not on the curve. Let <m>\delta x</m>, <m>\delta y</m> be the variations of <m>x, y</m> when we go out from the
+            <!-- page 85 (PDF 99) -->
+            curve toward the right, at right angles to the tangent, that is, in the direction
+            <m>\phi + 90^\circ</m>; and let the length of this normal be <m>\delta\rho</m>. Then, evidently, we have
+            <md>
+                <mrow>\delta x \amp = \delta\rho \cdot \cos (\phi + 90^\circ),</mrow>
+                <mrow>\delta y \amp = \delta\rho \cdot \sin (\phi + 90^\circ),</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\delta x \amp = -\delta\rho \cdot \sin\phi,</mrow>
+                <mrow>\delta y \amp = +\delta\rho \cdot \cos\phi.</mrow>
+            </md>
+            Since now, when <m>\delta\rho</m> is infinitely small,
+            <md>
+                <mrow>\delta V \amp = p\, \delta x + q\, \delta y</mrow>
+                <mrow>\amp = (-p \sin\phi + q \cos\phi)\, \delta\rho</mrow>
+                <mrow>\amp = \mp \delta\rho \sqrt{(p^2 + q^2)}</mrow>
+            </md>
+            and since on the curve itself <m>V</m> vanishes, the upper signs will hold if <m>V</m>, on passing
+            through the curve from left to right, changes from positive to negative, and the contrary.
+            If we combine this with what is said at the end of <xref ref="paper-1825-art-2" text="custom">Art. 2</xref>, it follows that the
+            curve is always convex toward that side on which <m>V</m> receives the same sign as
+            <md>
+                <mrow>P q^2 - 2\, Q p q + R p^2.</mrow>
+            </md>
+        </p>
+        <p>
+            For example, if the curve is a circle, and if we set
+            <md>
+                <mrow>V = x^2 + y^2 - a^2</mrow>
+            </md>
+            then we have
+            <md>
+                <mrow>p = 2\, x, \qquad q = 2\, y,</mrow>
+                <mrow>P = 2, \qquad Q = 0, \qquad R = 2,</mrow>
+                <mrow>P q^2 - 2\, Q p q + R p^2 = 8\, y^2 + 8\, x^2 = 8\, a^2,</mrow>
+                <mrow>(p^2 + q^2)^{3/2} = 8\, a^3,</mrow>
+                <mrow>r = \pm a</mrow>
+            </md>
+            and the curve will be convex toward that side for which
+            <md>
+                <mrow>x^2 + y^2 \gt a^2,</mrow>
+            </md>
+            as it should be.
+        </p>
+        <p>
+            The side toward which the curve is convex, or, what is the same thing, the signs
+            in the above formulæ, will remain unchanged by moving along the curve, so long as
+            <md>
+                <mrow>\frac{\delta V}{\delta\rho}</mrow>
+            </md>
+            does not change its sign. Since <m>V</m> is a continuous function, such a change can take
+            place only when this ratio passes through the value zero. But this necessarily presupposes
+            that <m>p</m> and <m>q</m> become zero at the same time. At such a point the radius
+            <!-- page 86 (PDF 100) -->
+            of curvature becomes infinite or the curvature vanishes. Then, generally speaking,
+            since here
+            <md>
+                <mrow>-p \sin\phi + q \cos\phi</mrow>
+            </md>
+            will change its sign, we have here a point of inflexion.
+        </p>
+    </section>
+
+    <!-- Original: Art. 5 -->
+    <section xml:id="paper-1825-art-5">
+        <title/>
+        <p>
+            The case where the nature of the curve is expressed by setting <m>y</m> equal to a
+            given function of <m>x</m>, namely, <m>y = X</m>, is included in the foregoing, if we set
+            <md>
+                <mrow>V = X - y.</mrow>
+            </md>
+            If we put
+            <md>
+                <mrow>dX = X'\, dx, \qquad dX' = X''\, dx,</mrow>
+            </md>
+            then we have
+            <md>
+                <mrow>p = X', \qquad q = -1,</mrow>
+                <mrow>P = X'', \qquad Q = 0, \qquad R = 0,</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>\pm \frac{1}{r} = \frac{X''}{(1 + X'^2)^{3/2}}.</mrow>
+            </md>
+            Since <m>q</m> is negative here, the upper sign holds for increasing values of <m>x</m>. We can
+            therefore say, briefly, that for a positive <m>X''</m> the curve is concave toward the same
+            side toward which the <m>y</m>-axis lies with reference to the <m>x</m>-axis; while for a negative
+            <m>X''</m> the curve is convex toward this side.
+        </p>
+    </section>
+
+    <!-- Original: Art. 6 -->
+    <section xml:id="paper-1825-art-6">
+        <title/>
+        <p>
+            If we regard <m>x, y</m> as functions of <m>s</m>, these formulæ become still more elegant.
+            Let us set
+            <md>
+                <mrow>\frac{dx}{ds} \amp = x', \amp \frac{dx'}{ds} \amp = x'',</mrow>
+                <mrow>\frac{dy}{ds} \amp = y', \amp \frac{dy'}{ds} \amp = y''.</mrow>
+            </md>
+            Then we shall have
+            <md>
+                <mrow>x' \amp = \cos\phi, \amp y' \amp = \sin\phi,</mrow>
+                <mrow>x'' \amp = -\frac{\sin\phi}{r}, \amp y'' \amp = \frac{\cos\phi}{r};</mrow>
+            </md>
+            or
+            <md>
+                <mrow>y' = -r x'', \qquad x' = r y'',</mrow>
+            </md>
+            <!-- page 87 (PDF 101) -->
+            or also
+            <md>
+                <mrow>1 = r (x' y'' - y' x''),</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>x' y'' - y' x''</mrow>
+            </md>
+            represents the curvature, and
+            <md>
+                <mrow>\frac{1}{x' y'' - y' x''}</mrow>
+            </md>
+            the radius of curvature.
+        </p>
+    </section>
+
+    <!-- Original: Art. 7 -->
+    <section xml:id="paper-1825-art-7">
+        <title/>
+        <p>
+            We shall now proceed to the consideration of curved surfaces. In order to represent
+            the directions of straight lines in space considered in its three dimensions, we
+            imagine a sphere of unit radius described about an arbitrary centre. Accordingly, a
+            point on this sphere will represent the direction of all straight lines parallel to the
+            radius whose extremity is at this point. As the positions of all points in space
+            are determined by the perpendicular distances <m>x, y, z</m> from three mutually perpendicular
+            planes, the directions of the three principal axes, which are normal to these
+            principal planes, shall be represented on the auxiliary sphere by the three points
+            (1), (2), (3). These points are, therefore, always <m>90^\circ</m> apart, and at once indicate the
+            sense in which the coordinates are supposed to increase. We shall here state several
+            well known theorems, of which constant use will be made.
+        </p>
+        <p xml:id="paper-1825-art-7-1">
+            1) The angle between two intersecting straight lines is measured by the arc [of
+            the great circle] between the points on the sphere which represent their directions.
+        </p>
+        <p xml:id="paper-1825-art-7-2">
+            2) The orientation of every plane can be represented on the sphere by means
+            of the great circle in which the sphere is cut by the plane through the centre parallel
+            to the first plane.
+        </p>
+        <p xml:id="paper-1825-art-7-3">
+            3) The angle between two planes is equal to the angle between the great circles
+            which represent their orientations, and is therefore also measured by the angle
+            between the poles of the great circles.
+        </p>
+        <p xml:id="paper-1825-art-7-4">
+            4) If <m>x, y, z;\ x', y', z'</m> are the coordinates of two points, <m>r</m> the distance between
+            them, and <m>L</m> the point on the sphere which represents the direction of the straight
+            line drawn from the first point to the second, then
+            <md>
+                <mrow>x' \amp = x + r \cos(1)L,</mrow>
+                <mrow>y' \amp = y + r \cos(2)L,</mrow>
+                <mrow>z' \amp = z + r \cos(3)L.</mrow>
+            </md>
+        </p>
+        <p xml:id="paper-1825-art-7-5">
+            5) It follows immediately from this that we always have
+            <md>
+                <mrow>\cos^2(1)L + \cos^2(2)L + \cos^2(3)L = 1</mrow>
+            </md>
+            <!-- page 88 (PDF 102) -->
+            [and] also, if <m>L'</m> is any other point on the sphere,
+            <md>
+                <mrow>\cos(1)L \cdot \cos(1)L' + \cos(2)L \cdot \cos(2)L' + \cos(3)L \cdot \cos(3)L' = \cos LL'.</mrow>
+            </md>
+        </p>
+        <p>
+            We shall add here another theorem, which has appeared nowhere else, as far as
+            we know, and which can often be used with advantage.
+        </p>
+        <!-- Original: unnumbered theorem, set without a heading, Art. 7 -->
+        <theorem xml:id="paper-1825-art-7-theorem">
+            <statement>
+                <p>
+                    Let <m>L</m>, <m>L'</m>, <m>L''</m>, <m>L'''</m> be four points on the sphere, and <m>A</m> the angle which <m>LL'''</m>
+                    and <m>L'L''</m> make at their point of intersection. [Then we have]
+                    <md>
+                        <mrow>\cos LL' \cdot \cos L''L''' - \cos LL'' \cdot \cos L'L''' = \sin LL''' \cdot \sin L'L'' \cdot \cos A.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proof is easily obtained in the following way. Let
+            <md>
+                <mrow>AL = t, \qquad AL' = t', \qquad AL'' = t'', \qquad AL''' = t''';</mrow>
+            </md>
+            we have then
+            <md>
+                <mrow>\cos LL' \amp = \cos t \cos t' + \sin t \sin t' \cos A,</mrow>
+                <mrow>\cos L''L''' \amp = \cos t'' \cos t''' + \sin t'' \sin t''' \cos A,</mrow>
+                <mrow>\cos LL'' \amp = \cos t \cos t'' + \sin t \sin t'' \cos A,</mrow>
+                <mrow>\cos L'L''' \amp = \cos t' \cos t''' + \sin t' \sin t''' \cos A.</mrow>
+            </md>
+            Therefore
+            <!-- As printed: the first line ends "cos L'L''"; the statement above and the fourth line of the preceding display have cos L'L''' here. -->
+            <md>
+                <mrow>\cos LL' \cos L''L''' - \cos LL'' \cos L'L''</mrow>
+                <mrow>\amp = \cos A\, \{\cos t \cos t' \sin t'' \sin t''' + \cos t'' \cos t''' \sin t \sin t'</mrow>
+                <mrow>\amp \qquad - \cos t \cos t'' \sin t' \sin t''' - \cos t' \cos t''' \sin t \sin t''\}</mrow>
+                <mrow>\amp = \cos A\, (\cos t \sin t''' - \cos t''' \sin t)\, (\cos t' \sin t'' - \cos t'' \sin t')</mrow>
+                <mrow>\amp = \cos A \sin (t''' - t) \sin (t'' - t')</mrow>
+                <mrow>\amp = \cos A \sin LL''' \sin L'L''.</mrow>
+            </md>
+        </p>
+        <p>
+            Since each of the two great circles goes out from <m>A</m> in two opposite directions,
+            two supplementary angles are formed at this point. But it is seen from our analysis
+            that those branches must be chosen, which go in the same sense from <m>L</m> toward <m>L'''</m>
+            and from <m>L'</m> toward <m>L''</m>.
+        </p>
+        <p>
+            Instead of the angle <m>A</m>, we can take also the distance of the pole of the great
+            circle <m>LL'''</m> from the pole of the great circle <m>L'L''</m>. However, since every great circle
+            has two poles, we see that we must join those about which the great circles run in
+            the same sense from <m>L</m> toward <m>L'''</m> and from <m>L'</m> toward <m>L''</m>, respectively.
+        </p>
+        <p>
+            The development of the special case, where one or both of the arcs <m>LL'''</m> and
+            <m>L'L''</m> are <m>90^\circ</m>, we leave to the reader.
+        </p>
+        <p xml:id="paper-1825-art-7-6">
+            6) Another useful theorem is obtained from the following analysis. Let <m>L</m>, <m>L'</m>,
+            <m>L''</m> be three points upon the sphere and put
+            <!-- page 89 (PDF 103) -->
+            <md>
+                <mrow>\cos L(1) \amp = x, \amp \cos L(2) \amp = y, \amp \cos L(3) \amp = z,</mrow>
+                <mrow>\cos L'(1) \amp = x', \amp \cos L'(2) \amp = y', \amp \cos L'(3) \amp = z',</mrow>
+                <mrow>\cos L''(1) \amp = x'', \amp \cos L''(2) \amp = y'', \amp \cos L''(3) \amp = z''.</mrow>
+            </md>
+        </p>
+        <p>
+            We assume that the points are so arranged that they run around the triangle
+            included by them in the same sense as the points (1), (2), (3). Further, let <m>\lambda</m> be
+            that pole of the great circle <m>L'L''</m> which lies on the same side as <m>L</m>. We then have,
+            from the above lemma,
+            <md>
+                <mrow>y' z'' - z' y'' \amp = \sin L'L'' \cdot \cos \lambda(1),</mrow>
+                <mrow>z' x'' - x' z'' \amp = \sin L'L'' \cdot \cos \lambda(2),</mrow>
+                <mrow>x' y'' - y' x'' \amp = \sin L'L'' \cdot \cos \lambda(3).</mrow>
+            </md>
+            Therefore, if we multiply these equations by <m>x, y, z</m> respectively, and add the products,
+            we obtain
+            <md>
+                <mrow>x y' z'' + x' y'' z + x'' y z' - x y'' z' - x' y z'' - x'' y' z = \sin L'L'' \cdot \cos \lambda L,</mrow>
+            </md>
+            wherefore, we can write also, according to well known principles of spherical trigonometry,
+            <!-- As printed: the factors in the three lines are as the page has them (the third line has sin L'L'' twice). The translators' note on p. 89, ll. 14-21 (in the Notes that follow) says that the statement is incorrect and gives the corrected one. -->
+            <md>
+                <mrow>\amp \sin L'L'' \cdot \sin LL'' \cdot \sin L'</mrow>
+                <mrow>\amp = \sin L'L'' \cdot \sin LL' \cdot \sin L''</mrow>
+                <mrow>\amp = \sin L'L'' \cdot \sin L'L'' \cdot \sin L,</mrow>
+            </md>
+            if <m>L</m>, <m>L'</m>, <m>L''</m> denote the three angles of the spherical triangle. At the same time we
+            easily see that this value is one-sixth of the pyramid whose angular points are the
+            centre of the sphere and the three points <m>L</m>, <m>L'</m>, <m>L''</m> (and indeed <em>positive</em>, if etc.).
+        </p>
+    </section>
+
+    <!-- Original: Art. 8 -->
+    <section xml:id="paper-1825-art-8">
+        <title/>
+        <p>
+            The nature of a curved surface is defined by an equation between the coordinates
+            of its points, which we represent by
+            <md>
+                <mrow>f(x, y, z) = 0.</mrow>
+            </md>
+            Let the total differential of <m>f(x, y, z)</m> be
+            <md>
+                <mrow>P\, dx + Q\, dy + R\, dz,</mrow>
+            </md>
+            where <m>P</m>, <m>Q</m>, <m>R</m> are functions of <m>x, y, z</m>. We shall always distinguish two sides of the
+            surface, one of which we shall call the <term>upper</term>, and the other the <term>lower</term>. Generally
+            speaking, on passing through the surface the value of <m>f</m> changes its sign, so that, as
+            long as the continuity is not interrupted, the values are positive on one side and negative
+            on the other.
+        </p>
+        <!-- page 90 (PDF 104) -->
+        <p>
+            The direction of the normal to the surface toward that side which we regard as
+            the upper side is represented upon the auxiliary sphere by the point <m>L</m>. Let
+            <md>
+                <mrow>\cos L(1) = X, \qquad \cos L(2) = Y, \qquad \cos L(3) = Z.</mrow>
+            </md>
+            Also let <m>ds</m> denote an infinitely small line upon the surface; and, as its direction is
+            denoted by the point <m>\lambda</m> on the sphere, let
+            <md>
+                <mrow>\cos \lambda(1) = \xi, \qquad \cos \lambda(2) = \eta, \qquad \cos \lambda(3) = \zeta.</mrow>
+            </md>
+            We then have
+            <md>
+                <mrow>dx = \xi\, ds, \qquad dy = \eta\, ds, \qquad dz = \zeta\, ds,</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>P \xi + Q \eta + R \zeta = 0,</mrow>
+            </md>
+            and, since <m>\lambda L</m> must be equal to <m>90^\circ</m>, we have also
+            <md>
+                <mrow>X \xi + Y \eta + Z \zeta = 0.</mrow>
+            </md>
+            Since <m>P</m>, <m>Q</m>, <m>R</m>, <m>X</m>, <m>Y</m>, <m>Z</m> depend only on the position of the surface on which we take
+            the element, and since these equations hold for every direction of the element on the
+            surface, it is easily seen that <m>P</m>, <m>Q</m>, <m>R</m> must be proportional to <m>X</m>, <m>Y</m>, <m>Z</m>. Therefore
+            <md>
+                <mrow>P = X \mu, \qquad Q = Y \mu, \qquad R = Z \mu,</mrow>
+            </md>
+            Therefore, since
+            <md>
+                <mrow>X^2 + Y^2 + Z^2 = 1;</mrow>
+                <mrow>\mu = P X + Q Y + R Z</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\mu^2 = P^2 + Q^2 + R^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\mu = \pm \sqrt{(P^2 + Q^2 + R^2)}.</mrow>
+            </md>
+        </p>
+        <p>
+            If we go out from the surface, in the direction of the normal, a distance equal to
+            the element <m>\delta\rho</m>, then we shall have
+            <md>
+                <mrow>\delta x = X\, \delta\rho, \qquad \delta y = Y\, \delta\rho, \qquad \delta z = Z\, \delta\rho</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\delta f = P\, \delta x + Q\, \delta y + R\, \delta z = \mu\, \delta\rho.</mrow>
+            </md>
+            We see, therefore, how the sign of <m>\mu</m> depends on the change of sign of the value of
+            <m>f</m> in passing from the lower to the upper side.
+        </p>
+    </section>
+
+    <!-- Original: Art. 9 -->
+    <section xml:id="paper-1825-art-9">
+        <title/>
+        <p>
+            Let us cut the curved surface by a plane through the point to which our notation
+            refers; then we obtain a plane curve of which <m>ds</m> is an element, in connection
+            with which we shall retain the above notation. We shall regard as the upper side of
+            the plane that one on which the normal to the curved surface lies. Upon this plane
+            <!-- page 91 (PDF 105) -->
+            we erect a normal whose direction is expressed by the point <m>\mathfrak{L}</m> of the auxiliary
+            sphere. By moving along the curved line, <m>\lambda</m> and <m>L</m> will therefore change their positions,
+            while <m>\mathfrak{L}</m> remains constant, and <m>\lambda L</m> and <m>\lambda\mathfrak{L}</m> are always equal to <m>90^\circ</m>. Therefore
+            <m>\lambda</m> describes the great circle one of whose poles is <m>\mathfrak{L}</m>. The element of this great circle
+            will be equal to <m>\frac{ds}{r}</m>, if <m>r</m> denotes the radius of curvature of the curve. And again,
+            if we denote the direction of this element upon the sphere by <m>\lambda'</m>, then <m>\lambda'</m> will evidently
+            lie in the same great circle and be <m>90^\circ</m> from <m>\lambda</m> as well as from <m>\mathfrak{L}</m>. If we
+            now set
+            <md>
+                <mrow>\cos \lambda'(1) = \xi', \qquad \cos \lambda'(2) = \eta', \qquad \cos \lambda'(3) = \zeta',</mrow>
+            </md>
+            then we shall have
+            <md>
+                <mrow>d\xi = \xi' \frac{ds}{r}, \qquad d\eta = \eta' \frac{ds}{r}, \qquad d\zeta = \zeta' \frac{ds}{r},</mrow>
+            </md>
+            since, in fact, <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> are merely the coordinates of the point <m>\lambda</m> referred to the centre
+            of the sphere.
+        </p>
+        <p>
+            Since by the solution of the equation <m>f(x, y, z) = 0</m> the coordinate <m>z</m> may be
+            expressed in the form of a function of <m>x, y</m>, we shall, for greater simplicity, assume
+            that this has been done and that we have found
+            <md>
+                <mrow>z = F(x, y).</mrow>
+            </md>
+            We can then write as the equation of the surface
+            <md>
+                <mrow>z - F(x, y) = 0,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>f(x, y, z) = z - F(x, y).</mrow>
+            </md>
+        </p>
+        <p>
+            From this follows, if we set
+            <md>
+                <mrow>dF(x, y) = t\, dx + u\, dy,</mrow>
+                <mrow>P = -t, \qquad Q = -u, \qquad R = 1,</mrow>
+            </md>
+            where <m>t</m>, <m>u</m> are merely functions of <m>x</m> and <m>y</m>. We set also
+            <md>
+                <mrow>dt = T\, dx + U\, dy, \qquad du = U\, dx + V\, dy.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore upon the whole surface we have
+            <md>
+                <mrow>dz = t\, dx + u\, dy</mrow>
+            </md>
+            and therefore, on the curve,
+            <md>
+                <mrow>\zeta = t \xi + u \eta.</mrow>
+            </md>
+            Hence differentiation gives, on substituting the above values for <m>d\xi</m>, <m>d\eta</m>, <m>d\zeta</m>,
+            <md>
+                <mrow>(\zeta' - t \xi' - u \eta') \frac{ds}{r} \amp = \xi\, dt + \eta\, du</mrow>
+                <mrow>\amp = (\xi^2 T + 2\, \xi \eta U + \eta^2 V)\, ds,</mrow>
+            </md>
+            <!-- page 92 (PDF 106) -->
+            or
+            <!-- As printed: the first denominator has "eta' mu" where the line before has u (eta' u). -->
+            <md>
+                <mrow>\frac{1}{r} \amp = \frac{\xi^2 T + 2\, \xi \eta U + \eta^2 V}{-\xi' t - \eta' \mu + \zeta'}</mrow>
+                <mrow>\amp = \frac{Z(\xi^2 T + 2\, \xi \eta U + \eta^2 V)}{X \xi' + Y \eta' + Z \zeta'}</mrow>
+                <mrow>\amp = \frac{Z(\xi^2 T + 2\, \xi \eta U + \eta^2 V)}{\cos L\lambda'}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 10 -->
+    <section xml:id="paper-1825-art-10">
+        <title/>
+        <p>
+            <!-- The comma after "found" has a faint speck above it (it can look like a semicolon); read as a comma. -->
+            Before we further transform the expression just found, we will make a few
+            remarks about it.
+        </p>
+        <p>
+            A normal to a curve in its plane corresponds to two directions upon the sphere,
+            according as we draw it on the one or the other side of the curve. The one direction,
+            toward which the curve is <em>concave</em>, is denoted by <m>\lambda'</m>, the other by the opposite
+            point on the sphere. Both these points, like <m>L</m> and <m>\mathfrak{L}</m>, are <m>90^\circ</m> from <m>\lambda</m>, and therefore
+            lie in a great circle. And since <m>\mathfrak{L}</m> is also <m>90^\circ</m> from <m>\lambda</m>, <m>\mathfrak{L}L = 90^\circ - L\lambda'</m>, or
+            <m>= L\lambda' - 90^\circ</m>. Therefore
+            <md>
+                <mrow>\cos L\lambda' = \pm \sin \mathfrak{L}L,</mrow>
+            </md>
+            where <m>\sin \mathfrak{L}L</m> is necessarily positive. Since <m>r</m> is regarded as positive in our analysis,
+            the sign of <m>\cos L\lambda'</m> will be the same as that of
+            <md>
+                <mrow>Z(\xi^2 T + 2\, \xi \eta U + \eta^2 V).</mrow>
+            </md>
+            And therefore a positive value of this last expression means that <m>L\lambda'</m> is less than
+            <m>90^\circ</m>, or that the curve is concave toward the side on which lies the projection of the
+            normal to the surface upon the plane. A negative value, on the contrary, shows that
+            the curve is convex toward this side. Therefore, in general, we may set also
+            <md>
+                <mrow>\frac{1}{r} = \frac{Z(\xi^2 T + 2\, \xi \eta U + \eta^2 V)}{\sin \mathfrak{L}L},</mrow>
+            </md>
+            if we regard the radius of curvature as positive in the first case, and negative in
+            the second. <m>\mathfrak{L}L</m> is here the angle which our cutting plane makes with the plane
+            tangent to the curved surface, and we see that in the different cutting planes passed
+            through the same point and the same tangent the radii of curvature are proportional
+            to the sine of the inclination. Because of this simple relation, we shall limit ourselves
+            hereafter to the case where this angle is a right angle, and where the cutting
+            <!-- page 93 (PDF 107) -->
+            plane, therefore, is passed through the normal of the curved surface. Hence we have
+            for the radius of curvature the simple formula
+            <md>
+                <mrow>\frac{1}{r} = Z(\xi^2 T + 2\, \xi \eta U + \eta^2 V).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 11 -->
+    <section xml:id="paper-1825-art-11">
+        <title/>
+        <p>
+            Since an infinite number of planes may be passed through this normal, it follows
+            that there may be infinitely many different values of the radius of curvature. In this
+            case <m>T</m>, <m>U</m>, <m>V</m>, <m>Z</m> are regarded as constant, <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> as variable. In order to make the
+            latter depend upon a single variable, we take two fixed points <m>M</m>, <m>M'</m> <m>90^\circ</m> apart on the
+            great circle whose pole is <m>L</m>. Let their coordinates referred to the centre of the sphere
+            be <m>\alpha, \beta, \gamma;\ \alpha', \beta', \gamma'</m>. We have then
+            <md>
+                <mrow>\cos \lambda(1) = \cos \lambda M \cdot \cos M(1) + \cos \lambda M' \cdot \cos M'(1) + \cos \lambda L \cdot \cos L(1).</mrow>
+            </md>
+            If we set
+            <md>
+                <mrow>\lambda M = \phi,</mrow>
+            </md>
+            then we have
+            <md>
+                <mrow>\cos \lambda M' = \sin\phi,</mrow>
+            </md>
+            and the formula becomes
+            <md>
+                <mrow>\xi = \alpha \cos\phi + \alpha' \sin\phi,</mrow>
+            </md>
+            and likewise
+            <md>
+                <mrow>\eta \amp = \beta \cos\phi + \beta' \sin\phi,</mrow>
+                <mrow>\zeta \amp = \gamma \cos\phi + \gamma' \sin\phi.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore, if we set
+            <md>
+                <mrow>A \amp = (\alpha^2 T + 2\, \alpha\beta U + \beta^2 V) Z,</mrow>
+                <mrow>B \amp = (\alpha\alpha' T + (\alpha'\beta + \alpha\beta') U + \beta\beta' V) Z,</mrow>
+                <mrow>C \amp = (\alpha'^2 T + 2\, \alpha'\beta' U + \beta'^2 V) Z,</mrow>
+            </md>
+            we shall have
+            <md>
+                <mrow>\frac{1}{r} \amp = A \cos^2\phi + 2\, B \cos\phi \sin\phi + C \sin^2\phi</mrow>
+                <mrow>\amp = \frac{A + C}{2} + \frac{A - C}{2} \cos 2\phi + B \sin 2\phi.</mrow>
+            </md>
+            If we put
+            <md>
+                <mrow>\frac{A - C}{2} \amp = E \cos 2\theta,</mrow>
+                <mrow>B \amp = E \sin 2\theta,</mrow>
+            </md>
+            <!-- page 94 (PDF 108) -->
+            where we may assume that <m>E</m> has the same sign as <m>\frac{A - C}{2}</m>, then we have
+            <md>
+                <mrow>\frac{1}{r} = \tfrac{1}{2} (A + C) + E \cos 2(\phi - \theta).</mrow>
+            </md>
+            It is evident that <m>\phi</m> denotes the angle between the cutting plane and another plane
+            through this normal and that tangent which corresponds to the direction <m>M</m>. Evidently,
+            therefore, <m>\frac{1}{r}</m> takes its greatest (absolute) value, or <m>r</m> its smallest, when <m>\phi = \theta</m>; and <m>\frac{1}{r}</m>
+            its smallest absolute value, when <m>\phi = \theta + 90^\circ</m>. Therefore the greatest and the least
+            curvatures occur in two planes perpendicular to each other. Hence these extreme
+            values for <m>\frac{1}{r}</m> are
+            <md>
+                <mrow>\tfrac{1}{2}(A + C) \pm \sqrt{\left\{ \left(\frac{A - C}{2}\right)^2 + B^2 \right\}}.</mrow>
+            </md>
+            Their sum is <m>A + C</m> and their product is <m>AC - B^2</m>, or the product of the two extreme
+            radii of curvature is
+            <md>
+                <mrow>= \frac{1}{AC - B^2}.</mrow>
+            </md>
+            This product, which is of great importance, merits a more rigorous development.
+            In fact, from formulæ above we find
+            <md>
+                <mrow>AC - B^2 = (\alpha\beta' - \beta\alpha')^2 (TV - U^2) Z^2.</mrow>
+            </md>
+            But from the third formula in [Theorem] <xref ref="paper-1825-art-7-6" text="custom">6, Art. 7</xref>, we easily infer that
+            <md>
+                <mrow>\alpha\beta' - \beta\alpha' = \pm Z,</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>AC - B^2 = Z^4 (TV - U^2).</mrow>
+            </md>
+            Besides, from <xref ref="paper-1825-art-8" text="custom">Art. 8</xref>,
+            <md>
+                <mrow>Z \amp = \pm \frac{R}{\sqrt{(P^2 + Q^2 + R^2)}}</mrow>
+                <mrow>\amp = \pm \frac{1}{\sqrt{(1 + t^2 + u^2)}},</mrow>
+            </md>
+            therefore
+            <!-- The exponents of B and of the denominator are tiny and blurred (they look like 3); read as 2, as in the lines above. -->
+            <md>
+                <mrow>AC - B^2 = \frac{TV - U^2}{(1 + t^2 + u^2)^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Just as to <em>each</em> point on the curved surface corresponds a particular point <m>L</m> on
+            the auxiliary sphere, by means of the normal erected at this point and the radius of
+            <!-- page 95 (PDF 109) -->
+            the auxiliary sphere parallel to the normal, so the aggregate of the points on the
+            auxiliary sphere, which correspond to all the points of a <em>line</em> on the curved surface,
+            forms a line which will correspond to the line on the curved surface. And, likewise,
+            to every finite figure on the curved surface will correspond a finite figure on the
+            auxiliary sphere, the area of which upon the latter shall be regarded as the <term>measure
+            of the amplitude</term> of the former. We shall either regard this area as a number, in
+            which case the square of the radius of the auxiliary sphere is the unit, or else
+            express it in degrees, etc., setting the area of the hemisphere equal to <m>360^\circ</m>.
+        </p>
+        <p>
+            The comparison of the area upon the curved surface with the corresponding
+            amplitude leads to the idea of what we call the <term>measure of curvature</term> of the surface.
+            If the former is proportional to the latter, the curvature is called <term>uniform</term>;
+            and the quotient, when we divide the amplitude by the surface, is called the measure
+            of curvature. This is the case when the curved surface is a sphere, and the measure
+            of curvature is then a fraction whose numerator is unity and whose denominator is
+            the square of the radius.
+        </p>
+        <p>
+            We shall regard the measure of curvature as positive, if the boundaries of the
+            figures upon the curved surface and upon the auxiliary sphere run in the same sense;
+            as negative, if the boundaries enclose the figures in contrary senses. If they are not
+            proportional, the surface is <term>non-uniformily curved</term><!-- As printed: "non-uniformily"; should be "non-uniformly" (as on page 82). -->. And at each point there exists a
+            particular measure of curvature, which is obtained from the comparison of corresponding
+            infinitesimal parts upon the curved surface and the auxiliary sphere. Let <m>d\sigma</m> be
+            a surface element on the former, and <m>d\Sigma</m> the corresponding element upon the auxiliary
+            sphere, then
+            <md>
+                <mrow>\frac{d\Sigma}{d\sigma}</mrow>
+            </md>
+            will be the measure of curvature at this point.
+        </p>
+        <p>
+            In order to determine their boundaries, we first project both upon the <m>xy</m>-plane.
+            The magnitudes of these projections are <m>Z\, d\sigma</m>, <m>Z\, d\Sigma</m>. The sign of <m>Z</m> will show whether
+            the boundaries run in the same sense or in contrary senses around the surfaces and
+            their projections. We will suppose that the figure is a triangle; the projection upon
+            the <m>xy</m>-plane has the coordinates
+            <md>
+                <mrow>x, y; \qquad x + dx, y + dy; \qquad x + \delta x, y + \delta y.</mrow>
+            </md>
+            Hence its double area will be
+            <md>
+                <mrow>2\, Z\, d\sigma = dx \cdot \delta y - dy \cdot \delta x.</mrow>
+            </md>
+            To the projection of the corresponding element upon the sphere will correspond the
+            coordinates:
+            <!-- page 96 (PDF 110) -->
+            <md>
+                <mrow>\amp X, \amp \amp Y,</mrow>
+                <mrow>\amp X + \frac{\partial X}{\partial x} \cdot dx + \frac{\partial X}{\partial y} \cdot dy, \amp \amp Y + \frac{\partial Y}{\partial x} \cdot dx + \frac{\partial Y}{\partial y} \cdot dy,</mrow>
+                <mrow>\amp X + \frac{\partial X}{\partial x} \cdot \delta x + \frac{\partial X}{\partial y} \cdot \delta y, \amp \amp Y + \frac{\partial Y}{\partial x} \cdot \delta x + \frac{\partial Y}{\partial y} \cdot \delta y.</mrow>
+            </md>
+            From this the double area of the element is found to be
+            <md>
+                <mrow>2\, Z\, d\Sigma = {} \amp \left(\frac{\partial X}{\partial x} \cdot dx + \frac{\partial X}{\partial y} \cdot dy\right) \left(\frac{\partial Y}{\partial x} \cdot \delta x + \frac{\partial Y}{\partial y} \cdot \delta y\right)</mrow>
+                <mrow>\amp - \left(\frac{\partial X}{\partial x} \cdot \delta x + \frac{\partial X}{\partial y} \cdot \delta y\right) \left(\frac{\partial Y}{\partial x} \cdot dx + \frac{\partial Y}{\partial y} \cdot dy\right)</mrow>
+                <mrow>= {} \amp \left(\frac{\partial X}{\partial x} \cdot \frac{\partial Y}{\partial y} - \frac{\partial X}{\partial y} \cdot \frac{\partial Y}{\partial x}\right) (dx \cdot \delta y - dy \cdot \delta x).</mrow>
+            </md>
+            The measure of curvature is, therefore,
+            <md>
+                <mrow>= \frac{\partial X}{\partial x} \cdot \frac{\partial Y}{\partial y} - \frac{\partial X}{\partial y} \cdot \frac{\partial Y}{\partial x} = \omega.</mrow>
+            </md>
+            Since
+            <md>
+                <mrow>X = -t Z, \qquad Y = -u Z,</mrow>
+                <mrow>(1 + t^2 + u^2) Z^2 = 1,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>dX \amp = -Z^3 (1 + u^2)\, dt + Z^3 tu \cdot du,</mrow>
+                <mrow>dY \amp = +Z^3 tu \cdot dt - Z^3 (1 + t^2)\, du,</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>\frac{\partial X}{\partial x} \amp = Z^3 \{-(1 + u^2) T + tuU\}, \amp \frac{\partial Y}{\partial x} \amp = Z^3 \{tuT - (1 + t^2) U\},</mrow>
+                <mrow>\frac{\partial X}{\partial y} \amp = Z^3 \{-(1 + u^2) U + tuV\}, \amp \frac{\partial Y}{\partial y} \amp = Z^3 \{tuU - (1 + t^2) V\},</mrow>
+            </md>
+            and
+            <!-- In the last line the exponents of U and of the denominator are tiny and blurred (they look like 3); read as 2, as in the lines above. -->
+            <md>
+                <mrow>\omega \amp = Z^6 (TV - U^2) \bigl((1 + t^2)(1 + u^2) - t^2 u^2\bigr)</mrow>
+                <mrow>\amp = Z^6 (TV - U^2)(1 + t^2 + u^2)</mrow>
+                <mrow>\amp = Z^4 (TV - U^2)</mrow>
+                <mrow>\amp = \frac{TV - U^2}{(1 + t^2 + u^2)^2},</mrow>
+            </md>
+            the very same expression which we have found at the end of the preceding article.
+            Therefore we see that
+        </p>
+        <!-- page 97 (PDF 111) -->
+        <!-- Original: unnumbered theorem, set as an indented quotation without a heading, Art. 11 -->
+        <theorem xml:id="paper-1825-art-11-theorem">
+            <statement>
+                <p>
+                    <q>The measure of curvature is always expressed by means of a fraction whose
+                    numerator is unity and whose denominator is the product of the maximum
+                    and minimum radii of curvature in the planes passing through the normal.</q>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: Art. 12 -->
+    <section xml:id="paper-1825-art-12">
+        <title/>
+        <p>
+            We will now investigate the nature of shortest lines upon curved surfaces. The
+            nature of a curved line in space is determined, in general, in such a way that the
+            coordinates <m>x, y, z</m> of each point are regarded as functions of a single variable, which
+            we shall call <m>w</m>. The length of the curve, measured from an arbitrary origin to this
+            point, is then equal to
+            <md>
+                <mrow>\int \sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}} \cdot dw.</mrow>
+            </md>
+            If we allow the curve to change its position by an infinitely small variation, the variation
+            of the whole length will then be
+            <md>
+                <mrow>\amp = \int \frac{\frac{dx}{dw} \cdot d\delta x + \frac{dy}{dw} \cdot d\delta y + \frac{dz}{dw} \cdot d\delta z}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}} = \frac{\frac{dx}{dw} \cdot \delta x + \frac{dy}{dw} \cdot \delta y + \frac{dz}{dw} \cdot \delta z}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}}</mrow>
+                <mrow>\amp - \int \left\{ \delta x \cdot d \frac{\frac{dx}{dw}}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}} + \delta y \cdot d \frac{\frac{dy}{dw}}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}} \right.</mrow>
+                <mrow>\amp \qquad \left. + \delta z \cdot d \frac{\frac{dz}{dw}}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}} \right\}.</mrow>
+            </md>
+            The expression under the integral sign must vanish in the case of a minimum, as we
+            know. Since the curved line lies upon a given curved surface whose equation is
+            <md>
+                <mrow>P\, dx + Q\, dy + R\, dz = 0,</mrow>
+            </md>
+            the equation between the variations <m>\delta x</m>, <m>\delta y</m>, <m>\delta z</m>
+            <md>
+                <mrow>P\, \delta x + Q\, \delta y + R\, \delta z = 0</mrow>
+            </md>
+            must also hold. From this, by means of well known principles, we easily conclude
+            that the differentials
+            <!-- page 98 (PDF 112) -->
+            <md>
+                <mrow>d \cdot \frac{\frac{dx}{dw}}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}}, \qquad d \cdot \frac{\frac{dy}{dw}}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}},</mrow>
+                <mrow>d \cdot \frac{\frac{dz}{dw}}{\sqrt{\left\{ \left(\frac{dx}{dw}\right)^2 + \left(\frac{dy}{dw}\right)^2 + \left(\frac{dz}{dw}\right)^2 \right\}}}</mrow>
+            </md>
+            must be proportional to the quantities <m>P</m>, <m>Q</m>, <m>R</m> respectively. If <m>ds</m> is an element of
+            the curve; <m>\lambda</m> the point upon the auxiliary sphere, which represents the direction of
+            this element; <m>L</m> the point giving the direction of the normal as above; and <m>\xi, \eta, \zeta;\
+            X, Y, Z</m> the coordinates of the points <m>\lambda</m>, <m>L</m> referred to the centre of the auxiliary
+            sphere, then we have
+            <md>
+                <mrow>dx = \xi\, ds, \qquad dy = \eta\, ds, \qquad dz = \zeta\, ds,</mrow>
+                <mrow>\xi^2 + \eta^2 + \zeta^2 = 1.</mrow>
+            </md>
+            Therefore we see that the above differentials will be equal to <m>d\xi</m>, <m>d\eta</m>, <m>d\zeta</m>. And since
+            <m>P</m>, <m>Q</m>, <m>R</m> are proportional to the quantities <m>X</m>, <m>Y</m>, <m>Z</m>, the character of the shortest line
+            is such that
+            <md>
+                <mrow>\frac{d\xi}{X} = \frac{d\eta}{Y} = \frac{d\zeta}{Z}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 13 -->
+    <section xml:id="paper-1825-art-13">
+        <title/>
+        <p>
+            To every point of a curved line upon a curved surface there correspond two
+            points on the sphere, according to our point of view; namely, the point <m>\lambda</m>, which
+            represents the direction of the linear element, and the point <m>L</m>, which represents the
+            direction of the normal to the surface. The two are evidently <m>90^\circ</m> apart. In our
+            former investigation (<xref ref="paper-1825-art-9" text="custom">Art. 9</xref>), where [we] supposed the curved line to lie in a plane,
+            we had <em>two</em> other points upon the sphere; namely, <m>\mathfrak{L}</m>, which represents the direction
+            of the normal to the plane, and <m>\lambda'</m>, which represents the direction of the normal to
+            the element of the curve in the plane. In this case, therefore, <m>\mathfrak{L}</m> was a fixed point
+            and <m>\lambda</m>, <m>\lambda'</m> were always in a great circle whose pole was <m>\mathfrak{L}</m>. In generalizing these
+            considerations, we shall retain the notation <m>\mathfrak{L}</m>, <m>\lambda'</m>, but we must define the meaning of
+            these symbols from a more general point of view. When the curve <m>s</m> is described,
+            the points <m>L</m>, <m>\lambda</m> also describe curved lines upon the auxiliary sphere, which, generally
+            speaking, are no longer great circles. Parallel to the element of the second line,
+            <!-- page 99 (PDF 113) -->
+            we draw a radius of the auxiliary sphere to the point <m>\lambda'</m>, but instead of this point
+            we take the point opposite when <m>\lambda'</m> is more than <m>90^\circ</m> from <m>L</m>. In the first case, we
+            regard the element at <m>\lambda</m> as positive, and in the other as negative. Finally, let <m>\mathfrak{L}</m> be
+            the point on the auxiliary sphere, which is <m>90^\circ</m> from both <m>\lambda</m> and <m>\lambda'</m>, and which is so
+            taken that <m>\lambda</m>, <m>\lambda'</m>, <m>\mathfrak{L}</m> lie in the same order as (1), (2), (3).
+        </p>
+        <p>
+            The coordinates of the four points of the auxiliary sphere, referred to its centre,
+            are for
+            <md>
+                <mrow>\begin{array}{lccc} L \amp \quad X \amp Y \amp Z \\ \lambda \amp \quad \xi \amp \eta \amp \zeta \\ \lambda' \amp \quad \xi' \amp \eta' \amp \zeta' \\ \mathfrak{L} \amp \quad \alpha \amp \beta \amp \gamma. \end{array}</mrow>
+            </md>
+            Hence each of these 4 points describes a line upon the auxiliary sphere, whose elements
+            we shall express by <m>dL</m>, <m>d\lambda</m>, <m>d\lambda'</m>, <m>d\mathfrak{L}</m>. We have, therefore,
+            <md>
+                <mrow>d\xi \amp = \xi'\, d\lambda,</mrow>
+                <mrow>d\eta \amp = \eta'\, d\lambda,</mrow>
+                <mrow>d\zeta \amp = \zeta'\, d\lambda.</mrow>
+            </md>
+            In an analogous way we now call
+            <md>
+                <mrow>\frac{d\lambda}{ds}</mrow>
+            </md>
+            the <term>measure of curvature of the curved line upon the curved surface</term>, and its reciprocal
+            <md>
+                <mrow>\frac{ds}{d\lambda}</mrow>
+            </md>
+            the <term>radius of curvature</term>. If we denote the latter by <m>\rho</m>, then
+            <md>
+                <mrow>\rho\, d\xi \amp = \xi'\, ds,</mrow>
+                <mrow>\rho\, d\eta \amp = \eta'\, ds,</mrow>
+                <mrow>\rho\, d\zeta \amp = \zeta'\, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            If, therefore, our line be a shortest line, <m>\xi'</m>, <m>\eta'</m>, <m>\zeta'</m> must be proportional to the
+            quantities <m>X</m>, <m>Y</m>, <m>Z</m>. But, since at the same time
+            <md>
+                <mrow>\xi'^2 + \eta'^2 + \zeta'^2 = X^2 + Y^2 + Z^2 = 1,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\xi' = \pm X, \quad \eta' = \pm Y, \quad \zeta' = \pm Z,</mrow>
+            </md>
+            and since, further,
+            <md>
+                <mrow>\xi' X + \eta' Y + \zeta' Z \amp = \cos \lambda' L</mrow>
+                <mrow>\amp = \pm (X^2 + Y^2 + Z^2)</mrow>
+                <mrow>\amp = \pm 1,</mrow>
+            </md>
+            <!-- page 100 (PDF 114) -->
+            and since we always choose the point <m>\lambda'</m> so that
+            <md>
+                <mrow>\lambda' L \lt 90^\circ,</mrow>
+            </md>
+            then for the shortest line
+            <md>
+                <mrow>\lambda' L = 0,</mrow>
+            </md>
+            or <m>\lambda'</m> and <m>L</m> must coincide. Therefore
+            <md>
+                <mrow>\rho\, d\xi \amp = X\, ds,</mrow>
+                <mrow>\rho\, d\eta \amp = Y\, ds,</mrow>
+                <mrow>\rho\, d\zeta \amp = Z\, ds,</mrow>
+            </md>
+            and we have here, instead of 4 curved lines upon the auxiliary sphere, only 3 to consider.
+            Every element of the second line is therefore to be regarded as lying in the
+            great circle <m>L\lambda</m>. And the positive or negative value of <m>\rho</m> refers to the concavity
+            or the convexity of the curve in the direction of the normal.
+        </p>
+    </section>
+
+    <!-- Original: Art. 14 -->
+    <section xml:id="paper-1825-art-14">
+        <title/>
+        <p>
+            We shall now investigate the spherical angle upon the auxiliary sphere, which
+            the great circle going from <m>L</m> toward <m>\lambda</m> makes with that one going from <m>L</m> toward
+            one of the fixed points (1), (2), (3); <em>e. g.</em>, toward (3). In order to have something
+            definite here, we shall consider the sense from <m>L(3)</m> to <m>L\lambda</m> the same as that in which
+            (1), (2), and (3) lie. If we call this angle <m>\phi</m>, then it follows from the theorem of <xref ref="paper-1825-art-7" text="custom">Art.
+            7</xref> that
+            <md>
+                <mrow>\sin L(3) \cdot \sin L\lambda \cdot \sin\phi = Y\xi - X\eta,</mrow>
+            </md>
+            or, since <m>L\lambda = 90^\circ</m> and
+            <md>
+                <mrow>\sin L(3) = \sqrt{(X^2 + Y^2)} = \sqrt{(1 - Z^2)},</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\sin\phi = \frac{Y\xi - X\eta}{\sqrt{(X^2 + Y^2)}}.</mrow>
+            </md>
+            Furthermore,
+            <md>
+                <mrow>\sin L(3) \cdot \sin L\lambda \cdot \cos\phi = \zeta,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\cos\phi = \frac{\zeta}{\sqrt{(X^2 + Y^2)}}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\tan\phi = \frac{Y\xi - X\eta}{\zeta} = \frac{\zeta'}{\zeta}.</mrow>
+            </md>
+            <!-- page 101 (PDF 115) -->
+            Hence we have
+            <md>
+                <mrow>d\phi = \frac{\zeta Y\, d\xi - \zeta X\, d\eta - (Y\xi - X\eta)\, d\zeta + \xi\zeta\, dY - \eta\zeta\, dX}{(Y\xi - X\eta)^2 + \zeta^2}.</mrow>
+            </md>
+            The denominator of this expression is
+            <md>
+                <mrow>\amp = Y^2 \xi^2 - 2\, XY \xi\eta + X^2 \eta^2 + \zeta^2</mrow>
+                <mrow>\amp = -(X\xi + Y\eta)^2 + (X^2 + Y^2)(\xi^2 + \eta^2) + \zeta^2</mrow>
+                <mrow>\amp = -Z^2 \zeta^2 + (1 - Z^2)(1 - \zeta^2) + \zeta^2</mrow>
+                <mrow>\amp = 1 - Z^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>d\phi = \frac{\zeta Y\, d\xi - \zeta X\, d\eta + (X\eta - Y\xi)\, d\zeta - \eta\zeta\, dX + \xi\zeta\, dY}{1 - Z^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            We verify readily by expansion the identical equation
+            <md>
+                <mrow>\amp \eta\zeta (X^2 + Y^2 + Z^2) + YZ (\xi^2 + \eta^2 + \zeta^2)</mrow>
+                <mrow>\amp = (X\xi + Y\eta + Z\zeta)(Z\eta + Y\zeta) + (X\zeta - Z\xi)(X\eta - Y\xi)</mrow>
+            </md>
+            and likewise
+            <md>
+                <mrow>\amp \xi\zeta (X^2 + Y^2 + Z^2) + XZ (\xi^2 + \eta^2 + \zeta^2)</mrow>
+                <mrow>\amp = (X\xi + Y\eta + Z\zeta)(X\zeta + Z\xi) + (Y\xi - X\eta)(Y\zeta - Z\eta).</mrow>
+            </md>
+            We have, therefore,
+            <md>
+                <mrow>\eta\zeta \amp = -YZ + (X\zeta - Z\xi)(X\eta - Y\xi),</mrow>
+                <mrow>\xi\zeta \amp = -XZ + (Y\xi - X\eta)(Y\zeta - Z\eta).</mrow>
+            </md>
+            Substituting these values, we obtain
+            <md>
+                <mrow>d\phi = {} \amp \frac{Z}{1 - Z^2} (Y\, dX - X\, dY) + \frac{\zeta Y\, d\xi - \zeta X\, d\eta}{1 - Z^2}</mrow>
+                <mrow>\amp + \frac{X\eta - Y\xi}{1 - Z^2} \{d\zeta - (X\zeta - Z\xi)\, dX - (Y\zeta - Z\eta)\, dY\}.</mrow>
+            </md>
+            Now
+            <md>
+                <mrow>X\, dX + Y\, dY + Z\, dZ \amp = 0,</mrow>
+                <mrow>\xi\, dX + \eta\, dY + \zeta\, dZ \amp = -X\, d\xi - Y\, d\eta - Z\, d\zeta.</mrow>
+            </md>
+            On substituting we obtain, instead of what stands in the parenthesis,
+            <md>
+                <mrow>d\zeta - Z(X\, d\xi + Y\, d\eta + Z\, d\zeta).</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>d\phi = {} \amp \frac{Z}{1 - Z^2} (Y\, dX - X\, dY) + \frac{d\xi}{1 - Z^2} \{\zeta Y - \eta X^2 Z + \xi XYZ\}</mrow>
+                <mrow>\amp - \frac{d\eta}{1 - Z^2} \{\zeta X + \eta XYZ - \xi Y^2 Z\}</mrow>
+                <mrow>\amp + d\zeta\, (\eta X - \xi Y).</mrow>
+            </md>
+            <!-- page 102 (PDF 116) -->
+            Since, further,
+            <md>
+                <mrow>\eta X^2 Z - \xi XYZ \amp = \eta X^2 Z + \eta Y^2 Z + \zeta ZYZ</mrow>
+                <mrow>\amp = \eta Z (1 - Z^2) + \zeta YZ^2,</mrow>
+                <mrow>\eta XYZ - \xi Y^2 Z \amp = -\xi X^2 Z - \zeta XZ^2 - \xi Y^2 Z</mrow>
+                <mrow>\amp = -\xi Z (1 - Z^2) - \zeta XZ^2,</mrow>
+            </md>
+            our whole expression becomes
+            <md>
+                <mrow>d\phi = {} \amp \frac{Z}{1 - Z^2} (Y\, dX - X\, dY)</mrow>
+                <mrow>\amp + (\zeta Y - \eta Z)\, d\xi + (\xi Z - \zeta X)\, d\eta + (\eta X - \xi Y)\, d\zeta.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: Art. 15 -->
+    <section xml:id="paper-1825-art-15">
+        <title/>
+        <p>
+            The formula just found is true in general, whatever be the nature of the curve.
+            But if this be a shortest line, then it is clear that the last three terms destroy each
+            other, and consequently
+            <md>
+                <mrow>d\phi = -\frac{Z}{1 - Z^2} (X\, dY - Y\, dX).</mrow>
+            </md>
+            But we see at once that
+            <md>
+                <mrow>\frac{Z}{1 - Z^2} (X\, dY - Y\, dX)</mrow>
+            </md>
+            is nothing but the area of the part of the auxiliary sphere, which is formed between
+            the element of the line <m>L</m>, the two great circles drawn through its extremities and
+            (3), and the element thus intercepted on the great circle through (1) and (2). This
+            surface is considered positive, if <m>L</m> and (3) lie on the same side of (1) (2), and if the
+            <!-- page 103 (PDF 117) -->
+            direction from <m>P</m> to <m>P'</m> is the same as that from (2) to (1); negative, if the contrary
+            of one of these conditions hold; positive again, if the contrary of both conditions be
+            true. In other words, the surface is considered positive if we go around the circumference
+            of the figure <m>LL'P'P</m> in the same sense as (1) (2) (3); negative, if we go
+            in the contrary sense.
+        </p>
+        <!-- The three diagrams are set across page 102 between the words "its extremities and" and "(3), and the element"; they have no caption or number. Their labels are Fraktur L's (written L in the text). -->
+        <figure xml:id="paper-1825-figure-1">
+            <caption/>
+            <image source="paper-1825-figure-1" width="90%">
+                <description><p>
+                    Three small diagrams in a row, each with a horizontal line (the great circle through (1) and (2)),
+                    labelled (2) at its left end and (1) at its right end, with two points P and P prime marked on it.
+                    Vertical segments rise or fall from P and P prime to the points Fraktur L and Fraktur L prime on a
+                    curve. In the first, the curve lies above the line, (3) is above, and the strip between is marked plus.
+                    In the second, the curve lies above the line but (3) is below it, and the strip is marked minus.
+                    In the third, the curve lies below the line while (3) is above it, and the strip is marked minus.
+                </p></description>
+            </image>
+        </figure>
+        <p>
+            If we consider now a finite part of the line from <m>L</m> to <m>L'</m> and denote by <m>\phi</m>, <m>\phi'</m>
+            the values of the angles at the two extremities, then we have
+            <md>
+                <mrow>\phi' = \phi + \text{Area } LL'P'P,</mrow>
+            </md>
+            the sign of the area being taken as explained.
+        </p>
+        <p>
+            Now let us assume further that, from the origin upon the curved surface, infinitely
+            many other shortest lines go out, and denote by <m>A</m> that indefinite angle which the
+            first element, moving counter-clockwise, makes with the first element of the first line;
+            and through the other extremities of the different curved lines let a curved line be drawn,
+            concerning which, first of all, we leave it undecided whether it be a shortest line or
+            not. If we suppose also that those indefinite values, which
+            for the first line were <m>\phi, \phi'</m>, be denoted by <m>\psi, \psi'</m> for each of
+            these lines, then <m>\psi' - \psi</m> is capable of being represented in
+            the same manner on the auxiliary sphere by the space
+            <m>LL'_1P'_1P</m>. Since evidently <m>\psi = \phi - A</m>, the space
+            <md>
+                <mrow>LL'_1P'_1P'L'L \amp = \psi' - \psi - \phi' + \phi</mrow>
+                <mrow>\amp = \psi' - \phi' + A</mrow>
+                <mrow>\amp = LL'_1L'L + L'L'_1P'_1P'.</mrow>
+            </md>
+        </p>
+        <!-- The figure is set at the right of the paragraph above, on page 103; it has no caption or number. Its labels are Fraktur L's (written L in the text). -->
+        <figure xml:id="paper-1825-figure-2">
+            <caption/>
+            <image source="paper-1825-figure-2" width="30%">
+                <description><p>
+                    A horizontal line with three points marked on it, from left to right P, P prime, and P prime sub 1.
+                    Vertical segments rise from each: from P to the point Fraktur L, from P prime to Fraktur L prime,
+                    and from P prime sub 1 to Fraktur L prime sub 1, which is the highest. Curved arcs join L to L prime
+                    (slightly sagging), L to L prime sub 1 (rising, concave), and L prime to L prime sub 1.
+                </p></description>
+            </image>
+        </figure>
+        <p>
+            If the bounding line is also a shortest line, and, when prolonged, makes with
+            <m>LL'</m>, <m>LL'_1</m> the angles <m>B, B_1</m>; if, further, <m>\chi, \chi_1</m> denote the same at the points <m>L', L'_1</m>,
+            that <m>\phi</m> did at <m>L</m> in the line <m>LL'</m>, then we have
+            <md>
+                <mrow>\chi_1 \amp = \chi + \text{Area } L'L'_1P'_1P',</mrow>
+                <mrow>\psi' - \phi' + A \amp = LL'_1L'L + \chi_1 - \chi;</mrow>
+            </md>
+            but
+            <md>
+                <mrow>\phi' \amp = \chi + B,</mrow>
+                <mrow>\psi' \amp = \chi_1 + B_1,</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>B_1 - B + A = LL'_1L'L.</mrow>
+            </md>
+            The angles of the triangle <m>LL'L'_1</m> evidently are
+            <md>
+                <mrow>A, \qquad 180^\circ - B, \qquad B_1,</mrow>
+            </md>
+            <!-- page 104 (PDF 118) -->
+            therefore their sum is
+            <md>
+                <mrow>180^\circ + LL'_1L'L.</mrow>
+            </md>
+        </p>
+        <p>
+            The form of the proof will require some modification and explanation, if the point
+            (3) falls within the triangle. But, in general, we conclude
+        </p>
+        <!-- Original: unnumbered theorem, set as an indented quotation without a heading, Art. 15 -->
+        <theorem xml:id="paper-1825-art-15-theorem">
+            <statement>
+                <p>
+                    <q>The sum of the three angles of a triangle, which is formed of shortest lines
+                    upon an arbitrary curved surface, is equal to the sum of <m>180^\circ</m> and the area of
+                    the triangle upon the auxiliary sphere, the boundary of which is formed by the
+                    points <m>L</m>, corresponding to the points in the boundary of the original triangle,
+                    and in such a manner that the area of the triangle may be regarded as positive
+                    or negative according as it is inclosed by its boundary in the same sense as
+                    the original figure or the contrary.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wherefore we easily conclude also that the sum of all the angles of a polygon
+            of <m>n</m> sides, which are shortest lines upon the curved surface, is [equal to] the sum
+            of <m>(n - 2)\, 180^\circ +</m> the area of the polygon upon the sphere etc.
+        </p>
+    </section>
+
+    <!-- Original: Art. 16 -->
+    <section xml:id="paper-1825-art-16">
+        <title/>
+        <p>
+            If one curved surface can be completely developed upon another surface, then all
+            lines upon the first surface will evidently retain their magnitudes after the development
+            upon the other surface; likewise the angles which are formed by the intersection
+            of two lines. Evidently, therefore, such lines also as are shortest lines upon
+            one surface remain shortest lines after the development. Whence, if to any arbitrary
+            polygon formed of shortest lines, while it is upon the first surface, there corresponds
+            the figure of the zeniths upon the auxiliary sphere, the area of which is
+            <m>A</m>, and if, on the other hand, there corresponds to the same polygon, after its development
+            upon another surface, a figure of the zeniths upon the auxiliary sphere, the
+            area of which is <m>A'</m>, it follows at once that in every case
+            <md>
+                <mrow>A = A'.</mrow>
+            </md>
+            Although this proof originally presupposes the boundaries of the figures to be shortest
+            lines, still it is easily seen that it holds generally, whatever the boundary may be.
+            For, in fact, if the theorem is independent of the number of sides, nothing will prevent
+            us from imagining for every polygon, of which some or all of its sides are not
+            shortest lines, another of infinitely many sides all of which are shortest lines.
+        </p>
+        <p>
+            Further, it is clear that every figure retains also its area after the transformation
+            by development.
+        </p>
+        <!-- page 105 (PDF 119) -->
+        <p>
+            We shall here consider 4 figures:
+            <ol marker="1)">
+                <li>an arbitrary figure upon the first surface,</li>
+                <li>the figure on the auxiliary sphere, which corresponds to the zeniths of the
+                previous figure,</li>
+                <li>the figure upon the second surface, which No. 1 forms by the development,</li>
+                <li>the figure upon the auxiliary sphere, which corresponds to the zeniths of
+                No. 3.</li>
+            </ol>
+        </p>
+        <p>
+            Therefore, according to what we have proved, 2 and 4 have equal areas, as also
+            1 and 3. Since we assume these figures infinitely small, the quotient obtained by
+            dividing 2 by 1 is the measure of curvature of the first curved surface at this point,
+            and likewise the quotient obtained by dividing 4 by 3, that of the second surface.
+            From this follows the important theorem:
+        </p>
+        <!-- Original: unnumbered theorem, set as an indented quotation without a heading, Art. 16 -->
+        <theorem xml:id="paper-1825-art-16-theorem-1">
+            <statement>
+                <p>
+                    <q>In the transformation of surfaces by development the measure of curvature
+                    at every point remains unchanged.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This is true, therefore, of the product of the greatest and smallest radii of curvature.
+        </p>
+        <p>
+            In the case of the plane, the measure of curvature is evidently everywhere zero.
+            Whence follows therefore the important theorem:
+        </p>
+        <!-- Original: unnumbered theorem, set as an indented quotation without a heading, Art. 16 -->
+        <theorem xml:id="paper-1825-art-16-theorem-2">
+            <statement>
+                <p>
+                    <q>For all surfaces developable upon a plane the measure of curvature everywhere
+                    vanishes,</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            or
+            <md>
+                <mrow>\left(\frac{\partial^2 z}{\partial x \partial y}\right)^2 - \left(\frac{\partial^2 z}{\partial x^2}\right) \left(\frac{\partial^2 z}{\partial y^2}\right) = 0,</mrow>
+            </md>
+            which criterion is elsewhere derived from other principles, though, as it seems to us,
+            not with the desired rigor. It is clear that in all such surfaces the zeniths of all
+            points can not fill out any space, and therefore they must all lie in a line.
+        </p>
+    </section>
+
+    <!-- Original: Art. 17 -->
+    <section xml:id="paper-1825-art-17">
+        <title/>
+        <p>
+            From a given point on a curved surface we shall let an infinite number of shortest
+            lines go out, which shall be distinguished from one another by the angle which their
+            first elements make with the first element of a <em>definite</em> shortest line. This angle we
+            shall call <m>\theta</m>. Further, let <m>s</m> be the length [measured from the given point] of a part
+            of such a shortest line, and let its extremity have the coordinates <m>x, y, z</m>. Since <m>\theta</m>
+            and <m>s</m>, therefore, belong to a perfectly definite point on the curved surface, we can
+            regard <m>x, y, z</m> as functions of <m>\theta</m> and <m>s</m>. The direction of the element of <m>s</m> corresponds
+            to the point <m>\lambda</m> on the sphere, whose coordinates are <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>. Thus we shall have
+            <!-- page 106 (PDF 120) -->
+            <md>
+                <mrow>\xi = \frac{\partial x}{\partial s}, \qquad \eta = \frac{\partial y}{\partial s}, \qquad \zeta = \frac{\partial z}{\partial s}.</mrow>
+            </md>
+        </p>
+        <p>
+            The extremities of all shortest lines of equal lengths <m>s</m> correspond to a curved
+            line whose length we may call <m>t</m>. We can evidently consider <m>t</m> as a function of <m>s</m> and
+            <m>\theta</m>, and if the direction of the element of <m>t</m> corresponds upon the sphere to the point <m>\lambda'</m>
+            whose coordinates are <m>\xi'</m>, <m>\eta'</m>, <m>\zeta'</m>, we shall have
+            <md>
+                <mrow>\xi' \cdot \frac{\partial t}{\partial \theta} = \frac{\partial x}{\partial \theta}, \qquad \eta' \cdot \frac{\partial t}{\partial \theta} = \frac{\partial y}{\partial \theta}, \qquad \zeta' \cdot \frac{\partial t}{\partial \theta} = \frac{\partial z}{\partial \theta}.</mrow>
+            </md>
+            Consequently
+            <md>
+                <mrow>(\xi\xi' + \eta\eta' + \zeta\zeta') \frac{\partial t}{\partial \theta} = \frac{\partial x}{\partial s} \cdot \frac{\partial x}{\partial \theta} + \frac{\partial y}{\partial s} \cdot \frac{\partial y}{\partial \theta} + \frac{\partial z}{\partial s} \cdot \frac{\partial z}{\partial \theta}.</mrow>
+            </md>
+            This magnitude we shall denote by <m>u</m>, which itself, therefore, will be a function of <m>\theta</m> and <m>s</m>.
+        </p>
+        <p>
+            We find, then, if we differentiate with respect to <m>s</m>,
+            <md>
+                <mrow>\frac{\partial u}{\partial s} \amp = \frac{\partial^2 x}{\partial s^2} \cdot \frac{\partial x}{\partial \theta} + \frac{\partial^2 y}{\partial s^2} \cdot \frac{\partial y}{\partial \theta} + \frac{\partial^2 z}{\partial s^2} \cdot \frac{\partial z}{\partial \theta} + \frac{1}{2} \frac{\partial \left\{ \left(\frac{\partial x}{\partial s}\right)^2 + \left(\frac{\partial y}{\partial s}\right)^2 + \left(\frac{\partial z}{\partial s}\right)^2 \right\}}{\partial \theta}</mrow>
+                <mrow>\amp = \frac{\partial^2 x}{\partial s^2} \cdot \frac{\partial x}{\partial \theta} + \frac{\partial^2 y}{\partial s^2} \cdot \frac{\partial y}{\partial \theta} + \frac{\partial^2 z}{\partial s^2} \cdot \frac{\partial z}{\partial \theta},</mrow>
+            </md>
+            because
+            <md>
+                <mrow>\left(\frac{\partial x}{\partial s}\right)^2 + \left(\frac{\partial y}{\partial s}\right)^2 + \left(\frac{\partial z}{\partial s}\right)^2 = 1,</mrow>
+            </md>
+            and therefore its differential is equal to zero.
+        </p>
+        <p>
+            But since all points [belonging] to one constant value of <m>\theta</m> lie on a shortest line,
+            if we denote by <m>L</m> the zenith of the point to which <m>s</m>, <m>\theta</m> correspond and by <m>X</m>, <m>Y</m>, <m>Z</m>
+            the coordinates of <m>L</m>, [from the last formulæ of <xref ref="paper-1825-art-13" text="custom">Art. 13</xref>],
+            <md>
+                <mrow>\frac{\partial^2 x}{\partial s^2} = \frac{X}{p}, \qquad \frac{\partial^2 y}{\partial s^2} = \frac{Y}{p}, \qquad \frac{\partial^2 z}{\partial s^2} = \frac{Z}{p},</mrow>
+            </md>
+            if <m>p</m> is the radius of curvature. We have, therefore,
+            <md>
+                <mrow>p \cdot \frac{\partial u}{\partial s} = X \frac{\partial x}{\partial \theta} + Y \frac{\partial y}{\partial \theta} + Z \frac{\partial z}{\partial \theta} = \frac{\partial t}{\partial \theta} (X \xi' + Y \eta' + Z \zeta').</mrow>
+            </md>
+            But
+            <md>
+                <mrow>X \xi' + Y \eta' + Z \zeta' = \cos L\lambda' = 0,</mrow>
+            </md>
+            because, evidently, <m>\lambda'</m> lies on the great circle whose pole is <m>L</m>. Therefore we have
+            <md>
+                <mrow>\frac{\partial u}{\partial s} = 0,</mrow>
+            </md>
+            <!-- page 107 (PDF 121) -->
+            or <m>u</m> independent of <m>s</m>, and therefore a function of <m>\theta</m> alone. But for <m>s = 0</m>, it is evident
+            that <m>t = 0</m>, <m>\frac{\partial t}{\partial \theta} = 0</m>, and therefore <m>u = 0</m>. Whence we conclude that, in general,
+            <m>u = 0</m>, or
+            <md>
+                <mrow>\cos \lambda\lambda' = 0.</mrow>
+            </md>
+            From this follows the beautiful theorem:
+        </p>
+        <!-- Original: unnumbered theorem, set as an indented quotation without a heading, Art. 17 -->
+        <theorem xml:id="paper-1825-art-17-theorem">
+            <statement>
+                <p>
+                    <q>If all lines drawn from a point on the curved surface are shortest lines of
+                    equal lengths, they meet the line which joins their extremities everywhere at
+                    right angles.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We can show in a similar manner that, if upon the curved surface any curved
+            line whatever is given, and if we suppose drawn from every point of this line toward
+            the same side of it and at right angles to it only shortest lines of equal lengths, the
+            extremities of which are joined by a line, this line will be cut at right angles by
+            those lines in all its points. We need only let <m>\theta</m> in the above development represent
+            the length of the <em>given</em> curved line from an arbitrary point, and then the above calculations
+            retain their validity, except that <m>u = 0</m> for <m>s = 0</m> is now contained in the
+            hypothesis.
+        </p>
+    </section>
+
+    <!-- Original: Art. 18 -->
+    <section xml:id="paper-1825-art-18">
+        <title/>
+        <p>
+            The relations arising from these constructions deserve to be developed still more
+            fully. We have, in the first place, if, for brevity, we write <m>m</m> for <m>\frac{\partial t}{\partial \theta}</m>,
+            <!-- The equation numbers (1) to (8), and [9] to [11] in square brackets, are printed at the left. -->
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="paper-1825-eq-1" number="yes">\frac{\partial x}{\partial s} \amp = \xi, \amp \frac{\partial y}{\partial s} \amp = \eta, \amp \frac{\partial z}{\partial s} \amp = \zeta,</mrow>
+                <!-- Original: (2) -->
+                <mrow xml:id="paper-1825-eq-2" number="yes">\frac{\partial x}{\partial \theta} \amp = m \xi', \amp \frac{\partial y}{\partial \theta} \amp = m \eta', \amp \frac{\partial z}{\partial \theta} \amp = m \zeta',</mrow>
+            </md>
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="paper-1825-eq-3" number="yes">\xi^2 + \eta^2 + \zeta^2 \amp = 1,</mrow>
+                <!-- Original: (4) -->
+                <mrow xml:id="paper-1825-eq-4" number="yes">\xi'^2 + \eta'^2 + \zeta'^2 \amp = 1,</mrow>
+                <!-- Original: (5) -->
+                <mrow xml:id="paper-1825-eq-5" number="yes">\xi\xi' + \eta\eta' + \zeta\zeta' \amp = 0.</mrow>
+            </md>
+            Furthermore,
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="paper-1825-eq-6" number="yes">X^2 + Y^2 + Z^2 \amp = 1,</mrow>
+                <!-- Original: (7) -->
+                <mrow xml:id="paper-1825-eq-7" number="yes">X \xi + Y \eta + Z \zeta \amp = 0,</mrow>
+                <!-- Original: (8) -->
+                <mrow xml:id="paper-1825-eq-8" number="yes">X \xi' + Y \eta' + Z \zeta' \amp = 0,</mrow>
+            </md>
+            and
+            <md>
+                <!-- Original: [9] -->
+                <mrow xml:id="paper-1825-eq-9" number="yes">\left\{ \begin{aligned} X \amp = \zeta\eta' - \eta\zeta', \\ Y \amp = \xi\zeta' - \zeta\xi', \\ Z \amp = \eta\xi' - \xi\eta'; \end{aligned} \right.</mrow>
+            </md>
+            <!-- page 108 (PDF 122) -->
+            <md>
+                <!-- Original: [10] -->
+                <mrow xml:id="paper-1825-eq-10" number="yes">\left\{ \begin{aligned} \xi' \amp = \eta Z - \zeta Y, \\ \eta' \amp = \zeta X - \xi Z, \\ \zeta' \amp = \xi Y - \eta X; \end{aligned} \right.</mrow>
+            </md>
+            <md>
+                <!-- Original: [11] -->
+                <mrow xml:id="paper-1825-eq-11" number="yes">\left\{ \begin{aligned} \xi \amp = Y \zeta' - Z \eta', \\ \eta \amp = Z \xi' - X \zeta', \\ \zeta \amp = X \eta' - Y \xi'. \end{aligned} \right.</mrow>
+            </md>
+        </p>
+        <p>
+            Likewise, <m>\frac{\partial \xi}{\partial s}</m>, <m>\frac{\partial \eta}{\partial s}</m>, <m>\frac{\partial \zeta}{\partial s}</m> are proportional to <m>X</m>, <m>Y</m>, <m>Z</m>, and if we set
+            <md>
+                <mrow>\frac{\partial \xi}{\partial s} = p X, \qquad \frac{\partial \eta}{\partial s} = p Y, \qquad \frac{\partial \zeta}{\partial s} = p Z,</mrow>
+            </md>
+            where <m>\frac{1}{p}</m> denotes the radius of curvature of the line <m>s</m>, then
+            <md>
+                <mrow>p = X \frac{\partial \xi}{\partial s} + Y \frac{\partial \eta}{\partial s} + Z \frac{\partial \zeta}{\partial s}.</mrow>
+            </md>
+            By differentiating <xref ref="paper-1825-eq-7" text="custom">(7)</xref> with respect to <m>s</m>, we obtain
+            <md>
+                <mrow>-p = \xi \frac{\partial X}{\partial s} + \eta \frac{\partial Y}{\partial s} + \zeta \frac{\partial Z}{\partial s}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- As printed: the third fraction has an italic d (d zeta') where the other two have the round partial sign. -->
+            We can easily show that <m>\frac{\partial \xi'}{\partial s}</m>, <m>\frac{\partial \eta'}{\partial s}</m>, <m>\frac{d \zeta'}{\partial s}</m> also are proportional to <m>X</m>, <m>Y</m>, <m>Z</m>. In fact,
+            [from <xref ref="paper-1825-eq-10" text="custom">10</xref>] the values of these quantities are also [equal to]
+            <md>
+                <mrow>\eta \frac{\partial Z}{\partial s} - \zeta \frac{\partial Y}{\partial s}, \qquad \zeta \frac{\partial X}{\partial s} - \xi \frac{\partial Z}{\partial s}, \qquad \xi \frac{\partial Y}{\partial s} - \eta \frac{\partial X}{\partial s},</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>Y \frac{\partial \xi'}{\partial s} - X \frac{\partial \eta'}{\partial s} \amp = -\zeta \left(\frac{Y \partial Y}{\partial s} + \frac{X \partial X}{\partial s}\right) + \frac{\partial Z}{\partial s} (Y \eta + X \xi)</mrow>
+                <mrow>\amp = -\zeta \left(\frac{X \partial X + Y \partial Y + Z \partial Z}{\partial s}\right) + \frac{\partial Z}{\partial s} (X \xi + Y \eta + Z \zeta)</mrow>
+                <mrow>\amp = 0,</mrow>
+            </md>
+            and likewise the others. We set, therefore,
+            <md>
+                <mrow>\frac{\partial \xi'}{\partial s} = p' X, \qquad \frac{\partial \eta'}{\partial s} = p' Y, \qquad \frac{\partial \zeta'}{\partial s} = p' Z,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>p' = \pm \sqrt{\left\{ \left(\frac{\partial \xi'}{\partial s}\right)^2 + \left(\frac{\partial \eta'}{\partial s}\right)^2 + \left(\frac{\partial \zeta'}{\partial s}\right)^2 \right\}}</mrow>
+            </md>
+            <!-- page 109 (PDF 123) -->
+            and also
+            <md>
+                <mrow>p' = X \frac{\partial \xi'}{\partial s} + Y \frac{\partial \eta'}{\partial s} + Z \frac{\partial \zeta'}{\partial s}.</mrow>
+            </md>
+            Further [we obtain], from the result obtained by differentiating <xref ref="paper-1825-eq-8" text="custom">(8)</xref>,
+            <md>
+                <mrow>-p' = \xi' \frac{\partial X}{\partial s} + \eta' \frac{\partial Y}{\partial s} + \zeta' \frac{\partial Z}{\partial s}.</mrow>
+            </md>
+            But we can derive two other expressions for this. We have
+            <md>
+                <mrow>\frac{\partial m \xi'}{\partial s} = \frac{\partial \xi}{\partial \theta}, \qquad \left[\frac{\partial m \eta'}{\partial s} = \frac{\partial \eta}{\partial \theta}, \qquad \frac{\partial m \zeta'}{\partial s} = \frac{\partial \zeta}{\partial \theta},\right]</mrow>
+            </md>
+            therefore [because of <xref ref="paper-1825-eq-8" text="custom">(8)</xref>]
+            <md>
+                <mrow>m p' = X \frac{\partial \xi}{\partial \theta} + Y \frac{\partial \eta}{\partial \theta} + Z \frac{\partial \zeta}{\partial \theta},</mrow>
+            </md>
+            [and therefore, from <xref ref="paper-1825-eq-7" text="custom">(7)</xref>,]
+            <md>
+                <mrow>-m p' = \xi \frac{\partial X}{\partial \theta} + \eta \frac{\partial Y}{\partial \theta} + \zeta \frac{\partial Z}{\partial \theta}.</mrow>
+            </md>
+        </p>
+        <p>
+            After these preliminaries [using <xref ref="paper-1825-eq-2" text="custom">(2)</xref> and <xref ref="paper-1825-eq-4" text="custom">(4)</xref>] we shall now first put <m>m</m> in the form
+            <md>
+                <mrow>m = \xi' \frac{\partial x}{\partial \theta} + \eta' \frac{\partial y}{\partial \theta} + \zeta' \frac{\partial z}{\partial \theta},</mrow>
+            </md>
+            and differentiating with respect to <m>s</m>, we have<fn xml:id="paper-1825-fn-1">It is better to differentiate <m>m^2</m>. [In fact from <xref ref="paper-1825-eq-2" text="custom">(2)</xref> and <xref ref="paper-1825-eq-4" text="custom">(4)</xref>
+            <m>m^2 = \left(\frac{\partial x}{\partial \theta}\right)^2 + \left(\frac{\partial y}{\partial \theta}\right)^2 + \left(\frac{\partial z}{\partial \theta}\right)^2</m>,
+            therefore
+            <m>m \frac{\partial m}{\partial s} = \frac{\partial x}{\partial \theta} \cdot \frac{\partial^2 x}{\partial \theta \partial s} + \frac{\partial y}{\partial \theta} \cdot \frac{\partial^2 y}{\partial \theta \partial s} + \frac{\partial z}{\partial \theta} \cdot \frac{\partial^2 z}{\partial \theta \partial s} = m \xi' \frac{\partial \xi}{\partial \theta} + m \eta' \frac{\partial \eta}{\partial \theta} + m \zeta' \frac{\partial \zeta}{\partial \theta}.</m>]</fn>
+            <!-- The footnote sets its two formulas (the second of two lines) on lines of their own; they are inline here, since a footnote holds no display. -->
+            <md>
+                <mrow>\frac{\partial m}{\partial s} \amp = \frac{\partial x}{\partial \theta} \cdot \frac{\partial \xi'}{\partial s} + \frac{\partial y}{\partial \theta} \cdot \frac{\partial \eta'}{\partial s} + \frac{\partial z}{\partial \theta} \cdot \frac{\partial \zeta'}{\partial s}</mrow>
+                <mrow>\amp \quad + \xi' \frac{\partial^2 x}{\partial s \cdot \partial \theta} + \eta' \frac{\partial^2 y}{\partial s \cdot \partial \theta} + \zeta' \frac{\partial^2 z}{\partial s \cdot \partial \theta}</mrow>
+                <mrow>\amp = m p' (\xi' X + \eta' Y + \zeta' Z)</mrow>
+                <mrow>\amp \quad + \xi' \frac{\partial \xi}{\partial \theta} + \eta' \frac{\partial \eta}{\partial \theta} + \zeta' \frac{\partial \zeta}{\partial \theta}</mrow>
+                <mrow>\amp = \xi' \frac{\partial \xi}{\partial \theta} + \eta' \frac{\partial \eta}{\partial \theta} + \zeta' \frac{\partial \zeta}{\partial \theta}.</mrow>
+            </md>
+        </p>
+        <!-- page 110 (PDF 124) -->
+        <p>
+            If we differentiate again with respect to <m>s</m>, and notice that
+            <md>
+                <mrow>\frac{\partial^2 \xi}{\partial s \partial \theta} = \frac{\partial (pX)}{\partial \theta}, \quad \text{etc.},</mrow>
+            </md>
+            and that
+            <md>
+                <mrow>X \xi' + Y \eta' + Z \zeta' = 0,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\frac{\partial^2 m}{\partial s^2} \amp = p \left(\xi' \frac{\partial X}{\partial \theta} + \eta' \frac{\partial Y}{\partial \theta} + \zeta' \frac{\partial Z}{\partial \theta}\right) + p' \left(X \frac{\partial \xi}{\partial \theta} + Y \frac{\partial \eta}{\partial \theta} + Z \frac{\partial \zeta}{\partial \theta}\right)</mrow>
+                <mrow>\amp = p \left(\xi' \frac{\partial X}{\partial \theta} + \eta' \frac{\partial Y}{\partial \theta} + \zeta' \frac{\partial Z}{\partial \theta}\right) + m p'^2</mrow>
+                <mrow>\amp = -\left(\xi \frac{\partial X}{\partial s} + \eta \frac{\partial Y}{\partial s} + \zeta \frac{\partial Z}{\partial s}\right) \left(\xi' \frac{\partial X}{\partial \theta} + \eta' \frac{\partial Y}{\partial \theta} + \zeta' \frac{\partial Z}{\partial \theta}\right)</mrow>
+                <mrow>\amp \quad + \left(\xi' \frac{\partial X}{\partial s} + \eta' \frac{\partial Y}{\partial s} + \zeta' \frac{\partial Z}{\partial s}\right) \left(\xi \frac{\partial X}{\partial \theta} + \eta \frac{\partial Y}{\partial \theta} + \zeta \frac{\partial Z}{\partial \theta}\right)</mrow>
+                <mrow>\amp = \left(\frac{\partial Y}{\partial \theta} \frac{\partial Z}{\partial s} - \frac{\partial Y}{\partial s} \frac{\partial Z}{\partial \theta}\right) X + \left(\frac{\partial Z}{\partial \theta} \frac{\partial X}{\partial s} - \frac{\partial Z}{\partial s} \frac{\partial X}{\partial \theta}\right) Y + \left(\frac{\partial X}{\partial \theta} \frac{\partial Y}{\partial s} - \frac{\partial X}{\partial s} \frac{\partial Y}{\partial \theta}\right) Z.</mrow>
+            </md>
+            [But if the surface element
+            <md>
+                <mrow>m\, ds\, d\theta</mrow>
+            </md>
+            belonging to the point <m>x, y, z</m> be represented upon the auxiliary sphere of unit radius
+            by means of parallel normals, then there corresponds to it an area whose magnitude is
+            <md>
+                <mrow>\left\{ X \left(\frac{\partial Y}{\partial s} \frac{\partial Z}{\partial \theta} - \frac{\partial Y}{\partial \theta} \frac{\partial Z}{\partial s}\right) + Y \left(\frac{\partial Z}{\partial s} \frac{\partial X}{\partial \theta} - \frac{\partial Z}{\partial \theta} \frac{\partial X}{\partial s}\right) + Z \left(\frac{\partial X}{\partial s} \frac{\partial Y}{\partial \theta} - \frac{\partial X}{\partial \theta} \frac{\partial Y}{\partial s}\right) \right\} ds\, d\theta.</mrow>
+            </md>
+            Consequently, the measure of curvature at the point under consideration is equal to
+            <md>
+                <mrow>-\frac{1}{m} \frac{\partial^2 m}{\partial s^2}.]</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
