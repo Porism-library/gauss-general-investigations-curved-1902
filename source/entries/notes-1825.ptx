@@ -1,7 +1,284 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="notes-1825" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Notes</title>
+    <!-- page 111 (PDF 125) -->
+    <!-- The heading is printed "NOTES." in capitals; no byline. -->
+
     <p>
-        Not yet transcribed (printed pages 111-114).
+        The parts enclosed in brackets are additions of the editor of the German edition
+        or of the translators.
+    </p>
+
+    <blockquote xml:id="notes-1825-staeckel">
+        <p>
+            <q>The foregoing fragment, <pubtitle>Neue allgemeine Untersuchungen über die krummen Flächen</pubtitle>,
+            differs from the <pubtitle>Disquisitiones</pubtitle> not only in the more limited scope of the matter, but
+            also in the method of treatment and the arrangement of the theorems. There [paper
+            of 1827] Gauss assumes that the rectangular coordinates <m>x, y, z</m> of a point of the surface
+            can be expressed as functions of any two independent variables <m>p</m> and <m>q</m>, while
+            here [paper of 1825] he chooses as new variables the geodesic coordinates <m>s</m> and <m>\theta</m>.
+            Here [paper of 1825] he begins by proving the theorem, that the sum of the three
+            angles of a triangle, which is formed by shortest lines upon an arbitrary curved surface,
+            differs from <m>180^\circ</m> by the area of the triangle, which corresponds to it in the representation
+            by means of parallel normals upon the auxiliary sphere of unit radius. From
+            this, by means of simple geometrical considerations, he derives the fundamental theorem,
+            that <q>in the transformation of surfaces by bending, the measure of curvature at
+            every point remains unchanged.</q> But there [paper of 1827] he first shows, in <xref ref="paper-1827-art-11" text="custom">Art.
+            11</xref>, that the measure of curvature can be expressed simply by means of the three
+            quantities <m>E, F, G</m>, and their derivatives with respect to <m>p</m> and <m>q</m>, from which follows
+            the theorem concerning the invariant property of the measure of curvature as a corollary;
+            and only much later, in <xref ref="paper-1827-art-20" text="custom">Art. 20</xref>, quite independently of this, does he prove the
+            theorem concerning the sum of the angles of a geodesic triangle.</q>
+        </p>
+        <!-- The attribution is set flush right under the quotation; "viii" in small capitals. -->
+        <attribution>Remark by Stäckel, <pubtitle>Gauss's Works</pubtitle>, vol. VIII, p. 443.</attribution>
+    </blockquote>
+
+    <p xml:id="notes-1825-art3-l9">
+        Art. 3<!-- XREF: paper-1825, Art. 3 -->, p. 84<!-- XREF: paper-1825, Art. 3, page 84 (PDF 98), line 9 -->, l. 9.
+        <m>\cos^2\phi</m>, etc., is used here where the German text has <m>\cos\phi^2</m>,
+        etc.
+    </p>
+
+    <p xml:id="notes-1825-art3-l13">
+        Art. 3<!-- XREF: paper-1825, Art. 3 -->, p. 84<!-- XREF: paper-1825, Art. 3, page 84 (PDF 98), line 13 -->, l. 13.
+        <m>p^2</m>, etc., is used here where the German text has <m>pp</m>, etc.
+    </p>
+
+    <p xml:id="notes-1825-art7-ll13">
+        Art. 7<!-- XREF: paper-1825, Art. 7 -->, p. 89<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), lines 13 and 21 -->, ll. 13, 21.
+        Since <m>\lambda L</m> is less than <m>90^\circ</m>, <m>\cos\lambda L</m> is always positive
+        and, therefore, the algebraic sign of the expression for the volume of this pyramid
+        depends upon that of <m>\sin L'L''</m>. Hence it is positive, zero, or negative according as
+        the arc <m>L'L''</m> is less than, equal to, or greater than <m>180^\circ</m>.
+    </p>
+
+    <p xml:id="notes-1825-art7-ll14">
+        Art. 7<!-- XREF: paper-1825, Art. 7 -->, p. 89<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), lines 14-21 -->, ll. 14<ndash/>21.
+        As is seen from the paper of 1827 (see <xref ref="paper-1827-art-2-vii" text="custom">page 6</xref>), Gauss
+        <!-- page 112 (PDF 126) -->
+        corrected this statement. To be correct it should read: for which we can write also,
+        according to well known principles of spherical trigonometry,
+        <md>
+            <mrow>\sin LL' \cdot \sin L' \cdot \sin L'L'' = \sin L'L'' \cdot \sin L'' \cdot \sin L''L = \sin L''L \cdot \sin L \cdot \sin LL',</mrow>
+        </md>
+        if <m>L, L', L''</m> denote the three angles of the spherical triangle, where <m>L</m> is the angle
+        measured from the arc <m>LL''</m> to <m>LL'</m>, and so for the other angles. At the same time
+        we easily see that this value is one-sixth of the pyramid whose angular points are
+        the centre of the sphere and the three points <m>L, L', L''</m>; and this pyramid is <em>positive</em>
+        when the points <m>L, L', L''</m> are arranged in the same order about this triangle as the
+        points (1), (2), (3) about the triangle (1) (2) (3).
+    </p>
+
+    <p xml:id="notes-1825-art8">
+        Art. 8<!-- XREF: paper-1825, Art. 8 -->, p. 90<!-- XREF: paper-1825, Art. 8, page 90 (PDF 104), line 7 from bottom -->, l. 7 fr. bot.
+        In the German text <m>V</m> stands for <m>f</m> in this equation
+        and in the next line but one.
+    </p>
+
+    <!-- The a/alpha letters in the next two notes are read as Greek alpha (family with beta, gamma); see notes.md. -->
+    <p xml:id="notes-1825-art11-p93">
+        Art. 11<!-- XREF: paper-1825, Art. 11 -->, p. 93<!-- XREF: paper-1825, Art. 11, page 93 (PDF 107), line 8 from bottom -->, l. 8 fr. bot.
+        In the German text, in the expression for <m>B</m>, <m>(\alpha\beta' + \alpha\beta')</m>
+        stands for <m>(\alpha'\beta + \alpha\beta')</m>.
+    </p>
+
+    <p xml:id="notes-1825-art11-p94">
+        Art. 11<!-- XREF: paper-1825, Art. 11 -->, p. 94<!-- XREF: paper-1825, Art. 11, page 94 (PDF 108), line 17 -->, l. 17.
+        The vertices of the triangle are <m>M, M'</m>, (3), whose coordinates
+        are <m>\alpha, \beta, \gamma;\ \alpha', \beta', \gamma';\ 0, 0, 1</m>, respectively. The pole of the arc <m>MM'</m> on
+        the same side as (3) is <m>L</m>, whose coordinates are <m>X, Y, Z</m>. Now applying the formula
+        on page 89, line 10,<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), line 10, the formula x'y'' - y'x'' = sin L'L'' cos lambda(3) -->
+        <md>
+            <mrow>x'y'' - y'x'' = \sin L'L'' \cos\lambda(3),</mrow>
+        </md>
+        to this triangle, we obtain
+        <md>
+            <mrow>\alpha\beta' - \beta\alpha' = \sin MM' \cos L(3)</mrow>
+        </md>
+        or, since
+        <md>
+            <mrow>MM' = 90^\circ, \text{ and } \cos L(3) = \pm Z</mrow>
+        </md>
+        we have
+        <md>
+            <mrow>\alpha\beta' - \beta\alpha' = \pm Z.</mrow>
+        </md>
+    </p>
+
+    <p xml:id="notes-1825-art14-p100">
+        Art. 14<!-- XREF: paper-1825, Art. 14 -->, p. 100<!-- XREF: paper-1825, Art. 14, page 100 (PDF 114), line 19 -->, l. 19.
+        Here <m>X, Y, Z;\ \xi, \eta, \zeta;\ 0, 0, 1</m> take the place of <m>x, y, z;\
+        x', y', z';\ x'', y'', z''</m> of the top of page 89<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), top of the page -->.
+        Also (3), <m>\lambda</m> take the place of <m>L', L''</m>, and
+        <m>\phi</m> is the angle <m>L</m> in the note at the top of <xref ref="notes-1825-art7-ll14" text="custom">this page</xref>.
+    </p>
+
+    <p xml:id="notes-1825-art14-p101">
+        Art. 14<!-- XREF: paper-1825, Art. 14 -->, p. 101<!-- XREF: paper-1825, Art. 14, page 101 (PDF 115), line 2 from bottom -->, l. 2 fr. bot.
+        In the German text <m>\{\zeta X - \eta XYZ + \xi Y^2 Z\}</m> stands
+        for <m>\{\zeta X + \eta XYZ - \xi Y^2 Z\}</m>.
+    </p>
+
+    <p xml:id="notes-1825-art15-p102-l13">
+        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), line 13 -->, l. 13 and the following.
+        Transforming to polar coordinates,
+        <m>r, \theta, \psi</m>, by the substitutions (since on the auxiliary sphere <m>r = 1</m>)<fn xml:id="notes-1825-corrected-1">The original prints <m>= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX)</m>, an apparent misprint. With the substitutions above, <m>X\, dY - Y\, dX = -\sin^2\theta\, d\psi</m> and <m>1 - Z^2 = \sin^2\theta</m>, so the expression becomes <m>\cos\theta\, d\psi</m> only with a minus sign, as in its restatement after <xref ref="notes-1825-eq-2" text="custom">(2)</xref>.</fn>
+        <md>
+            <mrow>X = \sin\theta\sin\psi, \qquad Y = \sin\theta\cos\psi, \qquad Z = \cos\theta,</mrow>
+            <mrow>dX = \sin\theta\cos\psi\, d\psi + \cos\theta\sin\psi\, d\theta, \qquad dY = -\sin\theta\sin\psi\, d\psi + \cos\theta\cos\psi\, d\theta,</mrow>
+        </md>
+        <md>
+            <mrow xml:id="notes-1825-eq-1">-\frac{Z}{1 - Z^2}(X\, dY - Y\, dX) \qquad \text{becomes} \qquad \cos\theta\, d\psi. \tag{1}</mrow>
+        </md>
+        <!-- page 113 (PDF 127) -->
+        In the figures on page 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), the figures -->, <m>PL</m> and <m>P'L'</m> are arcs of great circles intersecting in
+        the point (3), and the element <m>LL'</m>, which is not necessarily the arc of a great circle,
+        corresponds to the element of the geodesic line on the curved surface. <m>(2)PP'(1)</m>
+        also is the arc of a great circle. Here <m>P'P = d\psi</m>, <m>Z = \cos\theta =</m> Altitude of the zone
+        of which <m>LL'P'P</m> is a part. The area of a zone varies as the altitude of the zone.
+        Therefore, in the case under consideration,
+        <md>
+            <mrow>\frac{\text{Area of zone}}{2\pi} = \frac{Z}{1}.</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>\frac{\text{Area } LL'P'P}{\text{Area of zone}} = \frac{d\psi}{2\pi}.</mrow>
+        </md>
+        From these two equations,
+        <md>
+            <mrow xml:id="notes-1825-eq-2">\text{Area } LL'P'P = Z\, d\psi, \text{ or } \cos\theta\, d\psi. \tag{2}</mrow>
+        </md>
+        From <xref ref="notes-1825-eq-1" text="custom">(1)</xref> and <xref ref="notes-1825-eq-2" text="custom">(2)</xref>
+        <md>
+            <mrow>-\frac{Z}{1 - Z^2}(X\, dY - Y\, dX) = \text{Area } LL'P'P.</mrow>
+        </md>
+    </p>
+
+    <p xml:id="notes-1825-art15-p102">
+        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), the figures -->.
+        The point (3) in the figures on this page was added by the
+        translators.
+    </p>
+
+    <p xml:id="notes-1825-art15-p103-ll6">
+        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), lines 6-9 -->, ll. 6<ndash/>9.
+        It has been shown that <m>d\phi = \text{Area } LL'P'P, = dA</m>, say.
+        Then
+        <md>
+            <mrow>\int\limits_{\phi}^{\phi'} d\phi = \int\limits_{0}^{A} dA,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>\phi' - \phi = A, \text{ the finite area } LL'P'P.</mrow>
+        </md>
+    </p>
+
+    <p xml:id="notes-1825-art15-p103-l10">
+        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), line 10 -->, l. 10 and the following.
+        Let <m>A, B', B_1</m> be the vertices of a
+        geodesic triangle on the curved surface, and let the corresponding triangle on the
+        auxiliary sphere be <m>LL'L'_1L</m>, whose sides are not necessarily arcs of great circles. Let
+        <m>A, B', B_1</m> denote also the angles of the geodesic triangle. Here <m>B'</m> is the supplement
+        of the angle denoted by <m>B</m> on page 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), the angle B -->.
+        Let <m>\phi</m> be the angle on the sphere
+        between the great circle arcs <m>L\lambda, L(3)</m>, <em>i. e.</em>, <m>\phi = (3)L\lambda</m>, <m>\lambda</m> corresponding to the direction
+        of the element at <m>A</m> on the geodesic line <m>AB'</m>, and let <m>\phi' = (3)L'\lambda_1</m>, <m>\lambda_1</m> corresponding
+        to the direction of the element at <m>B'</m> on the line <m>AB'</m>. Similarly, let <m>\psi = (3)L\mu</m>,
+        <!-- page 114 (PDF 128) -->
+        <m>\psi' = (3)L'_1\mu_1</m>, <m>\mu, \mu_1</m> denoting the directions of the elements at
+        <m>A, B_1</m>, respectively, on the line <m>AB_1</m>. And let <m>\chi = (3)L'\nu</m>,
+        <m>\chi_1 = (3)L'_1\nu_1</m>, <m>\nu, \nu_1</m> denoting the directions of the elements at
+        <m>B', B_1</m>, respectively, on the line <m>B'B_1</m>.
+    </p>
+
+    <!-- The figure is set at the top right of page 114, beside the paragraph above and the displays below; it has no caption or number. Its labels are Fraktur L's (written L in the text). -->
+    <figure xml:id="notes-1825-figure-1">
+        <caption/>
+        <image source="notes-1825-figure-1" width="30%">
+            <description><p>
+                A horizontal line with three points marked on it, from left to right P, P prime, and P prime sub 1.
+                Vertical segments rise from each: from P to the point Fraktur L, from P prime to Fraktur L prime,
+                and from P prime sub 1 to Fraktur L prime sub 1, which is the highest. Curved arcs join L to L prime
+                (slightly sagging), L to L prime sub 1 (rising, concave), and L prime to L prime sub 1.
+            </p></description>
+        </image>
+    </figure>
+
+    <p>
+        Then from the first formula on page 103,<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), the first formula -->
+        <md>
+            <mrow>\phi' - \phi \amp = \text{Area } LL'P'P,</mrow>
+            <mrow>\psi' - \psi \amp = \text{Area } LL'_1P'_1P,</mrow>
+            <mrow>\chi_1 - \chi \amp = \text{Area } L'L'_1P'_1P',</mrow>
+        </md>
+        <!-- One line in the original; broken in two here because it is wider than the text block. -->
+        <md>
+            <mrow>\psi' - \psi - (\phi' - \phi) - (\chi_1 - \chi) \amp = \text{Area } LL'_1P'_1P - \text{Area } LL'P'P</mrow>
+            <mrow>\amp \quad - \text{Area } L'L'_1P'_1P',</mrow>
+        </md>
+        or
+        <!-- The page shows a stray vertical mark between L'_1 and L' in "Area L L'_1 L' L" (a speck or broken type); read as L L'_1 L' L, as in the last display of this note. -->
+        <md>
+            <mrow xml:id="notes-1825-eq-1b">(\phi - \psi) + (\chi - \phi') + (\psi' - \chi_1) = \text{Area } LL'_1L'L. \tag{1}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Since <m>\lambda, \mu</m> represent the directions of the linear elements at <m>A</m> on the geodesic
+        lines <m>AB', AB_1</m>, respectively, the absolute value of the angle <m>A</m> on the surface is measured
+        by the arc <m>\mu\lambda</m>, or by the spherical angle <m>\mu L\lambda</m>. But <m>\phi - \psi = (3)L\lambda - (3)L\mu
+        = \mu L\lambda</m>.
+        Therefore
+        <md>
+            <mrow>A = \phi - \psi.</mrow>
+        </md>
+        Similarly
+        <md>
+            <mrow>180^\circ - B' \amp = -(\chi - \phi'),</mrow>
+            <mrow>B_1 \amp = \psi' - \chi_1.</mrow>
+        </md>
+        Therefore, from <xref ref="notes-1825-eq-1b" text="custom">(1)</xref>,
+        <md>
+            <mrow>A + B' + B_1 - 180^\circ = \text{Area } LL'_1L'L.</mrow>
+        </md>
+    </p>
+
+    <p xml:id="notes-1825-art15-p103-l19">
+        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), line 19 -->, l. 19.
+        In the German text <m>LL'P'P</m> stands for <m>LL'_1P'_1P</m>,
+        which represents the angle <m>\psi' - \psi</m>.
+    </p>
+
+    <p xml:id="notes-1825-art15-p104">
+        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 104<!-- XREF: paper-1825, Art. 15, page 104 (PDF 118), line 12 -->, l. 12.
+        This general theorem may be stated as follows:
+    </p>
+
+    <!-- Set as an ordinary indented paragraph in upright type, with no heading. -->
+    <theorem xml:id="notes-1825-theorem-polygon">
+        <statement>
+            <p>
+                The sum of all the angles of a polygon of <m>n</m> sides, which are shortest lines
+                upon the curved surface, is equal to the sum of <m>(n - 2)180^\circ</m> and the area of the
+                polygon upon the auxiliary sphere whose boundary is formed by the points <m>L</m> which
+                correspond to the points of the boundary of the given polygon, and in such a manner
+                that the area of this polygon may be regarded positive or negative according as it is
+                enclosed by its boundary in the same sense as the given figure or the contrary.
+            </p>
+        </statement>
+    </theorem>
+
+    <p xml:id="notes-1825-art16">
+        Art. 16<!-- XREF: paper-1825, Art. 16 -->, p. 104<!-- XREF: paper-1825, Art. 16, page 104 (PDF 118), line 12 from bottom -->, l. 12 fr. bot.
+        The <term>zenith</term> of a point on the surface is the corresponding
+        point on the auxiliary sphere. It is the <term>spherical representation</term> of the
+        point.
+    </p>
+
+    <p xml:id="notes-1825-art18">
+        Art. 18<!-- XREF: paper-1825, Art. 18 -->, p. 110<!-- XREF: paper-1825, Art. 18, page 110 (PDF 124), line 10 -->, l. 10.
+        The normal to the surface is here taken in the direction
+        opposite to that given by [9]<!-- XREF: paper-1825, [9] --> page 107<!-- XREF: paper-1825, page 107 (PDF 121), formula [9] -->.
     </p>
 </chapter>
