@@ -1,0 +1,15 @@
+entry: introduction
+decisions:
+  - pdf_page: 10
+    where: "item IV, the French title \"Recherches générales sur les surfaces courbes; Par M, Gauss\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Par M, Gauss'
+    corrected: 'Par M. Gauss'
+    prints: '"M,"'
+    means: '"M."'
+    note: "The page prints a comma after M; the transcriber and the reviewer both found it on zooms, and the page image shows it too. It is the abbreviation of Monsieur, printed \"M.\" in items II and Va, so a full stop is the only correction that works. The text is left as printed with <!-- CORRECTED 1 --> after the title, and the old \"As printed\" comment is taken out. The corrigenda (PDF 141) have no item for pages iii–v."
+summary: "The only finding is the comma in \"Par M, Gauss\" (PDF 10, item IV). The transcription matches the page there, and the comma is passed on as a printer's slip (misprint, correction 1). No errata touch this entry, and I found nothing else to report."
