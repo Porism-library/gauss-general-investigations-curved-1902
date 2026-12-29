@@ -1,0 +1,355 @@
+entry: bibliography
+decisions:
+  # --- Transcription departures ---
+  - pdf_page: 136
+    where: "Lamarle, E., title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: ocr
+    note: "the page prints \"géométrique\" with both acute accents; the transcription had \"géometrique\""
+  - pdf_page: 133
+    where: "Combescure, E., first entry, \"coordonnées\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the reviewer's confidence was low, and the page image shows nothing that marks this accent as grave rather than acute; \"coordonnées\", the spelling the list uses throughout, is kept"
+
+  # --- Slips of the original ---
+  - pdf_page: 131
+    where: "Beltrami, Eugenio, second entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Richerche'
+    corrected: 'Ricerche'
+    prints: '"Richerche"'
+    means: '"Ricerche"'
+    note: "Italian \"Ricerche\"; the list prints it rightly in Dini's entry Left as printed: PreTeXt allows no note there."
+  - pdf_page: 132
+    where: "Bianchi, Luigi, fourth entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'cicilici'
+    corrected: 'ciclici'
+    prints: '"cicilici"'
+    means: '"ciclici"'
+    note: "transposed letters; \"sistemi tripli ciclici\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 132
+    where: "Bianchi, Luigi, twelfth entry (Atti Torino)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'negli spazi curvatura'
+    corrected: 'negli spazi a curvatura'
+    prints: '"negli spazi curvatura"'
+    means: '"negli spazi a curvatura"'
+    note: "a dropped \"a\" (compare \"a curvatura nulla\" in the same title). \"Sulla superficie\" is grammatical Italian, so it is left as printed Left as printed: PreTeXt allows no note there."
+  - pdf_page: 132
+    where: "Bianchi, Luigi, fifteenth entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'richerche'
+    corrected: 'ricerche'
+    prints: '"richerche"'
+    means: '"ricerche"'
+    note: "same slip as correction 1, in a different place Left as printed: PreTeXt allows no note there."
+  - pdf_page: 133
+    where: "Casorati, Felice, second entry, journal"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Acta Matematica'
+    corrected: 'Acta Mathematica'
+    prints: '"Acta Matematica"'
+    means: '"Acta Mathematica"'
+    note: "the journal's name; the list prints \"Acta Mathematica\" in five other entries Left as printed: PreTeXt allows no note there."
+  - pdf_page: 133
+    where: "Cesàro, E."
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Theoria'
+    corrected: 'Teoria'
+    prints: '"Theoria"'
+    means: '"Teoria"'
+    note: "the rest of the title is Italian (\"intrinseca delle deformazioni infinitesime\"), where the word is \"Teoria\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 133
+    where: "Christoffel, Elwin"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Allgemeine Theorie der geodätische'
+    corrected: 'Allgemeine Theorie der geodätischen'
+    prints: '"der geodätische Dreiecke"'
+    means: '"der geodätischen Dreiecke"'
+    note: "a dropped final n: genitive plural after \"der\" requires \"geodätischen\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 133
+    where: "Codazzi, Delfino, first entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'sull uogo'
+    corrected: 'sul luogo'
+    prints: '"sull uogo"'
+    means: '"sul luogo"'
+    note: "a misplaced word space; the old \"As printed\" comment has been removed Left as printed: PreTeXt allows no note there."
+  - pdf_page: 133
+    where: "Cosserat, E., third entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'longeur'
+    corrected: 'longueur'
+    prints: '"longeur"'
+    means: '"longueur"'
+    note: "the list prints \"longueur\" in Goursat's entry Left as printed: PreTeXt allows no note there."
+  - pdf_page: 133
+    where: "Darboux, Gaston, ninth entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'remarkable'
+    corrected: 'remarquable'
+    prints: '"remarkable"'
+    means: '"remarquable"'
+    note: "English spelling in a French title. The unaccented \"algebriques\" is the list's frequent habit of dropping accents (element, reductible, proprietes), not a slip, so it is left Left as printed: PreTeXt allows no note there."
+  - pdf_page: 134
+    where: "Dini, Ulisse, first entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'differenzialle'
+    corrected: 'differenziale'
+    prints: '"differenzialle"'
+    means: '"differenziale"'
+    note: "doubled l Left as printed: PreTeXt allows no note there."
+  - pdf_page: 135
+    where: "Guichard, C., sixth entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'les systémes orthogonaux et les systémes cycliques'
+    corrected: 'les systèmes orthogonaux et les systèmes cycliques'
+    prints: '"systémes"'
+    means: '"systèmes"'
+    note: "acute for grave, twice in the one title; everywhere else the list prints \"systèmes\". The old \"As printed\" comment has been removed Left as printed: PreTeXt allows no note there."
+  - pdf_page: 135
+    where: "Hadamard, J., first entry, journal"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'verbeaux'
+    corrected: 'verbaux'
+    prints: '"verbeaux"'
+    means: '"verbaux"'
+    note: "the plural of \"verbal\" is \"verbaux\". The missing hyphen of \"Procès-verbaux\" is left as printed (smallest change) Left as printed: PreTeXt allows no note there."
+  - pdf_page: 136
+    where: "Knoblauch, Johannes, first entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'allegemeine'
+    corrected: 'allgemeine'
+    prints: '"allegemeine"'
+    means: '"allgemeine"'
+    note: "an extra e; the list prints \"allgemeine\" many times Left as printed: PreTeXt allows no note there."
+  - pdf_page: 136
+    where: "Königs, G., second entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Une théorème'
+    corrected: 'Un théorème'
+    prints: '"Une théorème"'
+    means: '"Un théorème"'
+    note: "\"théorème\" is masculine Left as printed: PreTeXt allows no note there."
+  - pdf_page: 136
+    where: "Lamarle, E., title"
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'calcul differential'
+    corrected: 'calcul differentiel'
+    prints: '"differential"'
+    means: '"differentiel"'
+    note: "English spelling in a French title, the same kind of slip as \"remarkable\"; corrected to the list's own unaccented form (de Tannenberg: \"calcul differentiel\"). \"integral\" is French apart from its missing accent, so it is left Left as printed: PreTeXt allows no note there."
+  - pdf_page: 137
+    where: "Minding, Ferdinand, second entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'gegebone'
+    corrected: 'gegebene'
+    prints: '"gegebone"'
+    means: '"gegebene"'
+    note: "o for e; the old \"As printed\" comment has been removed Left as printed: PreTeXt allows no note there."
+  - pdf_page: 137
+    where: "Moutard, T. F., third entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'les surface anallagmatique'
+    corrected: 'les surfaces anallagmatiques'
+    prints: '"les surface anallagmatique"'
+    means: '"les surfaces anallagmatiques"'
+    note: "plural agreement with \"les\"; both s dropped Left as printed: PreTeXt allows no note there."
+  - pdf_page: 137
+    where: "Moutard, T. F., fifth entry, the inline formula"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\frac{1}{x} \cdot \frac{d^2 z}{dx\,dy} = \lambda(x, y)'
+    corrected: '\frac{1}{z} \cdot \frac{d^2 z}{dx\,dy} = \lambda(x, y)'
+    prints: '$\frac{1}{x}$'
+    means: '$\frac{1}{z}$'
+    reason: 'With $\frac{1}{x}$ the factor $x$ could be absorbed into $\lambda(x, y)$, and the "form" would contain every equation $\frac{d^2 z}{dx\,dy} = f(x, y)$, all trivially integrable. Moutard''s class is the linear equations $\frac{d^2 z}{dx\,dy} = \lambda z$.'
+    note: "the transcriber's 600-dpi zoom shows an x, matching the x of dx; only z gives the class of equations the title describes. The old \"As printed\" comment has been removed Left as printed: PreTeXt allows no note there."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 138
+    where: "Reina, V., second entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'formale'
+    corrected: 'formole'
+    prints: '"formale"'
+    means: '"formole"'
+    note: "the list prints \"formole\" in the parallel titles of Beltrami, Dini and Frattini Left as printed: PreTeXt allows no note there."
+  - pdf_page: 138
+    where: "Razziboni, Amilcare, first entry, title"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'rappresentazzione'
+    corrected: 'rappresentazione'
+    prints: '"rappresentazzione"'
+    means: '"rappresentazione"'
+    note: "doubled z Left as printed: PreTeXt allows no note there."
+  - pdf_page: 138
+    where: "Razziboni, Amilcare, first entry, journal"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Giornali di Mat.'
+    corrected: 'Giornale di Mat.'
+    prints: '"Giornali di Mat."'
+    means: '"Giornale di Mat."'
+    note: "everywhere else the list prints \"Giornale di Mat.\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 138
+    where: "Ricci, G., first entry, \"expressione\""
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'la expressione'
+    corrected: 'la espressione'
+    prints: '"expressione"'
+    means: '"espressione"'
+    note: "Italian has no x here. The elision \"l'espressione\" is not set right (smallest change) Left as printed: PreTeXt allows no note there."
+  - pdf_page: 138
+    where: "Ricci, G., first entry, \"lineaire\""
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'elemento lineaire'
+    corrected: 'elemento lineare'
+    prints: '"lineaire"'
+    means: '"lineare"'
+    note: "French spelling in an Italian title Left as printed: PreTeXt allows no note there."
+  - pdf_page: 138
+    where: "Resal, H., journal \"Journ. de Math. spèciale\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'spèciale'
+    corrected: 'spéciale'
+    prints: '"spèciale"'
+    means: '"spéciale"'
+    note: "a grave for an acute: the same slip as Guichard's \"systémes\" (correction 12), the other way round Left as printed: PreTeXt allows no note there."
+  - pdf_page: 139
+    where: "Salmon, George"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Fielder'
+    corrected: 'Fiedler'
+    prints: '"Fielder"'
+    means: '"Fiedler"'
+    note: "the editor of the German Salmon is Wilhelm Fiedler; transposed letters Left as printed: PreTeXt allows no note there."
+  - pdf_page: 139
+    where: "Scheffers, G."
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Integralrechung'
+    corrected: 'Integralrechnung'
+    prints: '"Integralrechung"'
+    means: '"Integralrechnung"'
+    note: "a dropped n; Joachimsthal's entry prints \"Integralrechnung\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 139
+    where: "de Salvert, F., second entry"
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Mècanique'
+    corrected: 'Mécanique'
+    prints: '"Mècanique"'
+    means: '"Mécanique"'
+    note: "a grave for an acute Left as printed: PreTeXt allows no note there."
+  - pdf_page: 140
+    where: "Weingarten, Julius, seventh entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'unausdehnbahren'
+    corrected: 'unausdehnbaren'
+    prints: '"unausdehnbahren"'
+    means: '"unausdehnbaren"'
+    note: "an extra h; the ninth entry prints \"unausdehnbaren\" Left as printed: PreTeXt allows no note there."
+
+  # --- Misprint findings not taken up ---
+  - pdf_page: 131
+    where: "Albeggiani, L."
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "\"taluni superficie\" is a grammatical agreement error, not a typographical slip. The correction is not certain enough for an errata (it may be the author's own Italian), so the text is left as printed"
+  - pdf_page: 138
+    where: "Ruoss, H."
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "\"Krümmungsmaases\" fits the period's spelling variant \"Maas\" and cannot be called a certain slip; the text is left as printed"
+summary: "The one real transcription error was Lamarle's \"géometrique\", now \"géométrique\". The doubtful Combescure accent is rejected. The rest are slips of the original: 28 misspelled words and Moutard's 1/x for 1/z in a title formula are marked for correction (three of the words were found here, beyond the review), and two grammar findings are left as printed. No item in the corrigenda on PDF 141 falls on these pages. ./scan zoom could not be run (Bash was denied), so these rest on the 150-dpi page images and the transcriber's earlier zoom notes."
