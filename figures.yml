@@ -1,0 +1,152 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 6
+settled: 6
+figures:
+  notes-1825-figure-1:
+    entry: notes-1825
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.48
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.583
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: I checked the redraw part by part against the scan, zooming at L, L prime, L prime one and the feet, and found nothing to fix. The base line, the three vertical segments, the three curved sides and the six labels P, P', P'_1, 𝔏, 𝔏', 𝔏'_1 all match within a line's width, as do where they meet (L' L'_1 runs along the right vertical just below L'_1, as in the scan). The annotations correctly name every area and incidence the text uses. The isolated speck near (55,183) is dirt on the page and is rig
+  notes-1827-figure-1:
+    entry: notes-1827
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.56
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.966
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: Faithful redraw. All six arcs, the four points, the crossing of the diagonals near (280, 124) and the labels A, L, L′, L″, L‴ match the scan in place, shape and topology, and the annotations are correct. The only doubt is a small hook at the vertex, which is probably the label A.
+  notes-1827-figure-2:
+    entry: notes-1827
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 3.79
+    review:
+      findings: 3
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: top-level figure annotation
+          what: "scan shows: n/a (annotation tree): the figure node has five children: vertex A, the two arcs, the four joins, the dome part, and the inner arcs. redraw shows: The figure's annotation ends with 'Four parts.', so the count the listener hears does not match the five groups they can walk to."
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation of L3 (L triple prime), near (387, 57)
+          what: "scan shows: L''' lies on the lower arc at about x = 387, roughly 100 units left of L' (x = 486), below and to the right of P, not under L'. redraw shows: The annotation says 'L triple prime, on the lower arc, below L prime as drawn', which gives the listener the wrong position. The same applies, less strongly, to 'L double prime ... below L' (L'' is about 50 units right of L)."
+        - job: 1
+          round: 2
+          kind: style
+          where: arc L L triple prime (L0L3), from L at (157,151) to about (191,127)
+          what: "scan shows: The diagonal from L toward L triple prime starts with an unbroken solid stroke about 40 units long, from L down-right to about (191,127). Only after that does it break into dashes. The redraw keeps the same solid-then-dashed pattern for arc L' L''' and for the arc from the unlabelled point to L', so this solid start counts. redraw shows: L0L3 is dashed all the way (dash=\"9 5\") from L. "
+        - job: 1
+          round: 2
+          kind: label
+          where: label at the top point, about (292,393)
+          what: 'scan shows: Between the parentheses is a narrow upright stroke, no wider than the parentheses and with no visible hole. It reads more like "(1)" than "(0)". The scan is too blurred to be sure. Check it against the statement of Theorem VII in the book. redraw shows: (0)'
+        - job: 1
+          round: 2
+          kind: label
+          where: "labels at the dome's feet: left about (130,154), right about (500,160)"
+          what: "scan shows: Both glyphs begin with a curved, paren-like stroke followed by a rounded, loop-like or filled bowl. They do not look like the italic L shapes at the two bottom points (an upright stem with a foot). They may be parenthesised numerals like the top label rather than L and L'. The scan is too blurred to be sure, and no prime can be seen on any label. Check them against the text of Theorems"
+    match:
+      scan_ink_matched: 0.992
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: Every line, crossing, dashed or solid piece and end point matches the scan within about a line's width, and all 31 annotation stops are correct statements. The only doubts are the primes on L'', L''' and P', which the coarse scan does not show, and the annotation's not saying which point P' names.
+  notes-1827-figure-3:
+    entry: notes-1827
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.11
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: the dotted 90-degree arc at D, its upper end near (590, 146)
+          what: 'scan shows: The upper arrowhead of the 90° arc lands on the line DB at about (597, 146), about 87° from D. So the arc runs all the way from p to DB. redraw shows: arc-90 has range (99,166), so its upper arrowhead stops at about (587, 146). That is roughly 10 units to the left of DB, which is near x = 602 at that height. The arrow points at empty space and does not reach the line, so the mark no lo'
+    match:
+      scan_ink_matched: 0.921
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: "Lines, crossings, endpoints, all six dotted double-arrow angle arcs and every label (with primes, phi/phi-prime, psi/psi-prime, pi minus psi-prime, 90 degrees) match the scan within about a line's width, and the annotation tree states the incidences correctly. The only doubtful point: some annotation stops refer to points or segments that have no drawn element of their own."
+  paper-1825-figure-1:
+    entry: paper-1825
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.84
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.666
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: Lines, curves, perpendiculars, the plus and minus signs, the (3) labels, and the side each label sits on match the scan in all three diagrams. The bend of each curve and every foot-on-line and top-on-curve contact also match, and the annotations are correct. Only a slightly high (1) label in the third diagram and possibly dangling annotation ids remain, both minor.
+  paper-1825-figure-2:
+    entry: paper-1825
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-30'
+      worker: porism-worker 2026.12.29.1947+g5046cae
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.5
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.768
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Every line, arc, junction and label matches the scan to within a line's width: the three ordinates, the base line, the sagging arc L L', the concave arc L L'_1 and the steep arc L' L'_1 all meet at L, L' and L'_1 as printed. The only finding is a doubtful naming point in the annotations (Fraktur L is called plain L)."

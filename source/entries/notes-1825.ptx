@@ -195,13 +195,64 @@
     <!-- The figure is set at the top right of page 114, beside the paragraph above and the displays below; it has no caption or number. Its labels are Fraktur L's (written L in the text). -->
     <figure xml:id="notes-1825-figure-1">
         <caption/>
-        <image source="notes-1825-figure-1" width="30%">
+        <image width="30%">
+            <!-- Redrawn in PreFigure from the scan's crop, assets/notes-1825-figure-1.pdf, which stays beside it. -->
             <description><p>
                 A horizontal line with three points marked on it, from left to right P, P prime, and P prime sub 1.
                 Vertical segments rise from each: from P to the point Fraktur L, from P prime to Fraktur L prime,
                 and from P prime sub 1 to Fraktur L prime sub 1, which is the highest. Curved arcs join L to L prime
                 (slightly sagging), L to L prime sub 1 (rising, concave), and L prime to L prime sub 1.
             </p></description>
+            <prefigure xmlns="https://prefigure.org" label="notes-1825-figure-1-diagram">
+                <diagram dimensions="(596,467)" margins="(0,0,0,0)">
+                  <coordinates bbox="(0,0,596,467)">
+                    <definition>P=(101.5,78.5)</definition>
+                    <definition>Pp=(296.5,78.5)</definition>
+                    <definition>Pq=(352.5,78.5)</definition>
+                    <definition>L=(101.5,249)</definition>
+                    <definition>Lp=(296.5,250)</definition>
+                    <definition>Lq=(352.5,402)</definition>
+
+                    <line at="base" endpoints="((0,79.5),(531,78.5))" thickness="5"/>
+                    <line at="PL" endpoints="(P,L)" thickness="5"/>
+                    <line at="PpLp" endpoints="(Pp,Lp)" thickness="5"/>
+                    <line at="PqLq" endpoints="(Pq,Lq)" thickness="5"/>
+
+                    <spline at="arc-LLq" points="(L,(120,253),(150,262.5),(200,282),(250,310),(300,347),(330,375),Lq)" stroke="black" thickness="5"/>
+                    <spline at="arc-LLp" points="(L,(120,244.5),(150,241.5),(190,241),(240,243.5),(270,247),Lp)" stroke="black" thickness="5"/>
+                    <spline at="arc-LpLq" points="(Lp,(300,258),(310,275),(320,293),(330,315),(340,343),(346,368),Lq)" stroke="black" thickness="5"/>
+
+                    <label at="lab-P" anchor="(102,56)" alignment="c"><m>P</m></label>
+                    <label at="lab-Pp" anchor="(295,52)" alignment="c"><m>P'</m></label>
+                    <label at="lab-Pq" anchor="(358,48)" alignment="c"><m>P'_1</m></label>
+                    <label at="lab-L" anchor="(91,282)" alignment="c"><m>\mathfrak{L}</m></label>
+                    <label at="lab-Lp" anchor="(264,218)" alignment="c"><m>\mathfrak{L}'</m></label>
+                    <label at="lab-Lq" anchor="(381,418)" alignment="c"><m>\mathfrak{L}'_1</m></label>
+                  </coordinates>
+                  <annotations>
+                    <annotation ref="figure" text="The spherical triangle L, L prime, L prime one, with ordinates dropped from its vertices to a horizontal line at P, P prime and P prime one, bounding the areas L L prime P prime P, L L prime one P prime one P and L prime L prime one P prime one P prime. Three parts.">
+                      <annotation ref="base" text="The horizontal line, carrying P, P prime and P prime one from left to right.">
+                        <annotation ref="P" text="P, at the foot of the ordinate from L."><annotation ref="lab-P"/></annotation>
+                        <annotation ref="Pp" text="P prime, at the foot of the ordinate from L prime."><annotation ref="lab-Pp"/></annotation>
+                        <annotation ref="Pq" text="P prime one, at the foot of the ordinate from L prime one."><annotation ref="lab-Pq"/></annotation>
+                      </annotation>
+                      <annotation ref="ordinates" text="The three vertical segments.">
+                        <annotation ref="PL" text="Segment from P up to L, at the left."/>
+                        <annotation ref="PpLp" text="Segment from P prime up to L prime, about as high as P L as drawn."/>
+                        <annotation ref="PqLq" text="Segment from P prime one up to L prime one, the tallest as drawn."/>
+                      </annotation>
+                      <annotation ref="triangle" text="The triangle L L prime L prime one, with curved sides.">
+                        <annotation ref="L" text="L, top of the left ordinate; the vertex corresponding to A."><annotation ref="lab-L"/></annotation>
+                        <annotation ref="Lp" text="L prime, top of the middle ordinate."><annotation ref="lab-Lp"/></annotation>
+                        <annotation ref="Lq" text="L prime one, top of the right ordinate, the highest point."><annotation ref="lab-Lq"/></annotation>
+                        <annotation ref="arc-LLp" text="Side L L prime, sagging slightly between them."/>
+                        <annotation ref="arc-LpLq" text="Side L prime L prime one, rising steeply."/>
+                        <annotation ref="arc-LLq" text="Side L L prime one, rising and bending upward, above the other two sides."/>
+                      </annotation>
+                    </annotation>
+                  </annotations>
+                </diagram>
+            </prefigure>
         </image>
     </figure>
 

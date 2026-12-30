@@ -1,0 +1,21 @@
+figure: notes-1827-figure-2
+findings:
+  - kind: label
+    severity: minor
+    where: "labels at the two points of the lower arc, (197,58) and (393,46)"
+    scan_shows: "Both marks print as a bare capital L hanging just below the point. In the enlarged crop I see no primes on either. The short strokes up and to the right of the right-hand L are dashes of the arc from (3) to that point, not primes. The print is coarse, so faint primes may have been lost."
+    redraw_shows: "L'' and L''' (the annotation says 'read here as L double prime and L triple prime'). The primes come from reading the theorem, not from the scan. Keep them only if Theorem VII in the text names these points L'' and L'''; otherwise print what the scan shows."
+    confidence: low
+  - kind: label
+    severity: minor
+    where: "label on the near-vertical solid arc from P down to the lower arc, about (324,117)"
+    scan_shows: "A capital P on the right of the line, about 23 units below where the line crosses the upper arc (about (313,140)). No prime is visible."
+    redraw_shows: "P' at the same place. The prime, like those on the L's, is not visible in the scan. Check it against the text of Theorem VII."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation CV / lab-V"
+    scan_shows: "The P mark sits between the upper and lower arcs on the line from P. It most likely names the point where that line crosses the upper arc, or else its foot on the lower arc."
+    redraw_shows: "The annotation says only that the arc 'carries the mark P prime'. It does not say which point is P', and it does not mention that this arc crosses the upper arc (from A through (2) and (3)) at about (313,140). A listener cannot learn where P' is."
+    confidence: medium
+summary: "Every line, crossing, dashed or solid piece and end point matches the scan within about a line's width, and all 31 annotation stops are correct statements. The only doubts are the primes on L'', L''' and P', which the coarse scan does not show, and the annotation's not saying which point P' names."

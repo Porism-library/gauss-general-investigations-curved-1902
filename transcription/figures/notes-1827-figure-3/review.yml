@@ -1,0 +1,9 @@
+figure: notes-1827-figure-3
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation nodes A, D, C, B, Dp, Bp, Bpp, seg-dp, seg-qp, seg-qq"
+    scan_shows: "The points A, D, C, B, D-prime, B-prime, B-double-prime and the pieces dp, q-prime, q minus q-prime are each places on the drawn lines."
+    redraw_shows: "These annotation refs have no matching drawn element in diagram.xml. The points are only definitions, and there is no separate path for the pieces dp, q-prime, q minus q-prime. So the listener hears the text and the label, but nothing on the figure can be highlighted for those stops. The wording itself is correct, and the build gave no warning."
+    confidence: low
+summary: "Lines, crossings, endpoints, all six dotted double-arrow angle arcs and every label (with primes, phi/phi-prime, psi/psi-prime, pi minus psi-prime, 90 degrees) match the scan within about a line's width, and the annotation tree states the incidences correctly. The only doubtful point: some annotation stops refer to points or segments that have no drawn element of their own."
