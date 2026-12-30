@@ -21,7 +21,8 @@ decisions:
     where: "Beltrami, Eugenio, second entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Richerche'
     corrected: 'Ricerche'
@@ -32,7 +33,8 @@ decisions:
     where: "Bianchi, Luigi, fourth entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'cicilici'
     corrected: 'ciclici'
@@ -43,7 +45,8 @@ decisions:
     where: "Bianchi, Luigi, twelfth entry (Atti Torino)"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'negli spazi curvatura'
     corrected: 'negli spazi a curvatura'
@@ -54,7 +57,8 @@ decisions:
     where: "Bianchi, Luigi, fifteenth entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'richerche'
     corrected: 'ricerche'
@@ -65,7 +69,8 @@ decisions:
     where: "Casorati, Felice, second entry, journal"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Acta Matematica'
     corrected: 'Acta Mathematica'
@@ -76,7 +81,8 @@ decisions:
     where: "Cesàro, E."
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Theoria'
     corrected: 'Teoria'
@@ -87,7 +93,8 @@ decisions:
     where: "Christoffel, Elwin"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Allgemeine Theorie der geodätische'
     corrected: 'Allgemeine Theorie der geodätischen'
@@ -98,7 +105,8 @@ decisions:
     where: "Codazzi, Delfino, first entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'sull uogo'
     corrected: 'sul luogo'
@@ -109,7 +117,8 @@ decisions:
     where: "Cosserat, E., third entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'longeur'
     corrected: 'longueur'
@@ -120,7 +129,8 @@ decisions:
     where: "Darboux, Gaston, ninth entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'remarkable'
     corrected: 'remarquable'
@@ -131,7 +141,8 @@ decisions:
     where: "Dini, Ulisse, first entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'differenzialle'
     corrected: 'differenziale'
@@ -142,7 +153,8 @@ decisions:
     where: "Guichard, C., sixth entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'les systémes orthogonaux et les systémes cycliques'
     corrected: 'les systèmes orthogonaux et les systèmes cycliques'
@@ -153,7 +165,8 @@ decisions:
     where: "Hadamard, J., first entry, journal"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'verbeaux'
     corrected: 'verbaux'
@@ -164,7 +177,8 @@ decisions:
     where: "Knoblauch, Johannes, first entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'allegemeine'
     corrected: 'allgemeine'
@@ -175,7 +189,8 @@ decisions:
     where: "Königs, G., second entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Une théorème'
     corrected: 'Un théorème'
@@ -186,7 +201,8 @@ decisions:
     where: "Lamarle, E., title"
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'calcul differential'
     corrected: 'calcul differentiel'
@@ -197,7 +213,8 @@ decisions:
     where: "Minding, Ferdinand, second entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'gegebone'
     corrected: 'gegebene'
@@ -208,7 +225,8 @@ decisions:
     where: "Moutard, T. F., third entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'les surface anallagmatique'
     corrected: 'les surfaces anallagmatiques'
@@ -219,7 +237,8 @@ decisions:
     where: "Moutard, T. F., fifth entry, the inline formula"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '\frac{1}{x} \cdot \frac{d^2 z}{dx\,dy} = \lambda(x, y)'
     corrected: '\frac{1}{z} \cdot \frac{d^2 z}{dx\,dy} = \lambda(x, y)'
@@ -232,7 +251,8 @@ decisions:
     where: "Reina, V., second entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'formale'
     corrected: 'formole'
@@ -243,7 +263,8 @@ decisions:
     where: "Razziboni, Amilcare, first entry, title"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'rappresentazzione'
     corrected: 'rappresentazione'
@@ -254,7 +275,8 @@ decisions:
     where: "Razziboni, Amilcare, first entry, journal"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Giornali di Mat.'
     corrected: 'Giornale di Mat.'
@@ -265,7 +287,8 @@ decisions:
     where: "Ricci, G., first entry, \"expressione\""
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'la expressione'
     corrected: 'la espressione'
@@ -276,7 +299,8 @@ decisions:
     where: "Ricci, G., first entry, \"lineaire\""
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'elemento lineaire'
     corrected: 'elemento lineare'
@@ -287,7 +311,8 @@ decisions:
     where: "Resal, H., journal \"Journ. de Math. spèciale\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'spèciale'
     corrected: 'spéciale'
@@ -298,7 +323,8 @@ decisions:
     where: "Salmon, George"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Fielder'
     corrected: 'Fiedler'
@@ -309,7 +335,8 @@ decisions:
     where: "Scheffers, G."
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Integralrechung'
     corrected: 'Integralrechnung'
@@ -320,7 +347,8 @@ decisions:
     where: "de Salvert, F., second entry"
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Mècanique'
     corrected: 'Mécanique'
@@ -331,7 +359,8 @@ decisions:
     where: "Weingarten, Julius, seventh entry"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'unausdehnbahren'
     corrected: 'unausdehnbaren'
