@@ -35,18 +35,18 @@
     </blockquote>
 
     <p xml:id="notes-1825-art3-l9">
-        Art. 3<!-- XREF: paper-1825, Art. 3 -->, p. 84<!-- XREF: paper-1825, Art. 3, page 84 (PDF 98), line 9 -->, l. 9.
+        <xref ref="paper-1825-art-3" text="custom">Art. 3</xref>, <xref ref="paper-1825-art-3" text="custom">p. 84</xref>, l. 9.
         <m>\cos^2\phi</m>, etc., is used here where the German text has <m>\cos\phi^2</m>,
         etc.
     </p>
 
     <p xml:id="notes-1825-art3-l13">
-        Art. 3<!-- XREF: paper-1825, Art. 3 -->, p. 84<!-- XREF: paper-1825, Art. 3, page 84 (PDF 98), line 13 -->, l. 13.
+        <xref ref="paper-1825-art-3" text="custom">Art. 3</xref>, <xref ref="paper-1825-art-3" text="custom">p. 84</xref>, l. 13.
         <m>p^2</m>, etc., is used here where the German text has <m>pp</m>, etc.
     </p>
 
     <p xml:id="notes-1825-art7-ll13">
-        Art. 7<!-- XREF: paper-1825, Art. 7 -->, p. 89<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), lines 13 and 21 -->, ll. 13, 21.
+        <xref ref="paper-1825-art-7" text="custom">Art. 7</xref>, <xref ref="paper-1825-art-7" text="custom">p. 89</xref>, ll. 13, 21.
         Since <m>\lambda L</m> is less than <m>90^\circ</m>, <m>\cos\lambda L</m> is always positive
         and, therefore, the algebraic sign of the expression for the volume of this pyramid
         depends upon that of <m>\sin L'L''</m>. Hence it is positive, zero, or negative according as
@@ -54,7 +54,7 @@
     </p>
 
     <p xml:id="notes-1825-art7-ll14">
-        Art. 7<!-- XREF: paper-1825, Art. 7 -->, p. 89<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), lines 14-21 -->, ll. 14<ndash/>21.
+        <xref ref="paper-1825-art-7" text="custom">Art. 7</xref>, <xref ref="paper-1825-art-7" text="custom">p. 89</xref>, ll. 14<ndash/>21.
         As is seen from the paper of 1827 (see <xref ref="paper-1827-art-2-vii" text="custom">page 6</xref>), Gauss
         <!-- page 112 (PDF 126) -->
         corrected this statement. To be correct it should read: for which we can write also,
@@ -71,24 +71,24 @@
     </p>
 
     <p xml:id="notes-1825-art8">
-        Art. 8<!-- XREF: paper-1825, Art. 8 -->, p. 90<!-- XREF: paper-1825, Art. 8, page 90 (PDF 104), line 7 from bottom -->, l. 7 fr. bot.
+        <xref ref="paper-1825-art-8" text="custom">Art. 8</xref>, <xref ref="paper-1825-art-8" text="custom">p. 90</xref>, l. 7 fr. bot.
         In the German text <m>V</m> stands for <m>f</m> in this equation
         and in the next line but one.
     </p>
 
     <!-- The a/alpha letters in the next two notes are read as Greek alpha (family with beta, gamma); see notes.md. -->
     <p xml:id="notes-1825-art11-p93">
-        Art. 11<!-- XREF: paper-1825, Art. 11 -->, p. 93<!-- XREF: paper-1825, Art. 11, page 93 (PDF 107), line 8 from bottom -->, l. 8 fr. bot.
+        <xref ref="paper-1825-art-11" text="custom">Art. 11</xref>, <xref ref="paper-1825-art-11" text="custom">p. 93</xref>, l. 8 fr. bot.
         In the German text, in the expression for <m>B</m>, <m>(\alpha\beta' + \alpha\beta')</m>
         stands for <m>(\alpha'\beta + \alpha\beta')</m>.
     </p>
 
     <p xml:id="notes-1825-art11-p94">
-        Art. 11<!-- XREF: paper-1825, Art. 11 -->, p. 94<!-- XREF: paper-1825, Art. 11, page 94 (PDF 108), line 17 -->, l. 17.
+        <xref ref="paper-1825-art-11" text="custom">Art. 11</xref>, <xref ref="paper-1825-art-11" text="custom">p. 94</xref>, l. 17.
         The vertices of the triangle are <m>M, M'</m>, (3), whose coordinates
         are <m>\alpha, \beta, \gamma;\ \alpha', \beta', \gamma';\ 0, 0, 1</m>, respectively. The pole of the arc <m>MM'</m> on
         the same side as (3) is <m>L</m>, whose coordinates are <m>X, Y, Z</m>. Now applying the formula
-        on page 89, line 10,<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), line 10, the formula x'y'' - y'x'' = sin L'L'' cos lambda(3) -->
+        on <xref ref="paper-1825-art-7" text="custom">page 89</xref>, line 10,
         <md>
             <mrow>x'y'' - y'x'' = \sin L'L'' \cos\lambda(3),</mrow>
         </md>
@@ -107,21 +107,21 @@
     </p>
 
     <p xml:id="notes-1825-art14-p100">
-        Art. 14<!-- XREF: paper-1825, Art. 14 -->, p. 100<!-- XREF: paper-1825, Art. 14, page 100 (PDF 114), line 19 -->, l. 19.
+        <xref ref="paper-1825-art-14" text="custom">Art. 14</xref>, <xref ref="paper-1825-art-14" text="custom">p. 100</xref>, l. 19.
         Here <m>X, Y, Z;\ \xi, \eta, \zeta;\ 0, 0, 1</m> take the place of <m>x, y, z;\
-        x', y', z';\ x'', y'', z''</m> of the top of page 89<!-- XREF: paper-1825, Art. 7, page 89 (PDF 103), top of the page -->.
+        x', y', z';\ x'', y'', z''</m> of the top of <xref ref="paper-1825-art-7" text="custom">page 89</xref>.
         Also (3), <m>\lambda</m> take the place of <m>L', L''</m>, and
         <m>\phi</m> is the angle <m>L</m> in the note at the top of <xref ref="notes-1825-art7-ll14" text="custom">this page</xref>.
     </p>
 
     <p xml:id="notes-1825-art14-p101">
-        Art. 14<!-- XREF: paper-1825, Art. 14 -->, p. 101<!-- XREF: paper-1825, Art. 14, page 101 (PDF 115), line 2 from bottom -->, l. 2 fr. bot.
+        <xref ref="paper-1825-art-14" text="custom">Art. 14</xref>, <xref ref="paper-1825-art-14" text="custom">p. 101</xref>, l. 2 fr. bot.
         In the German text <m>\{\zeta X - \eta XYZ + \xi Y^2 Z\}</m> stands
         for <m>\{\zeta X + \eta XYZ - \xi Y^2 Z\}</m>.
     </p>
 
     <p xml:id="notes-1825-art15-p102-l13">
-        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), line 13 -->, l. 13 and the following.
+        <xref ref="paper-1825-art-15" text="custom">Art. 15</xref>, <xref ref="paper-1825-art-15" text="custom">p. 102</xref>, l. 13 and the following.
         Transforming to polar coordinates,
         <m>r, \theta, \psi</m>, by the substitutions (since on the auxiliary sphere <m>r = 1</m>)<fn xml:id="notes-1825-corrected-1">The original prints <m>= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX)</m>, an apparent misprint. With the substitutions above, <m>X\, dY - Y\, dX = -\sin^2\theta\, d\psi</m> and <m>1 - Z^2 = \sin^2\theta</m>, so the expression becomes <m>\cos\theta\, d\psi</m> only with a minus sign, as in its restatement after <xref ref="notes-1825-eq-2" text="custom">(2)</xref>.</fn>
         <md>
@@ -132,7 +132,7 @@
             <mrow xml:id="notes-1825-eq-1">-\frac{Z}{1 - Z^2}(X\, dY - Y\, dX) \qquad \text{becomes} \qquad \cos\theta\, d\psi. \tag{1}</mrow>
         </md>
         <!-- page 113 (PDF 127) -->
-        In the figures on page 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), the figures -->, <m>PL</m> and <m>P'L'</m> are arcs of great circles intersecting in
+        In the figures on <xref ref="paper-1825-art-15" text="custom">page 102</xref>, <m>PL</m> and <m>P'L'</m> are arcs of great circles intersecting in
         the point (3), and the element <m>LL'</m>, which is not necessarily the arc of a great circle,
         corresponds to the element of the geodesic line on the curved surface. <m>(2)PP'(1)</m>
         also is the arc of a great circle. Here <m>P'P = d\psi</m>, <m>Z = \cos\theta =</m> Altitude of the zone
@@ -156,13 +156,13 @@
     </p>
 
     <p xml:id="notes-1825-art15-p102">
-        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 102<!-- XREF: paper-1825, Art. 15, page 102 (PDF 116), the figures -->.
+        <xref ref="paper-1825-art-15" text="custom">Art. 15</xref>, <xref ref="paper-1825-art-15" text="custom">p. 102</xref>.
         The point (3) in the figures on this page was added by the
         translators.
     </p>
 
     <p xml:id="notes-1825-art15-p103-ll6">
-        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), lines 6-9 -->, ll. 6<ndash/>9.
+        <xref ref="paper-1825-art-15" text="custom">Art. 15</xref>, <xref ref="paper-1825-art-15" text="custom">p. 103</xref>, ll. 6<ndash/>9.
         It has been shown that <m>d\phi = \text{Area } LL'P'P, = dA</m>, say.
         Then
         <md>
@@ -175,12 +175,12 @@
     </p>
 
     <p xml:id="notes-1825-art15-p103-l10">
-        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), line 10 -->, l. 10 and the following.
+        <xref ref="paper-1825-art-15" text="custom">Art. 15</xref>, <xref ref="paper-1825-art-15" text="custom">p. 103</xref>, l. 10 and the following.
         Let <m>A, B', B_1</m> be the vertices of a
         geodesic triangle on the curved surface, and let the corresponding triangle on the
         auxiliary sphere be <m>LL'L'_1L</m>, whose sides are not necessarily arcs of great circles. Let
         <m>A, B', B_1</m> denote also the angles of the geodesic triangle. Here <m>B'</m> is the supplement
-        of the angle denoted by <m>B</m> on page 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), the angle B -->.
+        of the angle denoted by <m>B</m> on <xref ref="paper-1825-art-15" text="custom">page 103</xref>.
         Let <m>\phi</m> be the angle on the sphere
         between the great circle arcs <m>L\lambda, L(3)</m>, <em>i. e.</em>, <m>\phi = (3)L\lambda</m>, <m>\lambda</m> corresponding to the direction
         of the element at <m>A</m> on the geodesic line <m>AB'</m>, and let <m>\phi' = (3)L'\lambda_1</m>, <m>\lambda_1</m> corresponding
@@ -257,7 +257,7 @@
     </figure>
 
     <p>
-        Then from the first formula on page 103,<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), the first formula -->
+        Then from the first formula on <xref ref="paper-1825-art-15" text="custom">page 103</xref>,
         <md>
             <mrow>\phi' - \phi \amp = \text{Area } LL'P'P,</mrow>
             <mrow>\psi' - \psi \amp = \text{Area } LL'_1P'_1P,</mrow>
@@ -296,13 +296,13 @@
     </p>
 
     <p xml:id="notes-1825-art15-p103-l19">
-        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 103<!-- XREF: paper-1825, Art. 15, page 103 (PDF 117), line 19 -->, l. 19.
+        <xref ref="paper-1825-art-15" text="custom">Art. 15</xref>, <xref ref="paper-1825-art-15" text="custom">p. 103</xref>, l. 19.
         In the German text <m>LL'P'P</m> stands for <m>LL'_1P'_1P</m>,
         which represents the angle <m>\psi' - \psi</m>.
     </p>
 
     <p xml:id="notes-1825-art15-p104">
-        Art. 15<!-- XREF: paper-1825, Art. 15 -->, p. 104<!-- XREF: paper-1825, Art. 15, page 104 (PDF 118), line 12 -->, l. 12.
+        <xref ref="paper-1825-art-15" text="custom">Art. 15</xref>, <xref ref="paper-1825-art-15" text="custom">p. 104</xref>, l. 12.
         This general theorem may be stated as follows:
     </p>
 
@@ -321,14 +321,14 @@
     </theorem>
 
     <p xml:id="notes-1825-art16">
-        Art. 16<!-- XREF: paper-1825, Art. 16 -->, p. 104<!-- XREF: paper-1825, Art. 16, page 104 (PDF 118), line 12 from bottom -->, l. 12 fr. bot.
+        <xref ref="paper-1825-art-16" text="custom">Art. 16</xref>, <xref ref="paper-1825-art-16" text="custom">p. 104</xref>, l. 12 fr. bot.
         The <term>zenith</term> of a point on the surface is the corresponding
         point on the auxiliary sphere. It is the <term>spherical representation</term> of the
         point.
     </p>
 
     <p xml:id="notes-1825-art18">
-        Art. 18<!-- XREF: paper-1825, Art. 18 -->, p. 110<!-- XREF: paper-1825, Art. 18, page 110 (PDF 124), line 10 -->, l. 10.
+        <xref ref="paper-1825-art-18" text="custom">Art. 18</xref>, <xref ref="paper-1825-art-18" text="custom">p. 110</xref>, l. 10.
         The normal to the surface is here taken in the direction
         opposite to that given by [9]<!-- XREF: paper-1825, [9] --> page 107<!-- XREF: paper-1825, page 107 (PDF 121), formula [9] -->.
     </p>
