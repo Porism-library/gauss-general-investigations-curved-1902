@@ -123,7 +123,7 @@
     <p xml:id="notes-1825-art15-p102-l13">
         <xref ref="paper-1825-art-15" text="custom">Art. 15</xref>, <xref ref="paper-1825-art-15" text="custom">p. 102</xref>, l. 13 and the following.
         Transforming to polar coordinates,
-        <m>r, \theta, \psi</m>, by the substitutions (since on the auxiliary sphere <m>r = 1</m>)<fn xml:id="notes-1825-corrected-1">The original prints <m>= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX)</m>, an apparent misprint. With the substitutions above, <m>X\, dY - Y\, dX = -\sin^2\theta\, d\psi</m> and <m>1 - Z^2 = \sin^2\theta</m>, so the expression becomes <m>\cos\theta\, d\psi</m> only with a minus sign, as in its restatement after <xref ref="notes-1825-eq-2" text="custom">(2)</xref>.</fn>
+        <m>r, \theta, \psi</m>, by the substitutions (since on the auxiliary sphere <m>r = 1</m>)<fn xml:id="notes-1825-corrected-1">The original prints <m>= \frac{Z}{1 - Z^2}(X\, dY - Y\, dX)</m>, an apparent misprint for <m>-\frac{Z}{1 - Z^2}(X\, dY - Y\, dX)</m>. With the substitutions above, <m>X\, dY - Y\, dX = -\sin^2\theta\, d\psi</m> and <m>1 - Z^2 = \sin^2\theta</m>, so the expression becomes <m>\cos\theta\, d\psi</m> only with a minus sign, as in its restatement after <xref ref="notes-1825-eq-2" text="custom">(2)</xref>.</fn>
         <md>
             <mrow>X = \sin\theta\sin\psi, \qquad Y = \sin\theta\cos\psi, \qquad Z = \cos\theta,</mrow>
             <mrow>dX = \sin\theta\cos\psi\, d\psi + \cos\theta\sin\psi\, d\theta, \qquad dY = -\sin\theta\sin\psi\, d\psi + \cos\theta\cos\psi\, d\theta,</mrow>
