@@ -418,7 +418,7 @@
                 <mrow>\cos LL'' \amp = \cos t \cos t'' + \sin t \sin t'' \cos A,</mrow>
                 <mrow>\cos L'L''' \amp = \cos t' \cos t''' + \sin t' \sin t''' \cos A.</mrow>
             </md>
-            Therefore<fn xml:id="paper-1825-corrected-1">The original prints <m>\cos L'L''</m>, an apparent misprint. The theorem being proved and the fourth line of the preceding display have <m>\cos L'L'''</m>, and the expansion that follows uses <m>\cos t' \cos t'''</m>, which comes only from <m>\cos L'L'''</m>.</fn>
+            Therefore<fn xml:id="paper-1825-corrected-1">The original prints <m>\cos L'L''</m>, an apparent misprint for <m>\cos L'L'''</m>. The theorem being proved and the fourth line of the preceding display have <m>\cos L'L'''</m>, and the expansion that follows uses <m>\cos t' \cos t'''</m>, which comes only from <m>\cos L'L'''</m>.</fn>
             <md>
                 <mrow>\cos LL' \cos L''L''' - \cos LL'' \cos L'L'''</mrow>
                 <mrow>\amp = \cos A\, \{\cos t \cos t' \sin t'' \sin t''' + \cos t'' \cos t''' \sin t \sin t'</mrow>
@@ -629,7 +629,7 @@
                 <mrow>\amp = (\xi^2 T + 2\, \xi \eta U + \eta^2 V)\, ds,</mrow>
             </md>
             <!-- page 92 (PDF 106) -->
-            or<fn xml:id="paper-1825-corrected-2">The original prints <m>\eta' \mu</m>, an apparent misprint. The display divides the line before it, <m>(\zeta' - t \xi' - u \eta') \frac{ds}{r} = (\xi^2 T + 2 \xi \eta U + \eta^2 V) ds</m>, by <m>ds</m> and by its left-hand factor, so the denominator must be <m>-\xi' t - \eta' u + \zeta'</m>.</fn>
+            or<fn xml:id="paper-1825-corrected-2">The original prints <m>\eta' \mu</m>, an apparent misprint for <m>\eta' u</m>. The display divides the line before it, <m>(\zeta' - t \xi' - u \eta') \frac{ds}{r} = (\xi^2 T + 2 \xi \eta U + \eta^2 V) ds</m>, by <m>ds</m> and by its left-hand factor, so the denominator must be <m>-\xi' t - \eta' u + \zeta'</m>.</fn>
             <md>
                 <mrow>\frac{1}{r} \amp = \frac{\xi^2 T + 2\, \xi \eta U + \eta^2 V}{-\xi' t - \eta' u + \zeta'}</mrow>
                 <mrow>\amp = \frac{Z(\xi^2 T + 2\, \xi \eta U + \eta^2 V)}{X \xi' + Y \eta' + Z \zeta'}</mrow>
@@ -800,7 +800,7 @@
             We shall regard the measure of curvature as positive, if the boundaries of the
             figures upon the curved surface and upon the auxiliary sphere run in the same sense;
             as negative, if the boundaries enclose the figures in contrary senses. If they are not
-            proportional, the surface is <term>non-uniformly curved</term><fn xml:id="paper-1825-corrected-3">The original prints <q>non-uniformily</q>, an apparent typo.</fn>. And at each point there exists a
+            proportional, the surface is <term>non-uniformly curved</term><fn xml:id="paper-1825-corrected-3">The original prints <q>non-uniformily</q>, an apparent typo for <q>non-uniformly</q>.</fn>. And at each point there exists a
             particular measure of curvature, which is obtained from the comparison of corresponding
             infinitesimal parts upon the curved surface and the auxiliary sphere. Let <m>d\sigma</m> be
             a surface element on the former, and <m>d\Sigma</m> the corresponding element upon the auxiliary
@@ -1660,7 +1660,7 @@
             </md>
         </p>
         <p>
-            We can easily show that <m>\frac{\partial \xi'}{\partial s}</m>, <m>\frac{\partial \eta'}{\partial s}</m>, <m>\frac{\partial \zeta'}{\partial s}</m><fn xml:id="paper-1825-corrected-4">The original prints <m>\frac{d \zeta'}{\partial s}</m>, an apparent misprint. The two quantities beside it are partial derivatives with respect to <m>s</m>, and the same quantity is written <m>\frac{\partial \zeta'}{\partial s} = p' Z</m> a few lines later.</fn> also are proportional to <m>X</m>, <m>Y</m>, <m>Z</m>. In fact,
+            We can easily show that <m>\frac{\partial \xi'}{\partial s}</m>, <m>\frac{\partial \eta'}{\partial s}</m>, <m>\frac{\partial \zeta'}{\partial s}</m><fn xml:id="paper-1825-corrected-4">The original prints <m>\frac{d \zeta'}{\partial s}</m>, an apparent misprint for <m>\frac{\partial \zeta'}{\partial s}</m>. The two quantities beside it are partial derivatives with respect to <m>s</m>, and the same quantity is written <m>\frac{\partial \zeta'}{\partial s} = p' Z</m> a few lines later.</fn> also are proportional to <m>X</m>, <m>Y</m>, <m>Z</m>. In fact,
             [from <xref ref="paper-1825-eq-10" text="custom">10</xref>] the values of these quantities are also [equal to]
             <md>
                 <mrow>\eta \frac{\partial Z}{\partial s} - \zeta \frac{\partial Y}{\partial s}, \qquad \zeta \frac{\partial X}{\partial s} - \xi \frac{\partial Z}{\partial s}, \qquad \xi \frac{\partial Y}{\partial s} - \eta \frac{\partial X}{\partial s},</mrow>
