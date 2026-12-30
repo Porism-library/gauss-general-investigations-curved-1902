@@ -1153,7 +1153,8 @@
         <!-- The three diagrams are set across page 102 between the words "its extremities and" and "(3), and the element"; they have no caption or number. Their labels are Fraktur L's (written L in the text). -->
         <figure xml:id="paper-1825-figure-1">
             <caption/>
-            <image source="paper-1825-figure-1" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/paper-1825-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     Three small diagrams in a row, each with a horizontal line (the great circle through (1) and (2)),
                     labelled (2) at its left end and (1) at its right end, with two points P and P prime marked on it.
@@ -1162,6 +1163,123 @@
                     In the second, the curve lies above the line but (3) is below it, and the strip is marked minus.
                     In the third, the curve lies below the line while (3) is above it, and the strip is marked minus.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="paper-1825-figure-1-diagram">
+                    <diagram dimensions="(1833,667)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1833,667)">
+                        <!-- First diagram: curve above the line, (3) above: plus -->
+                        <definition>Pa=(314.5,298.8)</definition>
+                        <definition>Qa=(364.5,299.5)</definition>
+                        <definition>La=(315.5,475.5)</definition>
+                        <definition>Ma=(364.5,460)</definition>
+                        <line at="circle-a" endpoints="((86,297),(616,300.5))" thickness="6"/>
+                        <spline at="curve-a" points="((175.5,536),(220,513.2),(260,496.8),La,Ma,(420,445.8),(470,436.8),(514.5,432.5))" stroke="black" thickness="6"/>
+                        <line at="PL-a" endpoints="(Pa,La)" thickness="6"/>
+                        <line at="QM-a" endpoints="(Qa,Ma)" thickness="6"/>
+                        <label at="lab-2a" anchor="(60,268)" alignment="c">(2)</label>
+                        <label at="lab-1a" anchor="(602,270)" alignment="c">(1)</label>
+                        <label at="lab-3a" anchor="(340,630)" alignment="c">(3)</label>
+                        <label at="lab-Pa" anchor="(301,265)" alignment="c"><m>P</m></label>
+                        <label at="lab-Qa" anchor="(362,265)" alignment="c"><m>P'</m></label>
+                        <label at="lab-La" anchor="(306,510)" alignment="c"><m>\mathfrak{L}</m></label>
+                        <label at="lab-Ma" anchor="(365,492)" alignment="c"><m>\mathfrak{L}'</m></label>
+                        <label at="sign-a" anchor="(337.5,383)" alignment="c"><m>+</m></label>
+
+                        <!-- Second diagram: curve above the line, (3) below: minus -->
+                        <definition>Pb=(922.4,301.5)</definition>
+                        <definition>Qb=(971.4,302)</definition>
+                        <definition>Lb=(922.4,435)</definition>
+                        <definition>Mb=(971.4,479)</definition>
+                        <line at="circle-b" endpoints="((688.7,301),(1230.6,303))" thickness="6"/>
+                        <spline at="curve-b" points="((842.8,375.4),(872.5,397.2),Lb,Mb,(1028.3,539))" stroke="black" thickness="6"/>
+                        <line at="PL-b" endpoints="(Pb,Lb)" thickness="6"/>
+                        <line at="QM-b" endpoints="(Qb,Mb)" thickness="6"/>
+                        <label at="lab-2b" anchor="(693.5,270)" alignment="c">(2)</label>
+                        <label at="lab-1b" anchor="(1197.5,272.5)" alignment="c">(1)</label>
+                        <label at="lab-3b" anchor="(935,170)" alignment="c">(3)</label>
+                        <label at="lab-Pb" anchor="(912,268)" alignment="c"><m>P</m></label>
+                        <label at="lab-Qb" anchor="(966,268)" alignment="c"><m>P'</m></label>
+                        <label at="lab-Lb" anchor="(918,472.5)" alignment="c"><m>\mathfrak{L}</m></label>
+                        <label at="lab-Mb" anchor="(968,505.7)" alignment="c"><m>\mathfrak{L}'</m></label>
+                        <label at="sign-b" anchor="(942.5,386)" alignment="c"><m>-</m></label>
+
+                        <!-- Third diagram: curve below the line, (3) above: minus -->
+                        <definition>Pc=(1567.7,303.2)</definition>
+                        <definition>Qc=(1624.6,303.4)</definition>
+                        <definition>Lc=(1567.7,81.5)</definition>
+                        <definition>Mc=(1624.6,70.5)</definition>
+                        <line at="circle-c" endpoints="((1289.4,302.5),(1795,303.7))" thickness="6"/>
+                        <spline at="curve-c" points="((1391,148),(1440,122.2),(1500,98.6),Lc,Mc,(1680,65.8),(1765.9,64.2))" stroke="black" thickness="6"/>
+                        <line at="PL-c" endpoints="(Pc,Lc)" thickness="6"/>
+                        <line at="QM-c" endpoints="(Qc,Mc)" thickness="6"/>
+                        <label at="lab-2c" anchor="(1290,272.5)" alignment="c">(2)</label>
+                        <label at="lab-1c" anchor="(1775,285)" alignment="c">(1)</label>
+                        <label at="lab-3c" anchor="(1590,520)" alignment="c">(3)</label>
+                        <label at="lab-Pc" anchor="(1572,338)" alignment="c"><m>P</m></label>
+                        <label at="lab-Qc" anchor="(1628,338)" alignment="c"><m>P'</m></label>
+                        <label at="lab-Lc" anchor="(1556,55)" alignment="c"><m>\mathfrak{L}</m></label>
+                        <label at="lab-Mc" anchor="(1611,42)" alignment="c"><m>\mathfrak{L}'</m></label>
+                        <label at="sign-c" anchor="(1595,196.6)" alignment="c"><m>-</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Three small diagrams in a row showing the sign of the area L L prime P prime P. Each has the great circle through (1) and (2), a piece of the line L above or below it with its points L and L prime (printed as Fraktur letters), and the perpendiculars from them to P and P prime. Three parts.">
+                          <annotation ref="diagram-a" text="First diagram, at left: L and (3) on the same side of (1) (2), above it. The area is marked plus.">
+                            <annotation ref="circle-a" text="The great circle through (1) and (2), drawn as a horizontal line, (2) at the left end and (1) at the right. P and P prime lie on it, P to the left as drawn.">
+                              <annotation ref="lab-2a"/>
+                              <annotation ref="lab-1a"/>
+                            </annotation>
+                            <annotation ref="curve-a" text="The line L, a curve above the great circle, falling to the right. It carries L and L prime.">
+                              <annotation ref="lab-La"/>
+                              <annotation ref="lab-Ma"/>
+                            </annotation>
+                            <annotation ref="PL-a" text="Perpendicular from P on the great circle up to L on the curve.">
+                              <annotation ref="lab-Pa"/>
+                            </annotation>
+                            <annotation ref="QM-a" text="Perpendicular from P prime on the great circle up to L prime on the curve.">
+                              <annotation ref="lab-Qa"/>
+                            </annotation>
+                            <annotation ref="pole-a" text="The point (3), high above the strip, on the same side of the great circle as L."><annotation ref="lab-3a"/></annotation>
+                            <annotation ref="strip-a" text="The strip L L prime P prime P, marked with a plus sign."><annotation ref="sign-a"/></annotation>
+                          </annotation>
+                          <annotation ref="diagram-b" text="Second diagram, in the middle: L above (1) (2), (3) below it. The area is marked minus.">
+                            <annotation ref="circle-b" text="The great circle through (1) and (2), a horizontal line, (2) at the left end and (1) at the right. P and P prime lie on it, P to the left as drawn.">
+                              <annotation ref="lab-2b"/>
+                              <annotation ref="lab-1b"/>
+                            </annotation>
+                            <annotation ref="curve-b" text="The line L, a curve above the great circle, rising steeply to the right. It carries L and L prime.">
+                              <annotation ref="lab-Lb"/>
+                              <annotation ref="lab-Mb"/>
+                            </annotation>
+                            <annotation ref="PL-b" text="Perpendicular from P on the great circle up to L on the curve.">
+                              <annotation ref="lab-Pb"/>
+                            </annotation>
+                            <annotation ref="QM-b" text="Perpendicular from P prime on the great circle up to L prime on the curve.">
+                              <annotation ref="lab-Qb"/>
+                            </annotation>
+                            <annotation ref="pole-b" text="The point (3), below the great circle, on the side opposite L."><annotation ref="lab-3b"/></annotation>
+                            <annotation ref="strip-b" text="The strip L L prime P prime P, marked with a minus sign."><annotation ref="sign-b"/></annotation>
+                          </annotation>
+                          <annotation ref="diagram-c" text="Third diagram, at right: L below (1) (2), (3) above it. The area is marked minus.">
+                            <annotation ref="circle-c" text="The great circle through (1) and (2), a horizontal line, (2) at the left end and (1) at the right. P and P prime lie on it, P to the left as drawn, their letters above the line.">
+                              <annotation ref="lab-2c"/>
+                              <annotation ref="lab-1c"/>
+                            </annotation>
+                            <annotation ref="curve-c" text="The line L, a curve below the great circle, falling and flattening to the right. It carries L and L prime, their letters below it.">
+                              <annotation ref="lab-Lc"/>
+                              <annotation ref="lab-Mc"/>
+                            </annotation>
+                            <annotation ref="PL-c" text="Perpendicular from P on the great circle down to L on the curve.">
+                              <annotation ref="lab-Pc"/>
+                            </annotation>
+                            <annotation ref="QM-c" text="Perpendicular from P prime on the great circle down to L prime on the curve.">
+                              <annotation ref="lab-Qc"/>
+                            </annotation>
+                            <annotation ref="pole-c" text="The point (3), above the great circle, on the side opposite L."><annotation ref="lab-3c"/></annotation>
+                            <annotation ref="strip-c" text="The strip L L prime P prime P, marked with a minus sign."><annotation ref="sign-c"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -1192,13 +1310,67 @@
         <!-- The figure is set at the right of the paragraph above, on page 103; it has no caption or number. Its labels are Fraktur L's (written L in the text). -->
         <figure xml:id="paper-1825-figure-2">
             <caption/>
-            <image source="paper-1825-figure-2" width="30%">
+            <image width="30%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/paper-1825-figure-2.pdf, which stays beside it. -->
                 <description><p>
                     A horizontal line with three points marked on it, from left to right P, P prime, and P prime sub 1.
                     Vertical segments rise from each: from P to the point Fraktur L, from P prime to Fraktur L prime,
                     and from P prime sub 1 to Fraktur L prime sub 1, which is the highest. Curved arcs join L to L prime
                     (slightly sagging), L to L prime sub 1 (rising, concave), and L prime to L prime sub 1.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="paper-1825-figure-2-diagram">
+                    <diagram dimensions="(500,458)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,500,458)">
+                        <definition>P=(112.5,63.9)</definition>
+                        <definition>Pp=(307,62.5)</definition>
+                        <definition>Pp1=(362.9,62.2)</definition>
+                        <definition>L=(112.5,233)</definition>
+                        <definition>Lp=(307,235)</definition>
+                        <definition>Lp1=(362.5,382)</definition>
+
+                        <line at="base" endpoints="((14,65),(499,62))" thickness="3.5"/>
+
+                        <line at="PL" endpoints="(P,L)" thickness="3.5"/>
+                        <line at="PpLp" endpoints="(Pp,Lp)" thickness="3.5"/>
+                        <line at="Pp1Lp1" endpoints="(Pp1,Lp1)" thickness="3.5"/>
+
+                        <spline at="LLp" points="(L,(130,227.8),(160,224.8),(200,224.2),(250,226.2),(290,230.8),Lp)" stroke="black" thickness="3.5"/>
+                        <spline at="LLp1" points="(L,(130,236.2),(160,245.2),(200,259.8),(250,285.2),(300,320.2),(340,355.8),Lp1)" stroke="black" thickness="3.5"/>
+                        <spline at="LpLp1" points="(Lp,(320,255.2),(330,272.8),(340,294.8),(350,320.8),(357,345),Lp1)" stroke="black" thickness="3.5"/>
+
+                        <label at="lab-P" anchor="(116,35)" alignment="c"><m>P</m></label>
+                        <label at="lab-Pp" anchor="(310,35)" alignment="c"><m>P'</m></label>
+                        <label at="lab-Pp1" anchor="(370,35)" alignment="c"><m>P'_1</m></label>
+                        <label at="lab-L" anchor="(102,262)" alignment="c"><m>\mathfrak{L}</m></label>
+                        <label at="lab-Lp" anchor="(277,200)" alignment="c"><m>\mathfrak{L}'</m></label>
+                        <label at="lab-Lp1" anchor="(386,405)" alignment="c"><m>\mathfrak{L}'_1</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The auxiliary sphere picture for the triangle L, L prime, L prime one: three ordinates rise from a base line at P, P prime and P prime one to the points L, L prime and L prime one, which are joined by three curved arcs. Two parts.">
+                          <annotation ref="ordinates" text="The base line and the three ordinates standing on it.">
+                            <annotation ref="base" text="The base line, carrying from left to right P, P prime and P prime one."/>
+                            <annotation ref="PL" text="The ordinate from P up to L, at the left.">
+                              <annotation ref="lab-P"/>
+                              <annotation ref="lab-L"/>
+                            </annotation>
+                            <annotation ref="PpLp" text="The ordinate from P prime up to L prime.">
+                              <annotation ref="lab-Pp"/>
+                              <annotation ref="lab-Lp"/>
+                            </annotation>
+                            <annotation ref="Pp1Lp1" text="The ordinate from P prime one up to L prime one, the tallest, near the right.">
+                              <annotation ref="lab-Pp1"/>
+                              <annotation ref="lab-Lp1"/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="arcs" text="The three arcs bounding the triangle L, L prime, L prime one; with the ordinates they bound the areas L L prime P prime P, L L prime one P prime one P and L prime L prime one P prime one P prime.">
+                            <annotation ref="LLp" text="The arc from L to L prime, nearly level and sagging slightly, as drawn."/>
+                            <annotation ref="LLp1" text="The arc from L to L prime one, rising and curving upward, the top of the figure."/>
+                            <annotation ref="LpLp1" text="The arc from L prime to L prime one, rising steeply; it closes the triangle."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

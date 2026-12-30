@@ -40,14 +40,174 @@
         <figure xml:id="notes-1827-fig-1">
             <!-- No caption is printed; the two figures stand side by side, unlabelled. -->
             <caption/>
-            <image source="notes-1827-figure-1">
+            <image>
+                <!-- Redrawn in PreFigure from the scan's crop, assets/notes-1827-figure-1.pdf, which stays beside it. -->
                 <description><p>Spherical arcs for Theorem VI: two arcs from a common point on the left, crossed by arcs between labelled points on them, forming a quadrilateral with its diagonals.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="notes-1827-figure-1-diagram">
+                    <diagram dimensions="(583,425)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,583,425)">
+                        <definition>V=(48,238)</definition>
+                        <definition>L0=(199,178)</definition>
+                        <definition>L1=(347,182)</definition>
+                        <definition>L2=(199,72)</definition>
+                        <definition>L3=(461,62)</definition>
+
+                        <spline at="arc-upper" stroke="black" thickness="4" points="(V,(60,225),(80,210),(100,200),(140,187),L0,(240,176),(280,176),L1,(380,185),(420,191),(460,200),(488,212))"/>
+                        <spline at="arc-lower" stroke="black" thickness="4" points="(V,(60,182),(80,150),(100,128),(120,111),(140,98),(160,87),(180,78),L2,(240,60),(280,53),(320,50),(360,50),(400,52),(440,57),L3,(503,70),(545,83))"/>
+
+                        <line at="L0L2" endpoints="(L0,L2)" thickness="4"/>
+                        <spline at="L0L3" stroke="black" thickness="4" points="(L0,(240,149),(280,123),(320,104),(360,87),(400,73),L3)"/>
+                        <spline at="L1L2" stroke="black" thickness="4" points="(L1,(320,153),(280,123),(240,94),L2)"/>
+                        <spline at="L1L3" stroke="black" thickness="4" points="(L1,(380,138),(420,96),L3)"/>
+
+                        <label at="lab-A" anchor="(52,250)" alignment="c"><m>A</m></label>
+                        <label at="lab-L0" anchor="(206,195)" alignment="c"><m>L</m></label>
+                        <label at="lab-L1" anchor="(350,196)" alignment="c"><m>L'</m></label>
+                        <label at="lab-L2" anchor="(204,59)" alignment="c"><m>L''</m></label>
+                        <label at="lab-L3" anchor="(469,49)" alignment="c"><m>L'''</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Spherical figure for Theorem VI. Two arcs leave a common point, where they make the angle A. The upper arc carries L and L prime, the lower arc L double prime and L triple prime, and the four other arcs joining these points are drawn. Three parts.">
+                          <annotation ref="vertex" text="The angle A, at the common point on the left where the two arcs meet.">
+                            <annotation ref="lab-A"/>
+                          </annotation>
+                          <annotation ref="arcs" text="The two arcs from the common point.">
+                            <annotation ref="arc-upper" text="The upper arc, carrying L and then L prime, left to right.">
+                              <annotation ref="L0" text="L, on the upper arc."><annotation ref="lab-L0"/></annotation>
+                              <annotation ref="L1" text="L prime, on the upper arc, to the right of L."><annotation ref="lab-L1"/></annotation>
+                            </annotation>
+                            <annotation ref="arc-lower" text="The lower arc, carrying L double prime and then L triple prime, left to right.">
+                              <annotation ref="L2" text="L double prime, on the lower arc, below L."><annotation ref="lab-L2"/></annotation>
+                              <annotation ref="L3" text="L triple prime, on the lower arc, to the right of L double prime."><annotation ref="lab-L3"/></annotation>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="joins" text="The four arcs joining a point of one arc to a point of the other.">
+                            <annotation ref="L0L2" text="Arc L L double prime, nearly vertical as drawn."/>
+                            <annotation ref="L0L3" text="Arc L L triple prime, a diagonal, crossing arc L prime L double prime."/>
+                            <annotation ref="L1L2" text="Arc L prime L double prime, the other diagonal."/>
+                            <annotation ref="L1L3" text="Arc L prime L triple prime, on the right."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <figure xml:id="notes-1827-fig-2">
             <caption/>
-            <image source="notes-1827-figure-2">
+            <image>
+                <!-- Redrawn in PreFigure from the scan's crop, assets/notes-1827-figure-2.pdf, which stays beside it. -->
                 <description><p>Spherical figure for Theorem VII: a dome of great-circle arcs from a top point to two points on a lower arc, with many dashed arcs joining labelled points inside it and to two points on a further arc below.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="notes-1827-figure-2-diagram">
+                    <diagram dimensions="(550,425)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,550,425)">
+                        <definition>A=(37,243)</definition>
+                        <definition>L0=(145,163)</definition>
+                        <definition>L1=(486,167)</definition>
+                        <definition>L2=(197,72)</definition>
+                        <definition>L3=(387,57)</definition>
+                        <definition>T=(298,377)</definition>
+                        <definition>C=(320,208)</definition>
+                        <definition>U=(360,338)</definition>
+                        <definition>M=(224,236)</definition>
+                        <definition>V=(310,54)</definition>
+
+                        <spline at="arc-upper" stroke="black" thickness="5" points="(A,(50,223),(60,213),(80,196),(100,182),(120,172),L0,(200,145),(250,140),(300,137.5),(350,140),(400,147),(450,159),L1,(521,181))"/>
+                        <spline at="arc-lower" stroke="black" thickness="5" points="(A,(40,224),(50,188),(60,168),(70,153),(80,140),(100,121),(120,106),(140,94),(160,84),(180,76),L2,(220,66),(260,57),(300,54),(340,53),L3,(420,61),(460,68),(487,75))"/>
+
+                        <spline at="L0L2" stroke="black" thickness="5" dash="7 5" points="(L0,(150,144),(155,132),(161,122),(167,111),(174,104),(179,95),(185,86),L2)"/>
+                        <group at="L0L3">
+                          <spline stroke="black" thickness="5" points="(L0,(170,142),(192,127))"/>
+                          <spline stroke="black" thickness="5" dash="9 5" points="((192,127),(220,113),(250,99),(275,89),(300,81),(332,70),(367,61),L3)"/>
+                        </group>
+                        <spline at="L1L2" stroke="black" thickness="5" dash="7 5" points="(L2,(225,72),(247,76),(270,81),(294,86),(322,93),(356,104),(386,116),(417,130),(445,142),(465,155),L1)"/>
+                        <group at="L1L3">
+                          <spline stroke="black" thickness="5" points="(L1,(472,140),(462,125),(453,111))"/>
+                          <spline stroke="black" thickness="5" dash="7 5" points="((453,111),(435,92),(415,74),L3)"/>
+                        </group>
+
+                        <spline at="dome" stroke="black" thickness="5" points="(L0,(150,190),(160,226),(170,252),(180,272),(200,304),(220,329),(250,355),(270,367),T,(330,364),(360,350),(390,328),(420,297),(450,253),(470,219),(480,192),L1)"/>
+                        <spline at="L0CL1" stroke="black" thickness="5" dash="7 5" points="(L0,(156,169),(190,181),(221,189),(240,193),(270,201),C,(362,207),(386,201),(417,194),(455,184),(474,176),L1)"/>
+
+                        <group at="TL2">
+                          <spline stroke="black" thickness="5" dash="7 5" points="(T,(282,364),(270,346),(262,335),(252,318))"/>
+                          <spline stroke="black" thickness="5" points="((252,318),(240,284),(230,253),M)"/>
+                          <spline stroke="black" thickness="5" dash="7 5" points="(M,(216,210),(210,180),(207,152),(203,130),(200,105),L2)"/>
+                        </group>
+                        <group at="TC">
+                          <spline stroke="black" thickness="5" dash="7 5" points="(T,(301,366),(304,330),(310,298),(317,262),(319,245))"/>
+                          <line endpoints="((319,245),C)" thickness="5"/>
+                        </group>
+                        <group at="TL3">
+                          <spline stroke="black" thickness="5" dash="7 5" points="(T,(305,362),(315,348),(326,321))"/>
+                          <spline stroke="black" thickness="5" points="((326,321),(331.5,310.5),(337,300))"/>
+                          <spline stroke="black" thickness="5" dash="7 5" points="((337,300),(340,290),(351,255),(362,215),(372,183),(380,140),(386,110),(388,80),L3)"/>
+                        </group>
+                        <spline at="TU" stroke="black" thickness="5" dash="7 5" points="(T,(316,366),(330,359),(343,344),U)"/>
+                        <spline at="UC" stroke="black" thickness="5" points="(U,(350,310),(341,285),(330,250),(322,230),C)"/>
+                        <group at="UL1">
+                          <spline stroke="black" thickness="5" points="(U,(370,323),(380,309))"/>
+                          <spline stroke="black" thickness="5" dash="7 5" points="((380,309),(401,285),(426,260),(459,220),(472,199),(484,179),L1)"/>
+                        </group>
+                        <spline at="UL0" stroke="black" thickness="5" dash="7 5" points="(U,(341,318),(322,310),(296,293),(278,281),(256,269),(240,257),M,(204,226),(181,203),(163,188),L0)"/>
+                        <spline at="CV" stroke="black" thickness="5" points="(C,(315,140),(311,90),V)"/>
+                        <spline at="CL2" stroke="black" thickness="5" points="(L2,(221,105),(250,140),(284,175),C)"/>
+                        <spline at="CL3" stroke="black" thickness="5" points="(C,(340,181),(360,141),(372.5,111),(385,74),L3)"/>
+
+                        <label at="lab-A" anchor="(33,256)" alignment="c"><m>A</m></label>
+                        <label at="lab-L0" anchor="(130,154)" alignment="c"><m>(2)</m></label>
+                        <label at="lab-L1" anchor="(500,160)" alignment="c"><m>(3)</m></label>
+                        <label at="lab-L2" anchor="(197,58)" alignment="c"><m>L''</m></label>
+                        <label at="lab-L3" anchor="(393,46)" alignment="c"><m>L'''</m></label>
+                        <label at="lab-T" anchor="(292,393)" alignment="c"><m>(1)</m></label>
+                        <label at="lab-C" anchor="(329,225)" alignment="c"><m>P</m></label>
+                        <label at="lab-V" anchor="(324,117)" alignment="c"><m>P'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Spherical figure for Theorem VII. Two arcs meet at A; the upper carries the points marked (2) and (3), the lower two points marked L, read here as L double prime and L triple prime. A dome rises from (2) through the point (1) to (3), with dashed and solid arcs inside. Five parts.">
+                          <annotation ref="vertex" text="The angle A, at the common point on the left where the two arcs meet.">
+                            <annotation ref="lab-A"/>
+                          </annotation>
+                          <annotation ref="arcs" text="The two arcs from A.">
+                            <annotation ref="arc-upper" text="The upper arc from A, carrying the points two and three, left to right; it runs on a little beyond point three.">
+                              <annotation ref="L0" text="Point two, marked (2), on the upper arc, where the dome begins on the left."><annotation ref="lab-L0"/></annotation>
+                              <annotation ref="L1" text="Point three, marked (3), on the upper arc, where the dome ends on the right."><annotation ref="lab-L1"/></annotation>
+                            </annotation>
+                            <annotation ref="arc-lower" text="The lower arc from A, carrying L double prime and then L triple prime, left to right.">
+                              <annotation ref="L2" text="L double prime, on the lower arc, below point two and a little to its right as drawn."><annotation ref="lab-L2"/></annotation>
+                              <annotation ref="L3" text="L triple prime, on the lower arc, well to the left of point three and below and right of P as drawn."><annotation ref="lab-L3"/></annotation>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="joins" text="The four arcs joining a point of the upper arc to a point of the lower arc.">
+                            <annotation ref="L0L2" text="Arc from point two to L double prime, dashed."/>
+                            <annotation ref="L0L3" text="Arc from point two to L triple prime, a diagonal, solid for a short piece at point two and dashed after."/>
+                            <annotation ref="L1L2" text="Arc from point three to L double prime, dashed, the other diagonal."/>
+                            <annotation ref="L1L3" text="Arc from point three to L triple prime, on the right, solid near point three and dashed below."/>
+                          </annotation>
+                          <annotation ref="dome-part" text="The dome over points two and three, its top point (1), and the dashed arc from two to three behind.">
+                            <annotation ref="dome" text="The dome, a solid arc from point two up to point one and down to point three."/>
+                            <annotation ref="T" text="Point one, marked (1), the top of the dome. Four arcs leave it downward."><annotation ref="lab-T"/></annotation>
+                            <annotation ref="L0CL1" text="A dashed arc from point two to point three, above the upper arc, through the point marked P."/>
+                          </annotation>
+                          <annotation ref="inner" text="The arcs inside the dome and the points P and P prime. Eight parts.">
+                            <annotation ref="C" text="The point marked P, on the dashed arc from point two to point three. Five more arcs end there: from point one, from the unlabelled point high on the right, and down to the lower arc, to L double prime and to L triple prime."><annotation ref="lab-C"/></annotation>
+                            <annotation ref="TC" text="Arc from point one down to P, dashed, solid just above P."/>
+                            <annotation ref="CV" text="Solid arc from P down to the lower arc, carrying the mark P prime, between L double prime and L triple prime."><annotation ref="lab-V"/></annotation>
+                            <annotation ref="CL2" text="Solid arc from P down to L double prime."/>
+                            <annotation ref="CL3" text="Solid arc from P down to L triple prime."/>
+                            <annotation ref="TL2" text="Arc from point one down to L double prime, solid in its middle part and dashed above and below."/>
+                            <annotation ref="TL3" text="Arc from point one down to L triple prime, dashed, with one short solid piece in its upper part."/>
+                            <annotation ref="U" text="An unlabelled point high on the right, inside the dome, where a dashed arc from point one ends.">
+                              <annotation ref="TU" text="Short dashed arc from point one to this point."/>
+                              <annotation ref="UC" text="Solid arc from this point down to P."/>
+                              <annotation ref="UL1" text="Arc from this point down to point three, inside the dome, solid for a short piece at this point and dashed after."/>
+                              <annotation ref="UL0" text="Dashed arc from this point down to point two, meeting the arc from point one to L double prime where that arc's solid part ends."/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
     </sidebyside>
@@ -233,8 +393,97 @@
     <figure xml:id="notes-1827-fig-3">
         <!-- No caption is printed. -->
         <caption/>
-        <image source="notes-1827-figure-3" width="55%">
+        <image width="55%">
+            <!-- Redrawn in PreFigure from the scan's crop, assets/notes-1827-figure-3.pdf, which stays beside it. -->
             <description><p>Geodesic lines of Art. 23 and the following: from the point A, the line p along the bottom to D and on by dp to D-prime, and the lines r to B and r-prime to C; the line DCB, perpendicular to AD (angle 90 degrees at D), with segments q-prime (D to C) and q minus q-prime (C to B); angles psi at B, psi-prime and pi minus psi-prime at C, phi and phi-prime at A; a second line through D-prime to B-prime, and the segment from B to B-double-prime on it.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="notes-1827-figure-3-diagram">
+                <diagram dimensions="(1125,783)" margins="(0,0,0,0)">
+                  <coordinates bbox="(0,0,1125,783)">
+                    <definition>A=(31,62)</definition>
+                    <definition>D=(595,98)</definition>
+                    <definition>Dp=(806,57.5)</definition>
+                    <definition>C=(641,327.5)</definition>
+                    <definition>B=(781,684.5)</definition>
+                    <definition>Bp=(1025,734.5)</definition>
+                    <definition>Bpp=(997,627)</definition>
+
+                    <spline at="p" stroke="black" thickness="4.5"
+                            points="(A,(75,76),(150,90),(250,103),(400,109.2),(500,105),D,(700,82.2),Dp,(900,37.2),(996,23.5))"/>
+                    <spline at="r" stroke="black" thickness="4.5"
+                            points="(A,(18,140),(23,225),(45,300),(84,375),(149,450),(244,525),(387,600),(545,650),(680,674),B,(900,702),Bp,(1102,760.5))"/>
+                    <spline at="rp" stroke="black" thickness="4.5"
+                            points="(A,(75,116),(125,164),(200,214),(300,261),(400,294),(500,315),C,(779,331))"/>
+                    <spline at="DB" stroke="black" thickness="4.5"
+                            points="(D,(606,175),(625.8,275),C,(665,400),(704,500),(750,600),B,(790.5,715.5))"/>
+                    <spline at="DpBp" stroke="black" thickness="4.5"
+                            points="(Dp,(820,125),(839,200),(862.8,275),(890.8,350),(922.8,425),(955,500),(983,575),Bpp,(1011.8,675),Bp,(1030.5,763))"/>
+                    <spline at="BBpp" stroke="black" thickness="4.5"
+                            points="(B,(850,662),(925,642),Bpp)"/>
+
+                    <arc at="arc-phi" center="A" radius="50" range="(20.7,96.9)" degrees="yes" stroke="black" thickness="3" dash="4 7" arrows="2" arrow-width="4"/>
+                    <arc at="arc-phip" center="A" radius="78" range="(18,49)" degrees="yes" stroke="black" thickness="3" dash="4 7" arrows="2" arrow-width="4"/>
+                    <arc at="arc-90" center="D" radius="49" range="(86,166)" degrees="yes" stroke="black" thickness="3" dash="4 7" arrows="2" arrow-width="4"/>
+                    <arc at="arc-pipsi" center="C" radius="45.5" range="(75,178)" degrees="yes" stroke="black" thickness="3" dash="4 7" arrows="2" arrow-width="4"/>
+                    <arc at="arc-psip" center="C" radius="51" range="(189,251)" degrees="yes" stroke="black" thickness="3" dash="4 7" arrows="2" arrow-width="4"/>
+                    <arc at="arc-psi" center="B" radius="53" range="(189,248)" degrees="yes" stroke="black" thickness="3" dash="4 7" arrows="2" arrow-width="4"/>
+
+                    <label at="lab-A" anchor="(28,37.5)" alignment="c" scale="2"><m>\mathrm{A}</m></label>
+                    <label at="lab-D" anchor="(601,69)" alignment="c" scale="2"><m>\mathrm{D}</m></label>
+                    <label at="lab-Dp" anchor="(813,37)" alignment="c" scale="2"><m>\mathrm{D}'</m></label>
+                    <label at="lab-C" anchor="(669,304)" alignment="c" scale="2"><m>\mathrm{C}</m></label>
+                    <label at="lab-B" anchor="(764,708)" alignment="c" scale="2"><m>\mathrm{B}</m></label>
+                    <label at="lab-Bp" anchor="(1007,753)" alignment="c" scale="2"><m>\mathrm{B}'</m></label>
+                    <label at="lab-Bpp" anchor="(1028,626)" alignment="c" scale="2"><m>\mathrm{B}''</m></label>
+                    <label at="lab-p" anchor="(327,93)" alignment="c" scale="2"><m>p</m></label>
+                    <label at="lab-dp" anchor="(683,60)" alignment="c" scale="2"><m>dp</m></label>
+                    <label at="lab-r" anchor="(312,585)" alignment="c" scale="2"><m>r</m></label>
+                    <label at="lab-rp" anchor="(326,298)" alignment="c" scale="2"><m>r'</m></label>
+                    <label at="lab-qp" anchor="(634,206)" alignment="c" scale="2"><m>q'</m></label>
+                    <label at="lab-qq" anchor="(647,478)" alignment="c" scale="2"><m>q{-}q'</m></label>
+                    <label at="lab-phi" anchor="(54,136)" alignment="c" scale="2"><m>\phi</m></label>
+                    <label at="lab-phip" anchor="(117,123)" alignment="c" scale="2"><m>\phi'</m></label>
+                    <label at="lab-90" anchor="(542,138)" alignment="c" scale="2"><m>90^\circ</m></label>
+                    <label at="lab-pipsi" anchor="(568,368)" alignment="c" scale="2"><m>\pi{-}\psi'</m></label>
+                    <label at="lab-psip" anchor="(586,285)" alignment="c" scale="2"><m>\psi'</m></label>
+                    <label at="lab-psi" anchor="(722,644)" alignment="c" scale="2"><m>\psi</m></label>
+                  </coordinates>
+
+                  <annotations>
+                    <annotation ref="figure" text="Geodesic lines on a surface for Articles 23 and following. From the point A run the line p, and the lines r and r prime; the line D B stands perpendicular to p at D, and a second line rises from D prime. Five parts.">
+                      <annotation ref="lines-from-A" text="The three lines from A.">
+                        <annotation ref="A" text="The point A, lower left, where p, r and r prime begin."><annotation ref="lab-A"/></annotation>
+                        <annotation ref="p" text="The line p, along the bottom from A through D, then on by d p to D prime and beyond.">
+                          <annotation ref="lab-p"/>
+                          <annotation ref="seg-dp" text="The piece of p from D to D prime, marked d p."><annotation ref="lab-dp"/></annotation>
+                        </annotation>
+                        <annotation ref="r" text="The line r, rising steeply from A and bending right to B, then on past B prime."><annotation ref="lab-r"/></annotation>
+                        <annotation ref="rp" text="The line r prime, from A between p and r, to C, where it crosses D B and runs on a little."><annotation ref="lab-rp"/></annotation>
+                      </annotation>
+                      <annotation ref="DB" text="The line D C B, rising from D on p, through C on r prime, to B on r, and a little beyond.">
+                        <annotation ref="D" text="D, foot of the line on p."><annotation ref="lab-D"/></annotation>
+                        <annotation ref="seg-qp" text="The piece from D to C, marked q prime."><annotation ref="lab-qp"/></annotation>
+                        <annotation ref="C" text="C, where the line crosses r prime."><annotation ref="lab-C"/></annotation>
+                        <annotation ref="seg-qq" text="The piece from C to B, marked q minus q prime."><annotation ref="lab-qq"/></annotation>
+                        <annotation ref="B" text="B, where the line meets r."><annotation ref="lab-B"/></annotation>
+                      </annotation>
+                      <annotation ref="DpBp" text="The second line, rising from D prime on p, through B double prime, to B prime on r, and a little beyond.">
+                        <annotation ref="Dp" text="D prime, on p beyond D."><annotation ref="lab-Dp"/></annotation>
+                        <annotation ref="Bpp" text="B double prime, on this line, end of the segment from B."><annotation ref="lab-Bpp"/></annotation>
+                        <annotation ref="Bp" text="B prime, where this line meets r."><annotation ref="lab-Bp"/></annotation>
+                      </annotation>
+                      <annotation ref="BBpp" text="The segment from B to B double prime, sagging slightly as drawn."/>
+                      <annotation ref="angles" text="Six angles, each marked by a dotted arc with arrowheads at both ends.">
+                        <annotation ref="arc-phi" text="The angle phi at A, from p up to r."><annotation ref="lab-phi"/></annotation>
+                        <annotation ref="arc-phip" text="The angle phi prime at A, from p up to r prime."><annotation ref="lab-phip"/></annotation>
+                        <annotation ref="arc-90" text="The right angle at D, between p toward A and the line D B, marked 90 degrees."><annotation ref="lab-90"/></annotation>
+                        <annotation ref="arc-psip" text="The angle psi prime at C, between r prime toward A and the line toward D."><annotation ref="lab-psip"/></annotation>
+                        <annotation ref="arc-pipsi" text="The angle pi minus psi prime at C, between r prime toward A and the line toward B."><annotation ref="lab-pipsi"/></annotation>
+                        <annotation ref="arc-psi" text="The angle psi at B, between r toward A and the line toward D."><annotation ref="lab-psi"/></annotation>
+                      </annotation>
+                    </annotation>
+                  </annotations>
+                </diagram>
+            </prefigure>
         </image>
     </figure>
     <p xml:id="notes-1827-f1">

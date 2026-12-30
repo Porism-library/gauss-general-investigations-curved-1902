@@ -1,0 +1,9 @@
+figure: paper-1825-figure-2
+findings:
+  - kind: annotation
+    severity: minor
+    where: "figure, PL, PpLp, Pp1Lp1, arcs annotations"
+    scan_shows: "The points are labelled in Fraktur (script) capitals, Fraktur L, Fraktur L prime, Fraktur L prime sub 1, as the redraw's labels also are (\\mathfrak{L}); the description in the transcription calls them 'Fraktur L'. The prose around the figure writes them as italic L."
+    redraw_shows: "The annotations say only 'L', 'L prime', 'L prime one' and never say Fraktur. That matches the prose, but not the letters as printed. A listener would not be misled; this is a matter of naming only."
+    confidence: low
+summary: "Every line, arc, junction and label matches the scan to within a line's width: the three ordinates, the base line, the sagging arc L L', the concave arc L L'_1 and the steep arc L' L'_1 all meet at L, L' and L'_1 as printed. The only finding is a doubtful naming point in the annotations (Fraktur L is called plain L)."

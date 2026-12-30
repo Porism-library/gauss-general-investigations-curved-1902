@@ -1,0 +1,9 @@
+figure: notes-1827-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "the common point at the left, near (48, 238) to (58, 258)"
+    scan_shows: "The left stroke keeps rising past where the two arcs meet, to about y = 258, then hooks down to the right to about (58, 247). This is most likely the damaged label A merged into the vertex, so it may not be part of the line at all."
+    redraw_shows: "Both arcs end at V = (48, 238), with an upright A label centred at (52, 250) over the vertex. The hook is shown only by the label, so the overlay is red there."
+    confidence: low
+summary: "Faithful redraw. All six arcs, the four points, the crossing of the diagonals near (280, 124) and the labels A, L, L′, L″, L‴ match the scan in place, shape and topology, and the annotations are correct. The only doubt is a small hook at the vertex, which is probably the label A."
