@@ -3,23 +3,23 @@
     <!-- page [127] (PDF 141) -->
     <title>Corrigenda et addenda</title>
     <p xml:id="corrigenda-art-11">
-        <xref ref="paper-1827-art-11" text="custom">Art. 11</xref>, p. 20, l. 6.<!-- XREF: paper-1827, Art. 11, page 20 (PDF 34), line 6 -->
+        <xref ref="paper-1827-art-11" text="custom">Art. 11</xref>, <xref ref="paper-1827-art-11" text="custom">p. 20</xref>, l. 6.
         The fourth <m>E</m> should be <m>F</m>.
     </p>
     <p xml:id="corrigenda-art-18">
-        <xref ref="paper-1827-art-18" text="custom">Art. 18</xref>, p. 27, l. 7.<!-- XREF: paper-1827, Art. 18, page 27 (PDF 41), line 7 -->
+        <xref ref="paper-1827-art-18" text="custom">Art. 18</xref>, <xref ref="paper-1827-art-18" text="custom">p. 27</xref>, l. 7.
         For <m>\sqrt{EG - F^2} \cdot dp \cdot d\theta</m> read <m>2 \sqrt{EG - F^2} \cdot dq \cdot d\theta</m>.
         The original and the Latin reprints lack the factor 2; the correction is made in all
         the translations.
     </p>
     <p xml:id="corrigenda-art-19">
-        <xref ref="paper-1827-art-19" text="custom">Art. 19</xref>, p. 28, l. 10.<!-- XREF: paper-1827, Art. 19, page 28 (PDF 42), line 10 -->
+        <xref ref="paper-1827-art-19" text="custom">Art. 19</xref>, <xref ref="paper-1827-art-19" text="custom">p. 28</xref>, l. 10.
         For <m>g</m> read <m>q</m>.
     </p>
     <p xml:id="corrigenda-art-22-24">
-        <xref ref="paper-1827-art-22" text="custom">Art. 22</xref>, p. 34, l. 5, left side;<!-- XREF: paper-1827, Art. 22, page 34 (PDF 48), line 5, left side -->
-        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 36, l. 5, third equation;<!-- XREF: paper-1827, Art. 24, page 36 (PDF 50), line 5, third equation -->
-        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, p. 38, l. 4.<!-- XREF: paper-1827, Art. 24, page 38 (PDF 52), line 4 -->
+        <xref ref="paper-1827-art-22" text="custom">Art. 22</xref>, <xref ref="paper-1827-art-22" text="custom">p. 34</xref>, l. 5, left side;
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, <xref ref="paper-1827-art-24" text="custom">p. 36</xref>, l. 5, third equation;
+        <xref ref="paper-1827-art-24" text="custom">Art. 24</xref>, <xref ref="paper-1827-art-24" text="custom">p. 38</xref>, l. 4.
         The original and Liouville's reprint have <m>q</m> for <m>p</m>.
     </p>
     <p xml:id="corrigenda-note-art-23">
