@@ -26,7 +26,9 @@ decisions:
     where: "Art. 7, item 6), the three-line display after \"principles of spherical trigonometry,\""
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed. The translators' own Notes on this page say that the formula is wrong and give the right one, so the reader has the correction already."
     note: "Possible mathematical error: the page prints sin L'L''·sin LL''·sin L' = sin L'L''·sin LL'·sin L'' = sin L'L''·sin L'L''·sin L (transcription faithful). Since sin L'L''·cos λL is the base times the sine of the height from L, spherical trigonometry gives sin L'L''·sin LL''·sin L'' = sin L'L''·sin LL'·sin L' = sin LL'·sin LL''·sin L: every line has a wrong factor (angles L' and L'' swapped in the first two, and the third repeats sin L'L''). No single slip mends it, and the translators' own Notes (note on p. 89, ll. 14–21) already say the statement is incorrect and give the corrected form, so it is kept as printed; a mathematician decides whether readers need a further note here. The archive's full-size photograph (zooms p103-sph-display, p103-sph-primes, compared with the clear L', L'' of the cosine list in p103-cos-primes) shows every prime sharply, with no blot or broken type: the page does print exactly these factors, so the transcription is confirmed. The doubt is about the mathematics alone, not the reading, and this note relies on the mathematics for it."
   - pdf_page: 106
     where: "Art. 9, last display, denominator of the first fraction"
